@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T02:07:41.384Z",
+  "fetchedAt": "2026-11-30T02:45:15.981Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -254,9 +254,9 @@
           "rank": 1,
           "name": "England",
           "abbreviation": "ENG",
-          "rating": 269,
-          "points": 11852,
-          "matches": 44
+          "rating": 270,
+          "points": 12161,
+          "matches": 45
         },
         {
           "rank": 2,
@@ -270,9 +270,9 @@
           "rank": 3,
           "name": "Australia",
           "abbreviation": "AUS",
-          "rating": 259,
-          "points": 10622,
-          "matches": 41
+          "rating": 258,
+          "points": 10841,
+          "matches": 42
         },
         {
           "rank": 4,
@@ -10402,7 +10402,7 @@
         "allrounder": "2026-11-24"
       },
       "t20": {
-        "team": "2026-11-27",
+        "team": "2026-11-29",
         "bat": "2026-11-24",
         "bowl": "2026-11-24",
         "allrounder": "2026-11-24"
