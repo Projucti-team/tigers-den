@@ -1,13 +1,90 @@
 {
-  "fetchedAt": "2026-12-01T10:11:12.809Z",
+  "fetchedAt": "2026-12-02T17:01:45.921Z",
   "items": [
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-play-first-ever-four-day-test-against-ireland-4337581",
-      "title": "Bangladesh to play first-ever four-day Test against Ireland",
-      "summary": "Bangladesh are set to play their first-ever four-day Test match when they take on Ireland in May 2027 as part of their preparations for their tour of England.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-play-first-ever-four-day-test-against-ireland-4337581",
+      "id": "cricbuzz-141139",
+      "title": "Shakib questions Bangladesh's batting-order tinkering",
+      "summary": "The former captain called for Parvez Hossain Emon, who batted at 5 in the first ODI against South Africa, to bat at the top of the order",
+      "url": "https://www.cricbuzz.com/cricket-news/141139/shakib-questions-bangladeshs-batting-order-tinkering",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1139269/file-photo-shakib-opined-that-bangladesh-would-be-better-placed-using-batters-in-the-roles-they-are-accustomed-to.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-02T01:43:01.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/would-see-emon-open-alongside-tamim-shakib-4338166",
+      "title": "Would like to see Emon open alongside Tamim: Shakib",
+      "summary": "Former Bangladesh captain Shakib Al Hasan believes Parvez Hossain Emon should be promoted to the top of the batting order and open alongside Tanzid Tamim, suggesting that the Tigers could benefit from allowing players to bat in positions they are more accustomed to.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/would-see-emon-open-alongside-tamim-shakib-4338166",
       "source": "dailystar",
-      "publishedAt": "2026-12-01T09:45:23.000Z"
+      "publishedAt": "2026-12-01T19:56:13.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/miraz-admits-fatigue-tigers-woes-run-deeper-4338161",
+      "title": "Miraz admits fatigue, but Tigers' woes run deeper",
+      "summary": "Bangladesh all-rounder Mehidy Hasan Miraz believes the team's hectic schedule over the past few months may have contributed to mental fatigue among the players, but insists that it cannot be used to excuse their prolonged run of poor performances.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/miraz-admits-fatigue-tigers-woes-run-deeper-4338161",
+      "source": "dailystar",
+      "publishedAt": "2026-12-01T19:05:07.000Z"
+    },
+    {
+      "id": "cricbuzz-141138",
+      "title": "Tight schedule has left us mentally fatigued - Mehidy",
+      "summary": "Reflecting on Bangladesh's six-wicket defeat to South Africa, Mehidy Hasan Miraz said four months of non-stop cricket had left no time to work on weaknesses, but tiredness was no excuse",
+      "url": "https://www.cricbuzz.com/cricket-news/141138/tight-schedule-has-left-us-mentally-fatigued-mehidy",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1139189/news-detail-img.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-01T17:26:12.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1565302.html",
+      "title": "Bangladesh hand Ariful Islam maiden call-up for South Africa T20Is",
+      "summary": "Shamim, Taskin and Mondol made it back, with Bangladesh making four changes to the side from their previous assignment",
+      "url": "https://www.cricinfo.com/story/sa-vs-ban-bangladesh-hand-ariful-islam-maiden-call-up-for-south-africa-t20is-1565302",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/375000/375077.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-01T17:06:54.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/toothless-tigers-too-easy-tame-4337861",
+      "title": "Toothless Tigers too easy to tame",
+      "summary": "For the sixth successive time, Bangladesh failed to reach 250 despite another attempt to rearrange the batting order",
+      "url": "https://www.thedailystar.net/sports/cricket/news/toothless-tigers-too-easy-tame-4337861",
+      "source": "dailystar",
+      "publishedAt": "2026-12-01T16:15:00.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/ariful-gets-maiden-call-rana-misses-out-again-4337891",
+      "title": "Ariful gets maiden call-up as Rana misses out again",
+      "summary": "Batter Ariful Islam received his maiden national call-up, while pacer Nahid Rana remained unavailable as the Bangladesh Cricket Board (BCB) on Tuesday announced a 15-member squad for the upcoming three-match T20I series against hosts South Africa, scheduled to begin on December 10 in Kimberley.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/ariful-gets-maiden-call-rana-misses-out-again-4337891",
+      "source": "dailystar",
+      "publishedAt": "2026-12-01T16:02:26.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1565273.html",
+      "title": "Bangladesh drop Fahima Khatun and Fariha Trisna for New Zealand tour",
+      "summary": "Nigar Sultana and Nahida Akter will captain the ODI and T20I sides respectively",
+      "url": "https://www.cricinfo.com/story/bangladesh-drop-fahima-khatun-and-fariha-trisna-for-new-zealand-white-ball-tour-1565273",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/407700/407784.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-01T12:43:55.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1565250.html",
+      "title": "Chelmsford to host Ireland Test against Bangladesh in 2027",
+      "summary": "Essex HQ will become UK's newest Test ground, in wake of successful ODI series in 2023",
+      "url": "https://www.cricinfo.com/story/chelmsford-host-ireland-test-bangladesh-2027-1565250",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/359800/359861.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-01T12:29:50.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/afia-earns-maiden-call-nz-t20is-and-odis-4337686",
+      "title": "Afia earns maiden call-up for NZ T20Is and ODIs",
+      "summary": "Bangladesh have made changes to the squads that featured in their last ODI series against Australia.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/afia-earns-maiden-call-nz-t20is-and-odis-4337686",
+      "source": "dailystar",
+      "publishedAt": "2026-12-01T12:15:13.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1564887.html",
@@ -19,30 +96,6 @@
       "publishedAt": "2026-12-01T08:01:46.000Z"
     },
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-opt-bat-first-odi-against-south-africa-4337526",
-      "title": "Bangladesh lose top three batters within 10 overs",
-      "summary": "Bangladesh won the toss and opted to bat first in the first match of the three-match ODI series against South Africa at East London on Tuesday.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-opt-bat-first-odi-against-south-africa-4337526",
-      "source": "dailystar",
-      "publishedAt": "2026-12-01T07:46:09.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/missing-pieces-mismatch-world-cup-blueprint-4337421",
-      "title": "Missing pieces mismatch World Cup blueprint",
-      "summary": "With less than a year to go before the 2027 ODI World Cup, Bangladesh are still searching for the pieces of a team they can trust.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/missing-pieces-mismatch-world-cup-blueprint-4337421",
-      "source": "dailystar",
-      "publishedAt": "2026-12-01T05:34:20.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-v-south-africa-odi-series-key-stats-4337361",
-      "title": "Bangladesh v South Africa ODI series: Key stats",
-      "summary": "The first match gets underway at 2pm Bangladesh time.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-v-south-africa-odi-series-key-stats-4337361",
-      "source": "dailystar",
-      "publishedAt": "2026-12-01T03:06:14.000Z"
-    },
-    {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1564750.html",
       "title": "Bangladesh look for repeat of 2022 to end winless streak",
       "summary": "South Africa are on a high after beating Australia in ODIs and Tests and putting it past Bangladesh 2-0 in the Test series preceding the ODIs",
@@ -52,15 +105,6 @@
       "publishedAt": "2026-12-01T01:49:20.000Z"
     },
     {
-      "id": "cricbuzz-141121",
-      "title": "ODI series ripe for Bangladesh to end losing streak",
-      "summary": "Bangladesh enter the South Africa ODIs not having won any of their last 10 completed games in all formats",
-      "url": "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1138537/axed-after-the-first-australia-test-maharaj-returns-as-odi-captain.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-11-30T17:12:28.000Z"
-    },
-    {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1564823.html",
       "title": "Litton: Bangladesh 'haven't coped' away from home in ODIs",
       "summary": "The Bangladesh ODI captain has lamented lack of games as preparation for next year's ODI World Cup",
@@ -68,22 +112,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/420600/420657.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-11-30T16:24:15.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/last-chance-impress-proteas-turn-bangladesh-odis-world-cup-auditions-4336971",
-      "title": "'Last chance to impress': Proteas turn to Bangladesh ODIs for World Cup auditions",
-      "summary": "South Africa begin a three-match home one-day international series against Bangladesh in KuGumpo City, formerly East London, on Tuesday with several players auditioning for places in the squad for next year’s World Cup.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/last-chance-impress-proteas-turn-bangladesh-odis-world-cup-auditions-4336971",
-      "source": "dailystar",
-      "publishedAt": "2026-11-30T14:39:40.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/i-hope-i-can-take-the-field-tomorrow-will-litton-finally-end-press-conference-curse-4336881",
-      "title": "‘I hope I can take the field tomorrow’: Will Litton finally end press-conference curse?",
-      "summary": "The Bangladesh captain joked at Monday's pre-match press conference that he wanted to keep attending such engagements, but for the right reason: to play afterwards.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/i-hope-i-can-take-the-field-tomorrow-will-litton-finally-end-press-conference-curse-4336881",
-      "source": "dailystar",
-      "publishedAt": "2026-11-30T13:39:01.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1564554.html",
@@ -111,42 +139,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/369800/369837.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-11-26T09:09:41.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1564153.html",
-      "title": "Shanto: 'We have to do consistently well to go to the next level'",
-      "summary": "\"There is certainly a lack of capability,\" Shanto said after Bangladesh lost the second Test by an innings and 219 runs",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-2nd-test-najmul-hossain-shanto-we-have-to-do-consistently-well-to-go-to-the-next-level-1564153",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/425200/425296.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-11-25T17:02:58.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1563890.html",
-      "title": "Seven-star Mulder leads South Africa to 2-0 whitewash",
-      "summary": "The allrounder's century and seven-wicket haul helped South Africa inflict an innings defeat on Bangladesh",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-2nd-test-seven-star-wiaan-mulder-leads-south-africa-to-2-0-whitewash-1563890",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/425700/425764.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-11-25T13:02:03.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1563809.html",
-      "title": "Ackerman, Mulder tons grind down Bangladesh as SA batters make hay",
-      "summary": "Tony de Zorzi and Marco Jansen also hit fifties as South Africa added 406 runs on the second day",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-2nd-test-marques-ackerman-wiaan-mulder-tons-grind-down-bangladesh-1563809",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/425700/425724.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-11-25T07:38:02.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1563856.html",
-      "title": "Shoriful admits Bangladesh's pace attack 'lacked discipline'",
-      "summary": "\"We didn't bowl well enough. I think we bowled boundary balls at the start and end of overs\"",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-2nd-test-shoriful-admits-bangladeshs-pace-attack-lacked-discipline-1563856",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/425600/425678.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-11-24T18:27:28.000Z"
     }
   ]
 }
