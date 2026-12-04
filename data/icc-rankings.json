@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T21:01:19.670Z",
+  "fetchedAt": "2026-12-04T10:41:35.020Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -719,8 +719,8 @@
           "name": "Thailand",
           "abbreviation": "THA",
           "rating": 40,
-          "points": 1635,
-          "matches": 41
+          "points": 1695,
+          "matches": 42
         },
         {
           "rank": 60,
@@ -926,9 +926,9 @@
           "rank": 85,
           "name": "Maldives",
           "abbreviation": "MDV",
-          "rating": 10,
-          "points": 167,
-          "matches": 17
+          "rating": 9,
+          "points": 157,
+          "matches": 18
         },
         {
           "rank": 86,
@@ -10414,7 +10414,7 @@
         "allrounder": "2026-12-01"
       },
       "t20": {
-        "team": "2026-12-02",
+        "team": "2026-12-04",
         "bat": "2026-12-01",
         "bowl": "2026-12-01",
         "allrounder": "2026-12-01"
