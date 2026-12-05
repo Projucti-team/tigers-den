@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T10:41:35.020Z",
+  "fetchedAt": "2026-12-05T02:56:39.049Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -108,9 +108,9 @@
           "rank": 3,
           "name": "South Africa",
           "abbreviation": "SA",
-          "rating": 105,
-          "points": 3678,
-          "matches": 35
+          "rating": 106,
+          "points": 3808,
+          "matches": 36
         },
         {
           "rank": 4,
@@ -156,9 +156,9 @@
           "rank": 9,
           "name": "Bangladesh",
           "abbreviation": "BAN",
-          "rating": 80,
-          "points": 3358,
-          "matches": 42
+          "rating": 79,
+          "points": 3413,
+          "matches": 43
         },
         {
           "rank": 10,
@@ -1097,9 +1097,9 @@
         "rank": 9,
         "name": "Bangladesh",
         "abbreviation": "BAN",
-        "rating": 80,
-        "points": 3358,
-        "matches": 42
+        "rating": 79,
+        "points": 3413,
+        "matches": 43
       },
       "t20": {
         "rank": 8,
@@ -10408,7 +10408,7 @@
         "allrounder": "2026-12-01"
       },
       "odi": {
-        "team": "2026-12-01",
+        "team": "2026-12-04",
         "bat": "2026-12-01",
         "bowl": "2026-12-01",
         "allrounder": "2026-12-01"
