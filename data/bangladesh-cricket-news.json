@@ -1,6 +1,48 @@
 {
-  "fetchedAt": "2026-12-05T03:04:27.801Z",
+  "fetchedAt": "2026-12-06T02:44:54.288Z",
   "items": [
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/runs-dry-defeats-pile-4353701",
+      "title": "Runs dry up, defeats pile up",
+      "summary": "The overseas record has deteriorated sharply in recent years. Since 2024, Bangladesh have won just three of 21 ODIs abroad",
+      "url": "https://www.thedailystar.net/sports/cricket/news/runs-dry-defeats-pile-4353701",
+      "source": "dailystar",
+      "publishedAt": "2026-12-06T02:00:00.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/it-concern-shanto-urges-batters-make-their-starts-count-4353336",
+      "title": "'It is a concern': Shanto urges batters to make their starts count",
+      "summary": "Shanto felt Bangladesh were repeatedly failing to capitalise on batters getting themselves in, leaving the team short of the partnerships and substantial contributions needed to compete against stronger opposition.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/it-concern-shanto-urges-batters-make-their-starts-count-4353336",
+      "source": "dailystar",
+      "publishedAt": "2026-12-05T09:55:04.000Z"
+    },
+    {
+      "id": "cricbuzz-141169",
+      "title": "'A coach won't take our catches' - Najmul rues dropped chances",
+      "summary": "Bangladesh let South Africa off the hook after reducing them to 57 for 4, losing the second ODI by 123 runs",
+      "url": "https://www.cricbuzz.com/cricket-news/141169/a-coach-wont-take-our-catches-najmul-rues-dropped-chances",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1140604/najmul-who-scored-a-fighting-century-identified-the-inability-to-build-partnerships-and-convert-starts-as-an-area-bangladesh-need-to-address.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-05T06:37:52.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/simmons-trott-and-bcbs-coaching-conundrum-4353221",
+      "title": "From Simmons to Trott and BCB’s coaching conundrum",
+      "summary": "A week ago, former Bangladesh Cricket Board (BCB) director Khaled Mahmud Sujon reflected on the authority a head coach should exert over a team. The choice between a strict and a relaxed coaching philosophy has long bothered Bangladesh cricket, now more relevant with Phil Simmons’ impending exit.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/simmons-trott-and-bcbs-coaching-conundrum-4353221",
+      "source": "dailystar",
+      "publishedAt": "2026-12-05T06:23:19.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1565713.html",
+      "title": "'A coach won't take our catches': Shanto rues fielding lapses",
+      "summary": "The visitors have been woeful on this tour, extending their winless streak to 12 international matches",
+      "url": "https://www.cricinfo.com/story/sa-vs-bangladesh-2nd-odi-a-coach-wont-take-our-catches-shanto-rues-fielding-lapses-1565713",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426100/426103.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-05T06:01:36.000Z"
+    },
     {
       "id": "cricbuzz-141166",
       "title": "BCB confident of hosting U19 Women's T20 World Cup despite political tensions",
@@ -78,31 +120,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/423200/423254.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-04T12:25:34.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/shanto-hits-ton-south-africa-crush-tigers-123-runs-seal-odi-series-4352666",
-      "title": "Shanto hits ton but South Africa crush Tigers by 123 runs to seal ODI series",
-      "summary": "Najmul Hossain Shanto scored a century, yet it was hardly the talking point as another dismal batting effort saw Bangladesh crushed by 123 runs by South Africa in the second ODI of the three-match series in Gqeberha on Friday.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/shanto-hits-ton-south-africa-crush-tigers-123-runs-seal-odi-series-4352666",
-      "source": "dailystar",
-      "publishedAt": "2026-12-04T11:12:37.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/pretorius-ngidi-return-south-africa-announce-test-squad-england-series-4352626",
-      "title": "Pretorius, Ngidi return as South Africa announce Test squad for England series",
-      "summary": "Temba Bavuma will captain the side while completing the final stage of his recovery from the right calf strain he sustained during the first Test against Bangladesh.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/pretorius-ngidi-return-south-africa-announce-test-squad-england-series-4352626",
-      "source": "dailystar",
-      "publishedAt": "2026-12-04T10:40:54.000Z"
-    },
-    {
-      "id": "cricbuzz-141161",
-      "title": "Trott set to replace Simmons as Bangladesh head coach",
-      "summary": "Although Trott's official tenure begins on January 1, he will start his on-field assignment with the two-match home Test series against England, scheduled for February",
-      "url": "https://www.cricbuzz.com/cricket-news/141161/trott-set-to-replace-simmons-as-bangladesh-head-coach",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1140208/trott-contract-will-run-until-the-2028-t20-world-cup.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-04T10:39:34.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565627.html",
@@ -184,15 +201,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/420600/420657.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-11-30T16:24:15.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1564554.html",
-      "title": "Mushfiqur Rahim to retire from Test cricket in February 2027",
-      "summary": "The first Test against England in Dhaka will be his last international game",
-      "url": "https://www.cricinfo.com/story/bangladesh-news-mushfiqur-rahim-to-retire-from-tests-in-february-2027-1564554",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/417100/417173.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-11-28T13:55:38.000Z"
     }
   ]
 }
