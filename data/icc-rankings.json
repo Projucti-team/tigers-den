@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T02:56:39.049Z",
+  "fetchedAt": "2026-12-06T02:22:52.268Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -476,19 +476,19 @@
         },
         {
           "rank": 29,
+          "name": "Bahrain",
+          "abbreviation": "BRN",
+          "rating": 118,
+          "points": 8521,
+          "matches": 72
+        },
+        {
+          "rank": 30,
           "name": "Jersey",
           "abbreviation": "JSY",
           "rating": 118,
           "points": 2484,
           "matches": 21
-        },
-        {
-          "rank": 30,
-          "name": "Bahrain",
-          "abbreviation": "BRN",
-          "rating": 118,
-          "points": 8393,
-          "matches": 71
         },
         {
           "rank": 31,
@@ -852,19 +852,19 @@
         },
         {
           "rank": 76,
-          "name": "Bhutan",
-          "abbreviation": "BHU",
-          "rating": 20,
-          "points": 642,
-          "matches": 32
-        },
-        {
-          "rank": 77,
           "name": "Belize",
           "abbreviation": "BIZ",
           "rating": 20,
           "points": 139,
           "matches": 7
+        },
+        {
+          "rank": 77,
+          "name": "Bhutan",
+          "abbreviation": "BHU",
+          "rating": 20,
+          "points": 652,
+          "matches": 33
         },
         {
           "rank": 78,
@@ -10414,7 +10414,7 @@
         "allrounder": "2026-12-01"
       },
       "t20": {
-        "team": "2026-12-04",
+        "team": "2026-12-05",
         "bat": "2026-12-01",
         "bowl": "2026-12-01",
         "allrounder": "2026-12-01"
