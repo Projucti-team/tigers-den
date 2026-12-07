@@ -1,6 +1,50 @@
 {
-  "fetchedAt": "2026-12-06T02:44:54.288Z",
+  "fetchedAt": "2026-12-07T02:54:17.513Z",
   "items": [
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bcb-recalls-six-players-kenya-league-reasons-unclear-4354261",
+      "title": "BCB recalls six players from Kenya league, but reasons unclear",
+      "summary": "Bangladesh Cricket Board (BCB) yesterday recalled six players from the ongoing Super 90 League 2026 in Kenya but did not provide any clear explanation for revoking their No Objection Certificates (NOCs).",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bcb-recalls-six-players-kenya-league-reasons-unclear-4354261",
+      "source": "dailystar",
+      "publishedAt": "2026-12-06T18:30:00.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1565882.html",
+      "title": "Deflated Bangladesh desperate to get on the board",
+      "summary": "South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep",
+      "url": "https://www.cricinfo.com/story/sa-vs-ban-3rd-odi-bangladesh-desperate-to-get-on-the-board-1565882",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426000/426098.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-06T16:29:48.000Z"
+    },
+    {
+      "id": "cricbuzz-141180",
+      "title": "BCB withdraws NOCs of nine players over concerns about Nairobi league",
+      "summary": "The board, however, did not cancel Shakib Al Hasan's NOC, as he no longer plays cricket for Bangladesh or in the country's domestic circuit",
+      "url": "https://www.cricbuzz.com/cricket-news/141180/bcb-withdraws-nocs-of-nine-players-over-concerns-about-nairobi-league",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1141133/the-bcb-however-did-not-cancel-shakib-al-hasans-noc.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-06T15:54:25.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1565887.html",
+      "title": "BCB cancels nine Bangladesh players' NOCs for Super 90 League",
+      "summary": "\"There is no use for our cricketers playing these tournaments. We have said that we will show zero-tolerance with such matters,\" a BCB director said",
+      "url": "https://www.cricinfo.com/story/bcb-cancels-bangladesh-players-nocs-for-kenyas-super-90-league-1565887",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/378800/378852.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-06T14:42:21.000Z"
+    },
+    {
+      "id": "cricbuzz-141177",
+      "title": "'We tried a little too much in SA' - Talha Jubair on Bangladesh pacers",
+      "summary": "Bangladesh have lost both the Test and the ODI series in South Africa",
+      "url": "https://www.cricbuzz.com/cricket-news/141177/we-tried-a-little-too-much-in-sa-talha-jubair-on-bangladesh-pacers",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1141097/bangladesh-will-take-on-south-africa-in-the-final-odi-on-december-7.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-06T14:40:35.000Z"
+    },
     {
       "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/runs-dry-defeats-pile-4353701",
       "title": "Runs dry up, defeats pile up",
@@ -18,15 +62,6 @@
       "publishedAt": "2026-12-05T09:55:04.000Z"
     },
     {
-      "id": "cricbuzz-141169",
-      "title": "'A coach won't take our catches' - Najmul rues dropped chances",
-      "summary": "Bangladesh let South Africa off the hook after reducing them to 57 for 4, losing the second ODI by 123 runs",
-      "url": "https://www.cricbuzz.com/cricket-news/141169/a-coach-wont-take-our-catches-najmul-rues-dropped-chances",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1140604/najmul-who-scored-a-fighting-century-identified-the-inability-to-build-partnerships-and-convert-starts-as-an-area-bangladesh-need-to-address.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-05T06:37:52.000Z"
-    },
-    {
       "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/simmons-trott-and-bcbs-coaching-conundrum-4353221",
       "title": "From Simmons to Trott and BCB’s coaching conundrum",
       "summary": "A week ago, former Bangladesh Cricket Board (BCB) director Khaled Mahmud Sujon reflected on the authority a head coach should exert over a team. The choice between a strict and a relaxed coaching philosophy has long bothered Bangladesh cricket, now more relevant with Phil Simmons’ impending exit.",
@@ -42,15 +77,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426100/426103.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-05T06:01:36.000Z"
-    },
-    {
-      "id": "cricbuzz-141166",
-      "title": "BCB confident of hosting U19 Women's T20 World Cup despite political tensions",
-      "summary": "An ICC inspection team is scheduled to visit Bangladesh on December 9, but the BCB says it has no concerns over hosting the tournament as planned in January and February",
-      "url": "https://www.cricbuzz.com/cricket-news/141166/bcb-confident-of-hosting-u19-womens-t20-world-cup-despite-political-tensions",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1140591/the-bcb-is-confident-of-hosting-the-icc-u19-womens-t20-world-cup-2027-as-scheduled-despite-growing-political-tensions-in-the-country.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-05T01:58:08.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565674.html",
@@ -79,23 +105,6 @@
       "publishedAt": "2026-12-04T18:03:35.000Z"
     },
     {
-      "id": "cricbuzz-141165",
-      "title": "Aliss Al Aslam suspended from bowling in international cricket",
-      "summary": "Aliss was reported for a suspect bowling action during the Bangladesh tri-series game against Afghanistan in October",
-      "url": "https://www.cricbuzz.com/cricket-news/141165/aliss-al-aslam-suspended-from-bowling-in-international-cricket",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1104290/aliss-aslam-was-reported-for-suspect-action-and-underwent-a-bowling-assessment-which-confirmed-that-his-action-was-illegal.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-04T17:15:00.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/two-usa-none-bangladesh-why-the-ipl-snub-4352826",
-      "title": "Two from USA, none from Bangladesh: Why the IPL snub?",
-      "summary": "the IPL snub? Star Sports Desk What does it take to make the final cut for an Indian Premier League (IPL) auction? The answer may lie in a combination of form, potential, franchise requirements, and the ability to make an impact in the world's most lucrative T20 league. Star Sports Desk What does it take to make the final cut for an Indian Premier League (IPL) auction? The answer may lie in a combination of form, potential, franchise requirements, and the ability to make an impact in the world's most lucrative T20 league.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/two-usa-none-bangladesh-why-the-ipl-snub-4352826",
-      "source": "dailystar",
-      "publishedAt": "2026-12-04T16:46:20.000Z"
-    },
-    {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565649.html",
       "title": "Trott to take over as Bangladesh coach after South Africa tour",
       "summary": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
@@ -103,14 +112,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/397200/397245.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-04T15:39:13.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/trott-set-replace-simmons-bangladesh-head-coach-4352781",
-      "title": "Trott set to replace Simmons as Bangladesh head coach",
-      "summary": "The 45-year-old, who recently took charge of England Lions, will leave his current role following the ongoing all-format tour of South Africa to begin a new chapter in his coaching career with Bangladesh.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/trott-set-replace-simmons-bangladesh-head-coach-4352781",
-      "source": "dailystar",
-      "publishedAt": "2026-12-04T15:09:44.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565634.html",
