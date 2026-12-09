@@ -1,6 +1,91 @@
 {
-  "fetchedAt": "2026-12-08T07:17:44.711Z",
+  "fetchedAt": "2026-12-09T06:08:20.359Z",
   "items": [
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/format-slipping-away-warning-signs-mounting-4356356",
+      "title": "A format slipping away, warning signs mounting",
+      "summary": "Bangladesh ended their 2026 ODI campaign on a dismal note, suffering a 3-0 whitewash against South Africa in Cape Town and slipping to 10th in the ICC ODI rankings.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/format-slipping-away-warning-signs-mounting-4356356",
+      "source": "dailystar",
+      "publishedAt": "2026-12-09T05:21:53.000Z"
+    },
+    {
+      "id": "cricbuzz-141207",
+      "title": "Tristan Stubbs is back in business on a wing and a wave",
+      "summary": "Dropped from the Test squad, the South African batter got his spark back through surfing, captaincy and a Movember 'tache, and topped the run charts in the ODI sweep of Bangladesh",
+      "url": "https://www.cricbuzz.com/cricket-news/141207/tristan-stubbs-is-back-in-business-on-a-wing-and-a-wave",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1141731/news-detail-img.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-08T17:08:13.983Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/when-sajid-khan-became-the-tigers-worst-mirpur-nightmare-4355961",
+      "title": "When Sajid Khan became the Tigers' worst Mirpur nightmare",
+      "summary": "On this day in 2021, a rain-soaked Test match that looked destined for a quiet draw turned into a Pakistan ambush, powered by an off-spinner who brought fast-bowler attitude to every delivery.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/when-sajid-khan-became-the-tigers-worst-mirpur-nightmare-4355961",
+      "source": "dailystar",
+      "publishedAt": "2026-12-08T15:59:24.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1565979.html",
+      "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
+      "summary": "Naim century in vain for Bangladesh as injury-hit hosts prevail",
+      "url": "https://www.cricinfo.com/story/sa-vs-ban-qeshile-van-vuuren-stubbs-star-as-south-africa-hold-nerve-1565979",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426100/426172.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-08T14:46:22.000Z"
+    },
+    {
+      "id": "cricbuzz-141205",
+      "title": "Ariful keen to carry natural game into Bangladesh T20I set-up",
+      "summary": "The uncapped batter earned his maiden call-up following an impressive showing in the Nepal Premier League",
+      "url": "https://www.cricbuzz.com/cricket-news/141205/ariful-keen-to-carry-natural-game-into-bangladesh-t20i-set-up",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1139140/file-photo-ariful-islam.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-08T14:26:33.000Z"
+    },
+    {
+      "id": "cricbuzz-141201",
+      "title": "Dhaka and Sylhet to host England Tests in February",
+      "summary": "The visitors will face a BCB XI from February 8 before Tests in Mirpur and Sylhet, their first in the country in over nine years",
+      "url": "https://www.cricbuzz.com/cricket-news/141201/dhaka-and-sylhet-to-host-england-tests-in-february",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1141685/news-detail-img.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-08T13:06:12.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1566054.html",
+      "title": "England to make Test debut in Sylhet as Bangladesh confirm tour dates",
+      "summary": "Dhaka will host the first Test from February 14-18, with a quick turnaround before the second Test in Sylhet from February 22",
+      "url": "https://www.cricinfo.com/story/eng-vs-ban-england-to-make-test-debut-in-sylhet-as-bangladesh-confirm-tour-dates-1566054",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/421500/421513.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-08T11:51:01.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/double-ton-544-runs-hridoy-icc-player-the-month-race-4355731",
+      "title": "Double ton, 544 runs: Hridoy in ICC Player of the Month race",
+      "summary": "Hridoy enjoyed a dream run across three Tests, delivering match-defining performances against the West Indies and South Africa to establish himself as one of Bangladesh's most dependable batting prospects.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/double-ton-544-runs-hridoy-icc-player-the-month-race-4355731",
+      "source": "dailystar",
+      "publishedAt": "2026-12-08T11:28:58.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/england-play-first-ever-test-sylhet-february-2027-4355711",
+      "title": "England to play first-ever Test in Sylhet in February 2027",
+      "summary": "The Bangladesh Cricket Board (BCB) has confirmed the dates and venues for England's two-match Test series in Bangladesh in February 2027, with Sylhet set to host a Test for the first time in the visitors' history.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/england-play-first-ever-test-sylhet-february-2027-4355711",
+      "source": "dailystar",
+      "publishedAt": "2026-12-08T10:45:14.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-slip-10th-odi-rankings-after-sa-whitewash-4355651",
+      "title": "‎Bangladesh slip to 10th in ODI rankings after SA whitewash",
+      "summary": "Following a 3-0 whitewash at the hands of South Africa in the ODI series, Bangladesh have slipped to 10th place in the ICC ODI rankings. ‎ ‎",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-slip-10th-odi-rankings-after-sa-whitewash-4355651",
+      "source": "dailystar",
+      "publishedAt": "2026-12-08T09:14:59.000Z"
+    },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566031.html",
       "title": "Fielding lapses sour Naim's maiden hundred",
@@ -9,32 +94,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426100/426169.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-08T07:08:14.000Z"
-    },
-    {
-      "id": "cricbuzz-141194",
-      "title": "Stubbs, Qeshile secure series sweep for South Africa",
-      "summary": "Mohammad Naim's maiden international hundred went in vain for Bangladesh, who failed to defend 271",
-      "url": "https://www.cricbuzz.com/cricket-news/141194/stubbs-qeshile-secure-series-sweep-for-south-africa",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1141667/tristan-stubbs-picked-up-three-wickets-before-striking-a-half-century.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-08T02:49:36.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/littons-series-forget-south-africa-odis-4355051",
-      "title": "Litton’s series to forget in South Africa ODIs",
-      "summary": "Ahead of the series, Litton had joked that he hoped his captaincy would finally get him onto the field, having missed several series through injury since his appointment.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/littons-series-forget-south-africa-odis-4355051",
-      "source": "dailystar",
-      "publishedAt": "2026-12-08T02:00:00.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565979.html",
-      "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
-      "summary": "Naim century in vain for Bangladesh as injury-hit hosts prevail",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-qeshile-van-vuuren-stubbs-star-as-south-africa-hold-nerve-1565979",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426100/426168.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-07T19:59:39.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565972.html",
@@ -46,14 +105,6 @@
       "publishedAt": "2026-12-07T14:09:45.000Z"
     },
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/shanto-khaled-back-t20i-fold-injuries-sideline-yasir-shoriful-4354941",
-      "title": "Shanto, Khaled back in T20I fold as injuries sideline Yasir, Shoriful",
-      "summary": "Top-order batter Najmul Hossain Shanto and pacer Khaled Ahmed have been recalled to Bangladesh's squad for the upcoming three-match T20I series against South Africa, scheduled to begin in Kimberley on Thursday.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/shanto-khaled-back-t20i-fold-injuries-sideline-yasir-shoriful-4354941",
-      "source": "dailystar",
-      "publishedAt": "2026-12-07T12:56:30.000Z"
-    },
-    {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565946.html",
       "title": "Bangladesh opt to bat and hand Ripon Mondol debut",
       "summary": "The visitors made four changes, also bringing in Mohammad Naim, Jaker Ali and Taskin Ahmed",
@@ -61,14 +112,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426100/426103.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-07T11:31:25.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/fighting-tigers-fall-short-despite-naim-hundred-proteas-sweep-odis-4354886",
-      "title": "Fighting Tigers fall short despite Naim hundred as Proteas sweep ODIs",
-      "summary": "Mohammad Naim struck his maiden ODI century and pacers Ripon Mondol and Khaled Ahmed dragged the match into a tight contest, yet Bangladesh still fell short as South Africa clinched the third and final ODI by three wickets in Cape Town yesterday to seal a 3-0 series sweep.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/fighting-tigers-fall-short-despite-naim-hundred-proteas-sweep-odis-4354886",
-      "source": "dailystar",
-      "publishedAt": "2026-12-07T11:20:34.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565649.html",
@@ -80,14 +123,6 @@
       "publishedAt": "2026-12-07T10:05:43.000Z"
     },
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/tigers-search-relief-odi-series-whitewash-looms-4354636",
-      "title": "Tigers search for relief as ODI series whitewash looms",
-      "summary": "The defeat in the second ODI not only handed South Africa an unassailable lead but also extended Bangladesh's winless run across formats to 13 matches",
-      "url": "https://www.thedailystar.net/sports/cricket/news/tigers-search-relief-odi-series-whitewash-looms-4354636",
-      "source": "dailystar",
-      "publishedAt": "2026-12-07T04:42:16.000Z"
-    },
-    {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565882.html",
       "title": "Deflated Bangladesh desperate to get on the board",
       "summary": "South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep",
@@ -95,14 +130,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426000/426098.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-07T03:08:26.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bcb-recalls-six-players-kenya-league-reasons-unclear-4354261",
-      "title": "BCB recalls six players from Kenya league, but reasons unclear",
-      "summary": "Bangladesh Cricket Board (BCB) yesterday recalled six players from the ongoing Super 90 League 2026 in Kenya but did not provide any clear explanation for revoking their No Objection Certificates (NOCs).",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bcb-recalls-six-players-kenya-league-reasons-unclear-4354261",
-      "source": "dailystar",
-      "publishedAt": "2026-12-06T18:30:00.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565887.html",
@@ -175,33 +202,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/414200/414241.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-03T04:50:59.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565302.html",
-      "title": "Bangladesh hand Ariful Islam maiden call-up for South Africa T20Is",
-      "summary": "Shamim, Taskin and Mondol made it back, with Bangladesh making four changes to the side from their previous assignment",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-bangladesh-hand-ariful-islam-maiden-call-up-for-south-africa-t20is-1565302",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/375000/375077.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-01T17:06:54.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565273.html",
-      "title": "Bangladesh drop Fahima Khatun and Fariha Trisna for New Zealand tour",
-      "summary": "Nigar Sultana and Nahida Akter will captain the ODI and T20I sides respectively",
-      "url": "https://www.cricinfo.com/story/bangladesh-drop-fahima-khatun-and-fariha-trisna-for-new-zealand-white-ball-tour-1565273",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/407700/407784.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-01T12:43:55.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565250.html",
-      "title": "Chelmsford to host Ireland Test against Bangladesh in 2027",
-      "summary": "Essex HQ will become UK's newest Test ground, in wake of successful ODI series in 2023",
-      "url": "https://www.cricinfo.com/story/chelmsford-host-ireland-test-bangladesh-2027-1565250",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/359800/359861.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-01T12:29:50.000Z"
     }
   ]
 }
