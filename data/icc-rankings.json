@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T07:08:33.399Z",
+  "fetchedAt": "2026-12-09T05:51:47.931Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -852,19 +852,19 @@
         },
         {
           "rank": 76,
+          "name": "Bhutan",
+          "abbreviation": "BHU",
+          "rating": 20,
+          "points": 700,
+          "matches": 35
+        },
+        {
+          "rank": 77,
           "name": "Belize",
           "abbreviation": "BIZ",
           "rating": 20,
           "points": 139,
           "matches": 7
-        },
-        {
-          "rank": 77,
-          "name": "Bhutan",
-          "abbreviation": "BHU",
-          "rating": 19,
-          "points": 642,
-          "matches": 34
         },
         {
           "rank": 78,
@@ -924,14 +924,6 @@
         },
         {
           "rank": 85,
-          "name": "Maldives",
-          "abbreviation": "MDV",
-          "rating": 8,
-          "points": 156,
-          "matches": 19
-        },
-        {
-          "rank": 86,
           "name": "Suriname",
           "abbreviation": "SUR",
           "rating": 8,
@@ -939,7 +931,7 @@
           "matches": 10
         },
         {
-          "rank": 87,
+          "rank": 86,
           "name": "Bulgaria",
           "abbreviation": "BUL",
           "rating": 8,
@@ -947,7 +939,7 @@
           "matches": 25
         },
         {
-          "rank": 88,
+          "rank": 87,
           "name": "GAM",
           "abbreviation": "GAM",
           "rating": 7,
@@ -955,7 +947,7 @@
           "matches": 8
         },
         {
-          "rank": 89,
+          "rank": 88,
           "name": "Croatia",
           "abbreviation": "CRO",
           "rating": 7,
@@ -963,12 +955,20 @@
           "matches": 24
         },
         {
-          "rank": 90,
+          "rank": 89,
           "name": "Seychelles",
           "abbreviation": "SEY",
           "rating": 7,
           "points": 46,
           "matches": 7
+        },
+        {
+          "rank": 90,
+          "name": "Maldives",
+          "abbreviation": "MDV",
+          "rating": 6,
+          "points": 125,
+          "matches": 20
         },
         {
           "rank": 91,
@@ -10414,7 +10414,7 @@
         "allrounder": "2026-12-01"
       },
       "t20": {
-        "team": "2026-12-07",
+        "team": "2026-12-08",
         "bat": "2026-12-01",
         "bowl": "2026-12-01",
         "allrounder": "2026-12-01"
@@ -10608,17 +10608,17 @@
           "rank": 7,
           "name": "West Indies",
           "abbreviation": "WI-W",
-          "rating": 238,
-          "points": 8572,
-          "matches": 36
+          "rating": 239,
+          "points": 8831,
+          "matches": 37
         },
         {
           "rank": 8,
           "name": "Pakistan",
           "abbreviation": "PAK-W",
           "rating": 209,
-          "points": 10046,
-          "matches": 48
+          "points": 10234,
+          "matches": 49
         },
         {
           "rank": 9,
@@ -17447,7 +17447,7 @@
         "allrounder": "2026-11-02"
       },
       "t20": {
-        "team": "2026-11-27",
+        "team": "2026-12-09",
         "bat": "2026-11-30",
         "bowl": "2026-11-30",
         "allrounder": "2026-11-30"

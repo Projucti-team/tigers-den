@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T07:08:34.927Z",
+  "fetchedAt": "2026-12-09T05:51:50.138Z",
   "source": "espn-cricinfo-core",
   "cycleLabel": "2025–2027",
   "standings": [
@@ -31,19 +31,6 @@
     },
     {
       "rank": 3,
-      "team": "New Zealand",
-      "abbreviation": "NZ",
-      "played": 8,
-      "won": 4,
-      "lost": 1,
-      "drawn": 3,
-      "tied": 0,
-      "noResult": 0,
-      "points": 60,
-      "pct": 62.5
-    },
-    {
-      "rank": 4,
       "team": "India",
       "abbreviation": "IND",
       "played": 13,
@@ -56,7 +43,7 @@
       "pct": 48.72
     },
     {
-      "rank": 5,
+      "rank": 4,
       "team": "England",
       "abbreviation": "ENG",
       "played": 16,
@@ -69,7 +56,7 @@
       "pct": 38.54
     },
     {
-      "rank": 6,
+      "rank": 5,
       "team": "Bangladesh",
       "abbreviation": "BAN",
       "played": 10,
@@ -82,7 +69,7 @@
       "pct": 36.67
     },
     {
-      "rank": 7,
+      "rank": 6,
       "team": "West Indies",
       "abbreviation": "WI",
       "played": 14,
@@ -95,7 +82,7 @@
       "pct": 27.38
     },
     {
-      "rank": 8,
+      "rank": 7,
       "team": "Sri Lanka",
       "abbreviation": "SL",
       "played": 8,
@@ -108,7 +95,7 @@
       "pct": 13.54
     },
     {
-      "rank": 9,
+      "rank": 8,
       "team": "Pakistan",
       "abbreviation": "PAK",
       "played": 11,
