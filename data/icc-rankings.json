@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T05:51:47.931Z",
+  "fetchedAt": "2026-12-10T09:43:44.158Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -220,9 +220,9 @@
           "rank": 17,
           "name": "Nepal",
           "abbreviation": "NEP",
-          "rating": 31,
-          "points": 1178,
-          "matches": 38
+          "rating": 32,
+          "points": 1245,
+          "matches": 39
         },
         {
           "rank": 18,
@@ -236,9 +236,9 @@
           "rank": 19,
           "name": "United Arab Emirates",
           "abbreviation": "UAE",
-          "rating": 17,
-          "points": 605,
-          "matches": 36
+          "rating": 16,
+          "points": 586,
+          "matches": 37
         },
         {
           "rank": 20,
@@ -478,9 +478,9 @@
           "rank": 29,
           "name": "Bahrain",
           "abbreviation": "BRN",
-          "rating": 118,
-          "points": 8649,
-          "matches": 73
+          "rating": 119,
+          "points": 8777,
+          "matches": 74
         },
         {
           "rank": 30,
@@ -583,8 +583,8 @@
           "name": "Singapore",
           "abbreviation": "SIN",
           "rating": 71,
-          "points": 2555,
-          "matches": 36
+          "points": 2636,
+          "matches": 37
         },
         {
           "rank": 43,
@@ -719,19 +719,11 @@
           "name": "Thailand",
           "abbreviation": "THA",
           "rating": 41,
-          "points": 1765,
-          "matches": 43
+          "points": 1796,
+          "matches": 44
         },
         {
           "rank": 60,
-          "name": "Cambodia",
-          "abbreviation": "KHM",
-          "rating": 38,
-          "points": 1109,
-          "matches": 29
-        },
-        {
-          "rank": 61,
           "name": "Bahamas",
           "abbreviation": "BAH",
           "rating": 38,
@@ -739,7 +731,23 @@
           "matches": 20
         },
         {
+          "rank": 61,
+          "name": "Cambodia",
+          "abbreviation": "KHM",
+          "rating": 36,
+          "points": 1093,
+          "matches": 30
+        },
+        {
           "rank": 62,
+          "name": "Indonesia",
+          "abbreviation": "INA",
+          "rating": 34,
+          "points": 3031,
+          "matches": 88
+        },
+        {
+          "rank": 63,
           "name": "Cyprus",
           "abbreviation": "CYP",
           "rating": 34,
@@ -747,7 +755,7 @@
           "matches": 26
         },
         {
-          "rank": 63,
+          "rank": 64,
           "name": "Czechia",
           "abbreviation": "CZE",
           "rating": 34,
@@ -755,20 +763,12 @@
           "matches": 21
         },
         {
-          "rank": 64,
+          "rank": 65,
           "name": "Malta",
           "abbreviation": "MLT",
           "rating": 34,
           "points": 1326,
           "matches": 39
-        },
-        {
-          "rank": 65,
-          "name": "Indonesia",
-          "abbreviation": "INA",
-          "rating": 34,
-          "points": 2943,
-          "matches": 87
         },
         {
           "rank": 66,
@@ -4426,28 +4426,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65038.png"
           },
           {
-            "rank": 21,
-            "rankTied": true,
-            "name": "Matthew Breetzke",
-            "team": "South Africa",
-            "rating": 595,
-            "points": 595,
-            "iccPlayerId": "65618",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65618/matthew-breetzke",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65618.png"
-          },
-          {
-            "rank": 24,
-            "name": "Towhid Hridoy",
-            "team": "Bangladesh",
-            "rating": 592,
-            "points": 592,
-            "iccPlayerId": "67719",
-            "profileUrl": "https://www.icc-cricket.com/rankings/67719/towhid-hridoy",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67719.png"
-          },
-          {
-            "rank": 25,
+            "rank": 23,
             "name": "Travis Head",
             "team": "Australia",
             "rating": 591,
@@ -4457,7 +4436,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/62023.png"
           },
           {
-            "rank": 26,
+            "rank": 24,
             "name": "Azmatullah Omarzai",
             "team": "Afghanistan",
             "rating": 589,
@@ -4467,7 +4446,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67516.png"
           },
           {
-            "rank": 27,
+            "rank": 25,
+            "name": "Matthew Breetzke",
+            "team": "South Africa",
+            "rating": 583,
+            "points": 583,
+            "iccPlayerId": "65618",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65618/matthew-breetzke",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65618.png"
+          },
+          {
+            "rank": 26,
             "name": "Pathum Nissanka",
             "team": "Sri Lanka",
             "rating": 582,
@@ -4477,7 +4466,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66368.png"
           },
           {
-            "rank": 28,
+            "rank": 27,
             "name": "Keacy Carty",
             "team": "West Indies",
             "rating": 581,
@@ -4487,17 +4476,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65282.png"
           },
           {
-            "rank": 29,
-            "name": "Tanzid Hasan",
-            "team": "Bangladesh",
-            "rating": 577,
-            "points": 577,
-            "iccPlayerId": "70206",
-            "profileUrl": "https://www.icc-cricket.com/rankings/70206/tanzid-hasan",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70206.png"
-          },
-          {
-            "rank": 30,
+            "rank": 28,
             "name": "Will Young",
             "team": "New Zealand",
             "rating": 571,
@@ -4507,7 +4486,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/61910.png"
           },
           {
-            "rank": 31,
+            "rank": 28,
+            "rankTied": true,
+            "name": "Towhid Hridoy",
+            "team": "Bangladesh",
+            "rating": 571,
+            "points": 571,
+            "iccPlayerId": "67719",
+            "profileUrl": "https://www.icc-cricket.com/rankings/67719/towhid-hridoy",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67719.png"
+          },
+          {
+            "rank": 30,
             "name": "Sediqullah Atal",
             "team": "Afghanistan",
             "rating": 568,
@@ -4515,6 +4505,17 @@
             "iccPlayerId": "70227",
             "profileUrl": "https://www.icc-cricket.com/rankings/70227/sediqullah-atal",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70227.png"
+          },
+          {
+            "rank": 30,
+            "rankTied": true,
+            "name": "Tanzid Hasan",
+            "team": "Bangladesh",
+            "rating": 568,
+            "points": 568,
+            "iccPlayerId": "70206",
+            "profileUrl": "https://www.icc-cricket.com/rankings/70206/tanzid-hasan",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70206.png"
           },
           {
             "rank": 32,
@@ -4538,6 +4539,16 @@
           },
           {
             "rank": 34,
+            "name": "Najmul Hossain Shanto",
+            "team": "Bangladesh",
+            "rating": 558,
+            "points": 558,
+            "iccPlayerId": "63872",
+            "profileUrl": "https://www.icc-cricket.com/rankings/63872/najmul-hossain-shanto",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63872.png"
+          },
+          {
+            "rank": 35,
             "name": "Curtis Campher",
             "team": "Ireland",
             "rating": 554,
@@ -4547,7 +4558,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67442.png"
           },
           {
-            "rank": 35,
+            "rank": 36,
             "name": "Fakhar Zaman",
             "team": "Pakistan",
             "rating": 548,
@@ -4557,18 +4568,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57492.png"
           },
           {
-            "rank": 36,
-            "name": "Temba Bavuma",
-            "team": "South Africa",
-            "rating": 545,
-            "points": 545,
-            "iccPlayerId": "12492",
-            "profileUrl": "https://www.icc-cricket.com/rankings/12492/temba-bavuma",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/12492.png"
-          },
-          {
-            "rank": 36,
-            "rankTied": true,
+            "rank": 37,
             "name": "Rachin Ravindra",
             "team": "New Zealand",
             "rating": 545,
@@ -4579,17 +4579,6 @@
           },
           {
             "rank": 38,
-            "name": "Aiden Markram",
-            "team": "South Africa",
-            "rating": 544,
-            "points": 544,
-            "iccPlayerId": "64219",
-            "profileUrl": "https://www.icc-cricket.com/rankings/64219/aiden-markram",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64219.png"
-          },
-          {
-            "rank": 38,
-            "rankTied": true,
             "name": "Scott Edwards",
             "team": "Netherlands",
             "rating": 544,
@@ -4599,7 +4588,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67919.png"
           },
           {
-            "rank": 40,
+            "rank": 39,
             "name": "Mitchell Marsh",
             "team": "Australia",
             "rating": 541,
@@ -4609,7 +4598,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10094.png"
           },
           {
-            "rank": 41,
+            "rank": 40,
             "name": "Glenn Phillips",
             "team": "New Zealand",
             "rating": 537,
@@ -4619,7 +4608,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65295.png"
           },
           {
-            "rank": 42,
+            "rank": 41,
             "name": "Josh Inglis",
             "team": "Australia",
             "rating": 536,
@@ -4629,27 +4618,27 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65893.png"
           },
           {
-            "rank": 43,
-            "name": "Najmul Hossain Shanto",
-            "team": "Bangladesh",
-            "rating": 535,
-            "points": 535,
-            "iccPlayerId": "63872",
-            "profileUrl": "https://www.icc-cricket.com/rankings/63872/najmul-hossain-shanto",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63872.png"
-          },
-          {
-            "rank": 44,
-            "name": "David Miller",
+            "rank": 42,
+            "name": "Temba Bavuma",
             "team": "South Africa",
             "rating": 534,
             "points": 534,
-            "iccPlayerId": "5313",
-            "profileUrl": "https://www.icc-cricket.com/rankings/5313/david-miller",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/5313.png"
+            "iccPlayerId": "12492",
+            "profileUrl": "https://www.icc-cricket.com/rankings/12492/temba-bavuma",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/12492.png"
           },
           {
-            "rank": 45,
+            "rank": 43,
+            "name": "Aiden Markram",
+            "team": "South Africa",
+            "rating": 533,
+            "points": 533,
+            "iccPlayerId": "64219",
+            "profileUrl": "https://www.icc-cricket.com/rankings/64219/aiden-markram",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64219.png"
+          },
+          {
+            "rank": 44,
             "name": "Mohammad Rizwan",
             "team": "Pakistan",
             "rating": 532,
@@ -4659,14 +4648,24 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/20286.png"
           },
           {
-            "rank": 46,
+            "rank": 45,
             "name": "Gerhard Erasmus",
             "team": "Namibia",
-            "rating": 524,
-            "points": 524,
+            "rating": 526,
+            "points": 526,
             "iccPlayerId": "57890",
             "profileUrl": "https://www.icc-cricket.com/rankings/57890/gerhard-erasmus",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57890.png"
+          },
+          {
+            "rank": 46,
+            "name": "David Miller",
+            "team": "South Africa",
+            "rating": 524,
+            "points": 524,
+            "iccPlayerId": "5313",
+            "profileUrl": "https://www.icc-cricket.com/rankings/5313/david-miller",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/5313.png"
           },
           {
             "rank": 47,
@@ -4700,16 +4699,6 @@
           },
           {
             "rank": 50,
-            "name": "Tony de Zorzi",
-            "team": "South Africa",
-            "rating": 511,
-            "points": 511,
-            "iccPlayerId": "65523",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65523/tony-de-zorzi",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65523.png"
-          },
-          {
-            "rank": 51,
             "name": "Hashmatullah Shahidi",
             "team": "Afghanistan",
             "rating": 509,
@@ -4719,7 +4708,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/59902.png"
           },
           {
-            "rank": 52,
+            "rank": 51,
             "name": "Max O'Dowd",
             "team": "Netherlands",
             "rating": 504,
@@ -4729,7 +4718,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65585.png"
           },
           {
-            "rank": 53,
+            "rank": 52,
             "name": "Brandon McMullen",
             "team": "Scotland",
             "rating": 499,
@@ -4739,7 +4728,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/97960.png"
           },
           {
-            "rank": 54,
+            "rank": 53,
             "name": "Sherfane Rutherford",
             "team": "West Indies",
             "rating": 498,
@@ -4747,6 +4736,16 @@
             "iccPlayerId": "67285",
             "profileUrl": "https://www.icc-cricket.com/rankings/67285/sherfane-rutherford",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67285.png"
+          },
+          {
+            "rank": 54,
+            "name": "Tony de Zorzi",
+            "team": "South Africa",
+            "rating": 497,
+            "points": 497,
+            "iccPlayerId": "65523",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65523/tony-de-zorzi",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65523.png"
           },
           {
             "rank": 55,
@@ -4924,6 +4923,16 @@
           },
           {
             "rank": 72,
+            "name": "Lhuan-dre Pretorius",
+            "team": "South Africa",
+            "rating": 460,
+            "points": 460,
+            "iccPlayerId": "109249",
+            "profileUrl": "https://www.icc-cricket.com/rankings/109249/lhuan-dre-pretorius",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/109249.png"
+          },
+          {
+            "rank": 73,
             "name": "Mark Chapman",
             "team": "New Zealand",
             "rating": 449,
@@ -4933,7 +4942,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/60536.png"
           },
           {
-            "rank": 73,
+            "rank": 74,
             "name": "Avishka Fernando",
             "team": "Sri Lanka",
             "rating": 446,
@@ -4943,7 +4952,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65030.png"
           },
           {
-            "rank": 73,
+            "rank": 74,
             "rankTied": true,
             "name": "Ben Curran",
             "team": "Zimbabwe",
@@ -4954,18 +4963,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69908.png"
           },
           {
-            "rank": 75,
-            "name": "Litton Das",
-            "team": "Bangladesh",
-            "rating": 441,
-            "points": 441,
-            "iccPlayerId": "63206",
-            "profileUrl": "https://www.icc-cricket.com/rankings/63206/litton-das",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63206.png"
-          },
-          {
-            "rank": 75,
-            "rankTied": true,
+            "rank": 76,
             "name": "Monank Patel",
             "team": "USA",
             "rating": 441,
@@ -4988,15 +4986,14 @@
             "rank": 78,
             "name": "Mehidy Hasan Miraz",
             "team": "Bangladesh",
-            "rating": 430,
-            "points": 430,
+            "rating": 432,
+            "points": 432,
             "iccPlayerId": "63875",
             "profileUrl": "https://www.icc-cricket.com/rankings/63875/mehidy-hasan-miraz",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63875.png"
           },
           {
-            "rank": 78,
-            "rankTied": true,
+            "rank": 79,
             "name": "Cooper Connolly",
             "team": "Australia",
             "rating": 430,
@@ -5007,6 +5004,17 @@
           },
           {
             "rank": 80,
+            "name": "Litton Das",
+            "team": "Bangladesh",
+            "rating": 426,
+            "points": 426,
+            "iccPlayerId": "63206",
+            "profileUrl": "https://www.icc-cricket.com/rankings/63206/litton-das",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63206.png"
+          },
+          {
+            "rank": 80,
+            "rankTied": true,
             "name": "Sadeera Samarawickrama",
             "team": "Sri Lanka",
             "rating": 426,
@@ -5016,17 +5024,27 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63897.png"
           },
           {
-            "rank": 81,
-            "name": "Soumya Sarkar",
-            "team": "Bangladesh",
-            "rating": 423,
-            "points": 423,
-            "iccPlayerId": "61831",
-            "profileUrl": "https://www.icc-cricket.com/rankings/61831/soumya-sarkar",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/61831.png"
+            "rank": 82,
+            "name": "Tristan Stubbs",
+            "team": "South Africa",
+            "rating": 425,
+            "points": 425,
+            "iccPlayerId": "74761",
+            "profileUrl": "https://www.icc-cricket.com/rankings/74761/tristan-stubbs",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/74761.png"
           },
           {
-            "rank": 82,
+            "rank": 83,
+            "name": "Louren Steenkamp",
+            "team": "Namibia",
+            "rating": 424,
+            "points": 424,
+            "iccPlayerId": "67950",
+            "profileUrl": "https://www.icc-cricket.com/rankings/67950/louren-steenkamp",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67950.png"
+          },
+          {
+            "rank": 84,
             "name": "Justin Greaves",
             "team": "West Indies",
             "rating": 421,
@@ -5036,7 +5054,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57643.png"
           },
           {
-            "rank": 83,
+            "rank": 85,
+            "name": "Rahul Chopra",
+            "team": "United Arab Emirates",
+            "rating": 419,
+            "points": 419,
+            "iccPlayerId": "90522",
+            "profileUrl": "https://www.icc-cricket.com/rankings/90522/rahul-chopra",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/90522.png"
+          },
+          {
+            "rank": 86,
             "name": "John Campbell",
             "team": "West Indies",
             "rating": 417,
@@ -5046,7 +5074,29 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/60160.png"
           },
           {
-            "rank": 84,
+            "rank": 86,
+            "rankTied": true,
+            "name": "Jan Frylinck",
+            "team": "Namibia",
+            "rating": 417,
+            "points": 417,
+            "iccPlayerId": "57688",
+            "profileUrl": "https://www.icc-cricket.com/rankings/57688/jan-frylinck",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57688.png"
+          },
+          {
+            "rank": 88,
+            "name": "Rohit Paudel",
+            "team": "Nepal",
+            "rating": 416,
+            "points": 416,
+            "iccPlayerId": "68435",
+            "profileUrl": "https://www.icc-cricket.com/rankings/68435/rohit-paudel",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/68435.png"
+          },
+          {
+            "rank": 88,
+            "rankTied": true,
             "name": "Jacob Bethell",
             "team": "England",
             "rating": 416,
@@ -5056,27 +5106,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/85736.png"
           },
           {
-            "rank": 85,
-            "name": "Rohit Paudel",
-            "team": "Nepal",
-            "rating": 413,
-            "points": 413,
-            "iccPlayerId": "68435",
-            "profileUrl": "https://www.icc-cricket.com/rankings/68435/rohit-paudel",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/68435.png"
+            "rank": 90,
+            "name": "Soumya Sarkar",
+            "team": "Bangladesh",
+            "rating": 414,
+            "points": 414,
+            "iccPlayerId": "61831",
+            "profileUrl": "https://www.icc-cricket.com/rankings/61831/soumya-sarkar",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/61831.png"
           },
           {
-            "rank": 86,
-            "name": "Rahul Chopra",
-            "team": "United Arab Emirates",
-            "rating": 411,
-            "points": 411,
-            "iccPlayerId": "90522",
-            "profileUrl": "https://www.icc-cricket.com/rankings/90522/rahul-chopra",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/90522.png"
-          },
-          {
-            "rank": 87,
+            "rank": 91,
             "name": "Axar Patel",
             "team": "India",
             "rating": 410,
@@ -5086,18 +5126,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/62576.png"
           },
           {
-            "rank": 88,
-            "name": "Jan Frylinck",
-            "team": "Namibia",
-            "rating": 407,
-            "points": 407,
-            "iccPlayerId": "57688",
-            "profileUrl": "https://www.icc-cricket.com/rankings/57688/jan-frylinck",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57688.png"
+            "rank": 92,
+            "name": "Jaker Ali",
+            "team": "Bangladesh",
+            "rating": 408,
+            "points": 408,
+            "iccPlayerId": "65411",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65411/jaker-ali",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65411.png"
           },
           {
-            "rank": 88,
-            "rankTied": true,
+            "rank": 93,
             "name": "Brian Bennett",
             "team": "Zimbabwe",
             "rating": 407,
@@ -5107,7 +5146,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/87227.png"
           },
           {
-            "rank": 90,
+            "rank": 94,
             "name": "Bas de Leede",
             "team": "Netherlands",
             "rating": 406,
@@ -5117,17 +5156,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67717.png"
           },
           {
-            "rank": 91,
-            "name": "Dipendra Singh Airee",
-            "team": "Nepal",
-            "rating": 399,
-            "points": 399,
-            "iccPlayerId": "66061",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66061/dipendra-singh-airee",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66061.png"
+            "rank": 95,
+            "name": "Michael van Lingen",
+            "team": "Namibia",
+            "rating": 400,
+            "points": 400,
+            "iccPlayerId": "65992",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65992/michael-van-lingen",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65992.png"
           },
           {
-            "rank": 92,
+            "rank": 96,
             "name": "Shadab Khan",
             "team": "Pakistan",
             "rating": 398,
@@ -5137,7 +5176,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65739.png"
           },
           {
-            "rank": 92,
+            "rank": 96,
             "rankTied": true,
             "name": "Aasif Sheikh",
             "team": "Nepal",
@@ -5148,7 +5187,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67193.png"
           },
           {
-            "rank": 94,
+            "rank": 98,
             "name": "Lorcan Tucker",
             "team": "Ireland",
             "rating": 397,
@@ -5158,7 +5197,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66087.png"
           },
           {
-            "rank": 95,
+            "rank": 99,
             "name": "Mitchell Santner",
             "team": "New Zealand",
             "rating": 396,
@@ -5168,7 +5207,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57903.png"
           },
           {
-            "rank": 95,
+            "rank": 99,
             "rankTied": true,
             "name": "Shehan Jayasuriya",
             "team": "USA",
@@ -5177,49 +5216,6 @@
             "iccPlayerId": "56746",
             "profileUrl": "https://www.icc-cricket.com/rankings/56746/shehan-jayasuriya",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/56746.png"
-          },
-          {
-            "rank": 95,
-            "rankTied": true,
-            "name": "Corbin Bosch",
-            "team": "South Africa",
-            "rating": 396,
-            "points": 396,
-            "iccPlayerId": "63605",
-            "profileUrl": "https://www.icc-cricket.com/rankings/63605/corbin-bosch",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63605.png"
-          },
-          {
-            "rank": 98,
-            "name": "Michael van Lingen",
-            "team": "Namibia",
-            "rating": 391,
-            "points": 391,
-            "iccPlayerId": "65992",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65992/michael-van-lingen",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65992.png"
-          },
-          {
-            "rank": 98,
-            "rankTied": true,
-            "name": "Marco Jansen",
-            "team": "South Africa",
-            "rating": 391,
-            "points": 391,
-            "iccPlayerId": "69409",
-            "profileUrl": "https://www.icc-cricket.com/rankings/69409/marco-jansen",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69409.png"
-          },
-          {
-            "rank": 98,
-            "rankTied": true,
-            "name": "Louren Steenkamp",
-            "team": "Namibia",
-            "rating": 391,
-            "points": 391,
-            "iccPlayerId": "67950",
-            "profileUrl": "https://www.icc-cricket.com/rankings/67950/louren-steenkamp",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67950.png"
           }
         ],
         "topBowlers": [
@@ -5237,8 +5233,8 @@
             "rank": 2,
             "name": "Keshav Maharaj",
             "team": "South Africa",
-            "rating": 664,
-            "points": 664,
+            "rating": 651,
+            "points": 651,
             "iccPlayerId": "48607",
             "profileUrl": "https://www.icc-cricket.com/rankings/48607/keshav-maharaj",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/48607.png"
@@ -5286,6 +5282,16 @@
           },
           {
             "rank": 7,
+            "name": "Bernard Scholtz",
+            "team": "Namibia",
+            "rating": 597,
+            "points": 597,
+            "iccPlayerId": "59032",
+            "profileUrl": "https://www.icc-cricket.com/rankings/59032/bernard-scholtz",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/59032.png"
+          },
+          {
+            "rank": 8,
             "name": "Maheesh Theekshana",
             "team": "Sri Lanka",
             "rating": 595,
@@ -5293,16 +5299,6 @@
             "iccPlayerId": "69274",
             "profileUrl": "https://www.icc-cricket.com/rankings/69274/maheesh-theekshana",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69274.png"
-          },
-          {
-            "rank": 8,
-            "name": "Bernard Scholtz",
-            "team": "Namibia",
-            "rating": 593,
-            "points": 593,
-            "iccPlayerId": "59032",
-            "profileUrl": "https://www.icc-cricket.com/rankings/59032/bernard-scholtz",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/59032.png"
           },
           {
             "rank": 9,
@@ -5338,27 +5334,6 @@
           },
           {
             "rank": 12,
-            "name": "Mehidy Hasan Miraz",
-            "team": "Bangladesh",
-            "rating": 589,
-            "points": 589,
-            "iccPlayerId": "63875",
-            "profileUrl": "https://www.icc-cricket.com/rankings/63875/mehidy-hasan-miraz",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63875.png"
-          },
-          {
-            "rank": 13,
-            "name": "Taskin Ahmed",
-            "team": "Bangladesh",
-            "rating": 580,
-            "points": 580,
-            "iccPlayerId": "58314",
-            "profileUrl": "https://www.icc-cricket.com/rankings/58314/taskin-ahmed",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58314.png"
-          },
-          {
-            "rank": 13,
-            "rankTied": true,
             "name": "Kuldeep Yadav",
             "team": "India",
             "rating": 580,
@@ -5368,7 +5343,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63187.png"
           },
           {
-            "rank": 15,
+            "rank": 13,
             "name": "Gudakesh Motie",
             "team": "West Indies",
             "rating": 574,
@@ -5378,17 +5353,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64262.png"
           },
           {
-            "rank": 16,
-            "name": "Nahid Rana",
-            "team": "Bangladesh",
-            "rating": 573,
-            "points": 573,
-            "iccPlayerId": "89235",
-            "profileUrl": "https://www.icc-cricket.com/rankings/89235/nahid-rana",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/89235.png"
-          },
-          {
-            "rank": 17,
+            "rank": 14,
             "name": "Josh Hazlewood",
             "team": "Australia",
             "rating": 568,
@@ -5398,7 +5363,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4255.png"
           },
           {
-            "rank": 18,
+            "rank": 15,
             "name": "Axar Patel",
             "team": "India",
             "rating": 567,
@@ -5408,7 +5373,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/62576.png"
           },
           {
-            "rank": 18,
+            "rank": 15,
+            "rankTied": true,
+            "name": "Mehidy Hasan Miraz",
+            "team": "Bangladesh",
+            "rating": 567,
+            "points": 567,
+            "iccPlayerId": "63875",
+            "profileUrl": "https://www.icc-cricket.com/rankings/63875/mehidy-hasan-miraz",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63875.png"
+          },
+          {
+            "rank": 15,
             "rankTied": true,
             "name": "Arshdeep Singh",
             "team": "India",
@@ -5419,17 +5395,27 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67905.png"
           },
           {
-            "rank": 20,
-            "name": "Shoriful Islam",
+            "rank": 18,
+            "name": "Taskin Ahmed",
             "team": "Bangladesh",
             "rating": 564,
             "points": 564,
-            "iccPlayerId": "66332",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66332/shoriful-islam",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66332.png"
+            "iccPlayerId": "58314",
+            "profileUrl": "https://www.icc-cricket.com/rankings/58314/taskin-ahmed",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58314.png"
           },
           {
-            "rank": 21,
+            "rank": 19,
+            "name": "Nahid Rana",
+            "team": "Bangladesh",
+            "rating": 561,
+            "points": 561,
+            "iccPlayerId": "89235",
+            "profileUrl": "https://www.icc-cricket.com/rankings/89235/nahid-rana",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/89235.png"
+          },
+          {
+            "rank": 20,
             "name": "Nathan Ellis",
             "team": "Australia",
             "rating": 560,
@@ -5439,7 +5425,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70324.png"
           },
           {
-            "rank": 22,
+            "rank": 21,
             "name": "Dunith Wellalage",
             "team": "Sri Lanka",
             "rating": 552,
@@ -5447,6 +5433,16 @@
             "iccPlayerId": "69651",
             "profileUrl": "https://www.icc-cricket.com/rankings/69651/dunith-wellalage",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69651.png"
+          },
+          {
+            "rank": 22,
+            "name": "JJ Smit",
+            "team": "Namibia",
+            "rating": 547,
+            "points": 547,
+            "iccPlayerId": "57715",
+            "profileUrl": "https://www.icc-cricket.com/rankings/57715/jj-smit",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57715.png"
           },
           {
             "rank": 23,
@@ -5470,6 +5466,26 @@
           },
           {
             "rank": 25,
+            "name": "Shoriful Islam",
+            "team": "Bangladesh",
+            "rating": 542,
+            "points": 542,
+            "iccPlayerId": "66332",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66332/shoriful-islam",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66332.png"
+          },
+          {
+            "rank": 26,
+            "name": "Sandeep Lamichhane",
+            "team": "Nepal",
+            "rating": 541,
+            "points": 541,
+            "iccPlayerId": "66066",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66066/sandeep-lamichhane",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66066.png"
+          },
+          {
+            "rank": 27,
             "name": "Haris Rauf",
             "team": "Pakistan",
             "rating": 540,
@@ -5479,7 +5495,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70326.png"
           },
           {
-            "rank": 26,
+            "rank": 28,
             "name": "Asitha Fernando",
             "team": "Sri Lanka",
             "rating": 539,
@@ -5489,7 +5505,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65029.png"
           },
           {
-            "rank": 27,
+            "rank": 29,
             "name": "Mohammad Nabi",
             "team": "Afghanistan",
             "rating": 538,
@@ -5499,7 +5515,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/7797.png"
           },
           {
-            "rank": 28,
+            "rank": 30,
             "name": "AM Ghazanfar",
             "team": "Afghanistan",
             "rating": 537,
@@ -5509,7 +5525,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/96648.png"
           },
           {
-            "rank": 29,
+            "rank": 31,
             "name": "Mark Adair",
             "team": "Ireland",
             "rating": 536,
@@ -5519,7 +5535,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65690.png"
           },
           {
-            "rank": 30,
+            "rank": 32,
             "name": "Adil Rashid",
             "team": "England",
             "rating": 535,
@@ -5529,7 +5545,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4661.png"
           },
           {
-            "rank": 30,
+            "rank": 32,
             "rankTied": true,
             "name": "Shakeel Ahmed",
             "team": "Oman",
@@ -5540,7 +5556,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/90742.png"
           },
           {
-            "rank": 32,
+            "rank": 34,
             "name": "Adam Zampa",
             "team": "Australia",
             "rating": 533,
@@ -5548,26 +5564,6 @@
             "iccPlayerId": "58913",
             "profileUrl": "https://www.icc-cricket.com/rankings/58913/adam-zampa",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58913.png"
-          },
-          {
-            "rank": 33,
-            "name": "JJ Smit",
-            "team": "Namibia",
-            "rating": 532,
-            "points": 532,
-            "iccPlayerId": "57715",
-            "profileUrl": "https://www.icc-cricket.com/rankings/57715/jj-smit",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57715.png"
-          },
-          {
-            "rank": 34,
-            "name": "Sandeep Lamichhane",
-            "team": "Nepal",
-            "rating": 529,
-            "points": 529,
-            "iccPlayerId": "66066",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66066/sandeep-lamichhane",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66066.png"
           },
           {
             "rank": 35,
@@ -5651,6 +5647,16 @@
           },
           {
             "rank": 43,
+            "name": "Tanvir Islam",
+            "team": "Bangladesh",
+            "rating": 510,
+            "points": 510,
+            "iccPlayerId": "67289",
+            "profileUrl": "https://www.icc-cricket.com/rankings/67289/tanvir-islam",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67289.png"
+          },
+          {
+            "rank": 44,
             "name": "Jasprit Bumrah",
             "team": "India",
             "rating": 506,
@@ -5660,7 +5666,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63755.png"
           },
           {
-            "rank": 43,
+            "rank": 44,
             "rankTied": true,
             "name": "Michael Bracewell",
             "team": "New Zealand",
@@ -5671,27 +5677,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/62325.png"
           },
           {
-            "rank": 45,
+            "rank": 46,
             "name": "Mustafizur Rahman",
             "team": "Bangladesh",
-            "rating": 503,
-            "points": 503,
+            "rating": 501,
+            "points": 501,
             "iccPlayerId": "63881",
             "profileUrl": "https://www.icc-cricket.com/rankings/63881/mustafizur-rahman",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63881.png"
           },
           {
             "rank": 46,
-            "name": "Lalit Rajbanshi",
-            "team": "Nepal",
-            "rating": 502,
-            "points": 502,
-            "iccPlayerId": "45117",
-            "profileUrl": "https://www.icc-cricket.com/rankings/45117/lalit-rajbanshi",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/45117.png"
-          },
-          {
-            "rank": 47,
+            "rankTied": true,
             "name": "Kyle Jamieson",
             "team": "New Zealand",
             "rating": 501,
@@ -5702,13 +5699,13 @@
           },
           {
             "rank": 48,
-            "name": "Lungi Ngidi",
-            "team": "South Africa",
-            "rating": 494,
-            "points": 494,
-            "iccPlayerId": "64225",
-            "profileUrl": "https://www.icc-cricket.com/rankings/64225/lungi-ngidi",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64225.png"
+            "name": "Lalit Rajbanshi",
+            "team": "Nepal",
+            "rating": 497,
+            "points": 497,
+            "iccPlayerId": "45117",
+            "profileUrl": "https://www.icc-cricket.com/rankings/45117/lalit-rajbanshi",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/45117.png"
           },
           {
             "rank": 49,
@@ -5722,6 +5719,16 @@
           },
           {
             "rank": 50,
+            "name": "Lungi Ngidi",
+            "team": "South Africa",
+            "rating": 491,
+            "points": 491,
+            "iccPlayerId": "64225",
+            "profileUrl": "https://www.icc-cricket.com/rankings/64225/lungi-ngidi",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64225.png"
+          },
+          {
+            "rank": 51,
             "name": "Gurnoor Brar",
             "team": "India",
             "rating": 488,
@@ -5729,16 +5736,6 @@
             "iccPlayerId": "90572",
             "profileUrl": "https://www.icc-cricket.com/rankings/90572/gurnoor-brar",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/90572.png"
-          },
-          {
-            "rank": 51,
-            "name": "Tanvir Islam",
-            "team": "Bangladesh",
-            "rating": 487,
-            "points": 487,
-            "iccPlayerId": "67289",
-            "profileUrl": "https://www.icc-cricket.com/rankings/67289/tanvir-islam",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67289.png"
           },
           {
             "rank": 52,
@@ -5803,6 +5800,16 @@
           },
           {
             "rank": 58,
+            "name": "Jack Brassell",
+            "team": "Namibia",
+            "rating": 476,
+            "points": 476,
+            "iccPlayerId": "109224",
+            "profileUrl": "https://www.icc-cricket.com/rankings/109224/jack-brassell",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/109224.png"
+          },
+          {
+            "rank": 59,
             "name": "Prasidh Krishna",
             "team": "India",
             "rating": 473,
@@ -5812,7 +5819,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65702.png"
           },
           {
-            "rank": 59,
+            "rank": 60,
             "name": "Naseem Shah",
             "team": "Pakistan",
             "rating": 472,
@@ -5822,7 +5829,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69956.png"
           },
           {
-            "rank": 60,
+            "rank": 61,
             "name": "Mitchell Starc",
             "team": "Australia",
             "rating": 471,
@@ -5832,7 +5839,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10053.png"
           },
           {
-            "rank": 61,
+            "rank": 62,
             "name": "Andy McBrine",
             "team": "Ireland",
             "rating": 468,
@@ -5842,7 +5849,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63160.png"
           },
           {
-            "rank": 61,
+            "rank": 62,
             "rankTied": true,
             "name": "Matthew Forde",
             "team": "West Indies",
@@ -5851,16 +5858,6 @@
             "iccPlayerId": "74165",
             "profileUrl": "https://www.icc-cricket.com/rankings/74165/matthew-forde",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/74165.png"
-          },
-          {
-            "rank": 63,
-            "name": "Marco Jansen",
-            "team": "South Africa",
-            "rating": 466,
-            "points": 466,
-            "iccPlayerId": "69409",
-            "profileUrl": "https://www.icc-cricket.com/rankings/69409/marco-jansen",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69409.png"
           },
           {
             "rank": 64,
@@ -5874,16 +5871,26 @@
           },
           {
             "rank": 65,
-            "name": "Jack Brassell",
-            "team": "Namibia",
-            "rating": 456,
-            "points": 456,
-            "iccPlayerId": "109224",
-            "profileUrl": "https://www.icc-cricket.com/rankings/109224/jack-brassell",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/109224.png"
+            "name": "Kaleem Sana",
+            "team": "Canada",
+            "rating": 461,
+            "points": 461,
+            "iccPlayerId": "21948",
+            "profileUrl": "https://www.icc-cricket.com/rankings/21948/kaleem-sana",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/21948.png"
           },
           {
             "rank": 66,
+            "name": "Marco Jansen",
+            "team": "South Africa",
+            "rating": 456,
+            "points": 456,
+            "iccPlayerId": "69409",
+            "profileUrl": "https://www.icc-cricket.com/rankings/69409/marco-jansen",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69409.png"
+          },
+          {
+            "rank": 67,
             "name": "Harmeet Singh",
             "team": "USA",
             "rating": 454,
@@ -5893,7 +5900,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/36489.png"
           },
           {
-            "rank": 67,
+            "rank": 68,
+            "name": "Bjorn Fortuin",
+            "team": "South Africa",
+            "rating": 453,
+            "points": 453,
+            "iccPlayerId": "64282",
+            "profileUrl": "https://www.icc-cricket.com/rankings/64282/bjorn-fortuin",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64282.png"
+          },
+          {
+            "rank": 69,
             "name": "Jayden Lennox",
             "team": "New Zealand",
             "rating": 452,
@@ -5903,17 +5920,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/74133.png"
           },
           {
-            "rank": 68,
-            "name": "Bjorn Fortuin",
-            "team": "South Africa",
-            "rating": 449,
-            "points": 449,
-            "iccPlayerId": "64282",
-            "profileUrl": "https://www.icc-cricket.com/rankings/64282/bjorn-fortuin",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64282.png"
+            "rank": 70,
+            "name": "Aayan Afzal Khan",
+            "team": "United Arab Emirates",
+            "rating": 448,
+            "points": 448,
+            "iccPlayerId": "82579",
+            "profileUrl": "https://www.icc-cricket.com/rankings/82579/aayan-khan",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/82579.png"
           },
           {
-            "rank": 69,
+            "rank": 71,
             "name": "Roston Chase",
             "team": "West Indies",
             "rating": 441,
@@ -5923,7 +5940,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58071.png"
           },
           {
-            "rank": 70,
+            "rank": 71,
+            "rankTied": true,
+            "name": "Ruben Trumpelmann",
+            "team": "Namibia",
+            "rating": 441,
+            "points": 441,
+            "iccPlayerId": "67897",
+            "profileUrl": "https://www.icc-cricket.com/rankings/67897/ruben-trumpelmann",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67897.png"
+          },
+          {
+            "rank": 73,
             "name": "Jamie Overton",
             "team": "England",
             "rating": 438,
@@ -5933,28 +5961,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58482.png"
           },
           {
-            "rank": 71,
-            "name": "Ruben Trumpelmann",
-            "team": "Namibia",
-            "rating": 437,
-            "points": 437,
-            "iccPlayerId": "67897",
-            "profileUrl": "https://www.icc-cricket.com/rankings/67897/ruben-trumpelmann",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67897.png"
-          },
-          {
-            "rank": 71,
-            "rankTied": true,
-            "name": "Kaleem Sana",
-            "team": "Canada",
-            "rating": 437,
-            "points": 437,
-            "iccPlayerId": "21948",
-            "profileUrl": "https://www.icc-cricket.com/rankings/21948/kaleem-sana",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/21948.png"
-          },
-          {
-            "rank": 73,
+            "rank": 74,
             "name": "Arafat Minhas",
             "team": "Pakistan",
             "rating": 434,
@@ -5964,27 +5971,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/97990.png"
           },
           {
-            "rank": 74,
-            "name": "Nandre Burger",
-            "team": "South Africa",
-            "rating": 432,
-            "points": 432,
-            "iccPlayerId": "66195",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66195/nandre-burger",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66195.png"
-          },
-          {
             "rank": 75,
-            "name": "Aayan Afzal Khan",
-            "team": "United Arab Emirates",
-            "rating": 430,
-            "points": 430,
-            "iccPlayerId": "82579",
-            "profileUrl": "https://www.icc-cricket.com/rankings/82579/aayan-afzal-khan",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/82579.png"
-          },
-          {
-            "rank": 76,
             "name": "Will O'Rourke",
             "team": "New Zealand",
             "rating": 429,
@@ -5994,7 +5981,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/74400.png"
           },
           {
-            "rank": 77,
+            "rank": 76,
             "name": "Roelof van der Merwe",
             "team": "Netherlands",
             "rating": 426,
@@ -6004,7 +5991,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/5305.png"
           },
           {
-            "rank": 77,
+            "rank": 76,
             "rankTied": true,
             "name": "Brad Evans",
             "team": "Zimbabwe",
@@ -6015,7 +6002,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69377.png"
           },
           {
-            "rank": 79,
+            "rank": 78,
             "name": "Jeffrey Vandersay",
             "team": "Sri Lanka",
             "rating": 424,
@@ -6023,6 +6010,16 @@
             "iccPlayerId": "57709",
             "profileUrl": "https://www.icc-cricket.com/rankings/57709/jeffrey-vandersay",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57709.png"
+          },
+          {
+            "rank": 79,
+            "name": "Nandre Burger",
+            "team": "South Africa",
+            "rating": 423,
+            "points": 423,
+            "iccPlayerId": "66195",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66195/nandre-burger",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66195.png"
           },
           {
             "rank": 80,
@@ -6036,16 +6033,6 @@
           },
           {
             "rank": 81,
-            "name": "Dipendra Singh Airee",
-            "team": "Nepal",
-            "rating": 417,
-            "points": 417,
-            "iccPlayerId": "66061",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66061/dipendra-singh-airee",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66061.png"
-          },
-          {
-            "rank": 82,
             "name": "Akeal Hosein",
             "team": "West Indies",
             "rating": 415,
@@ -6056,17 +6043,6 @@
           },
           {
             "rank": 82,
-            "rankTied": true,
-            "name": "Nasum Ahmed",
-            "team": "Bangladesh",
-            "rating": 415,
-            "points": 415,
-            "iccPlayerId": "57999",
-            "profileUrl": "https://www.icc-cricket.com/rankings/57999/nasum-ahmed",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57999.png"
-          },
-          {
-            "rank": 84,
             "name": "Harshit Rana",
             "team": "India",
             "rating": 413,
@@ -6076,7 +6052,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/93526.png"
           },
           {
-            "rank": 85,
+            "rank": 83,
             "name": "Mohammad Wasim",
             "team": "Pakistan",
             "rating": 411,
@@ -6084,6 +6060,26 @@
             "iccPlayerId": "72232",
             "profileUrl": "https://www.icc-cricket.com/rankings/72232/mohammad-wasim",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/72232.png"
+          },
+          {
+            "rank": 84,
+            "name": "Dipendra Singh Airee",
+            "team": "Nepal",
+            "rating": 408,
+            "points": 408,
+            "iccPlayerId": "66061",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66061/dipendra-singh-airee",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66061.png"
+          },
+          {
+            "rank": 85,
+            "name": "Nasum Ahmed",
+            "team": "Bangladesh",
+            "rating": 406,
+            "points": 406,
+            "iccPlayerId": "57999",
+            "profileUrl": "https://www.icc-cricket.com/rankings/57999/nasum-ahmed",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57999.png"
           },
           {
             "rank": 86,
@@ -6108,16 +6104,6 @@
           },
           {
             "rank": 88,
-            "name": "Rishad Hossain",
-            "team": "Bangladesh",
-            "rating": 401,
-            "points": 401,
-            "iccPlayerId": "70203",
-            "profileUrl": "https://www.icc-cricket.com/rankings/70203/rishad-hossain",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70203.png"
-          },
-          {
-            "rank": 89,
             "name": "Saqib Mahmood",
             "team": "England",
             "rating": 396,
@@ -6127,7 +6113,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64948.png"
           },
           {
-            "rank": 90,
+            "rank": 89,
             "name": "Paul van Meekeren",
             "team": "Netherlands",
             "rating": 395,
@@ -6135,6 +6121,16 @@
             "iccPlayerId": "63893",
             "profileUrl": "https://www.icc-cricket.com/rankings/63893/paul-van-meekeren",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63893.png"
+          },
+          {
+            "rank": 90,
+            "name": "Rishad Hossain",
+            "team": "Bangladesh",
+            "rating": 393,
+            "points": 393,
+            "iccPlayerId": "70203",
+            "profileUrl": "https://www.icc-cricket.com/rankings/70203/rishad-hossain",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70203.png"
           },
           {
             "rank": 91,
@@ -6148,26 +6144,16 @@
           },
           {
             "rank": 92,
-            "name": "Saad Bin Zafar",
+            "name": "Harsh Thaker",
             "team": "Canada",
-            "rating": 390,
-            "points": 390,
-            "iccPlayerId": "40433",
-            "profileUrl": "https://www.icc-cricket.com/rankings/40433/saad-bin-zafar",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/40433.png"
+            "rating": 388,
+            "points": 388,
+            "iccPlayerId": "66021",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66021/harsh-thaker",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66021.png"
           },
           {
             "rank": 93,
-            "name": "Karan KC",
-            "team": "Nepal",
-            "rating": 389,
-            "points": 389,
-            "iccPlayerId": "65314",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65314/karan-kc",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65314.png"
-          },
-          {
-            "rank": 94,
             "name": "Mohammad Nawaz",
             "team": "Pakistan",
             "rating": 387,
@@ -6177,7 +6163,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57935.png"
           },
           {
-            "rank": 95,
+            "rank": 94,
             "name": "Sam Curran",
             "team": "England",
             "rating": 386,
@@ -6187,7 +6173,27 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65584.png"
           },
           {
+            "rank": 95,
+            "name": "Saad Bin Zafar",
+            "team": "Canada",
+            "rating": 382,
+            "points": 382,
+            "iccPlayerId": "40433",
+            "profileUrl": "https://www.icc-cricket.com/rankings/40433/saad-bin-zafar",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/40433.png"
+          },
+          {
             "rank": 96,
+            "name": "Karan KC",
+            "team": "Nepal",
+            "rating": 380,
+            "points": 380,
+            "iccPlayerId": "65314",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65314/karan-kc",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65314.png"
+          },
+          {
+            "rank": 97,
             "name": "Wellington Masakadza",
             "team": "Zimbabwe",
             "rating": 376,
@@ -6197,17 +6203,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63154.png"
           },
           {
-            "rank": 97,
-            "name": "Junaid Siddique",
-            "team": "United Arab Emirates",
-            "rating": 374,
-            "points": 374,
-            "iccPlayerId": "73675",
-            "profileUrl": "https://www.icc-cricket.com/rankings/73675/junaid-siddique",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/73675.png"
+            "rank": 98,
+            "name": "Corbin Bosch",
+            "team": "South Africa",
+            "rating": 371,
+            "points": 371,
+            "iccPlayerId": "63605",
+            "profileUrl": "https://www.icc-cricket.com/rankings/63605/corbin-bosch",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63605.png"
           },
           {
-            "rank": 98,
+            "rank": 99,
             "name": "Milind Kumar",
             "team": "USA",
             "rating": 370,
@@ -6217,24 +6223,14 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/14885.png"
           },
           {
-            "rank": 99,
-            "name": "Brydon Carse",
-            "team": "England",
-            "rating": 365,
-            "points": 365,
-            "iccPlayerId": "65090",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65090/brydon-carse",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65090.png"
-          },
-          {
             "rank": 100,
-            "name": "Corbin Bosch",
-            "team": "South Africa",
-            "rating": 363,
-            "points": 363,
-            "iccPlayerId": "63605",
-            "profileUrl": "https://www.icc-cricket.com/rankings/63605/corbin-bosch",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63605.png"
+            "name": "Junaid Siddique",
+            "team": "United Arab Emirates",
+            "rating": 367,
+            "points": 367,
+            "iccPlayerId": "73675",
+            "profileUrl": "https://www.icc-cricket.com/rankings/73675/junaid-siddique",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/73675.png"
           }
         ],
         "topAllRounders": [
@@ -6260,16 +6256,6 @@
           },
           {
             "rank": 3,
-            "name": "Mehidy Hasan Miraz",
-            "team": "Bangladesh",
-            "rating": 253,
-            "points": 253,
-            "iccPlayerId": "63875",
-            "profileUrl": "https://www.icc-cricket.com/rankings/63875/mehidy-hasan-miraz",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63875.png"
-          },
-          {
-            "rank": 4,
             "name": "Mohammad Nabi",
             "team": "Afghanistan",
             "rating": 251,
@@ -6279,7 +6265,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/7797.png"
           },
           {
-            "rank": 5,
+            "rank": 4,
             "name": "Rashid Khan",
             "team": "Afghanistan",
             "rating": 245,
@@ -6287,6 +6273,16 @@
             "iccPlayerId": "65748",
             "profileUrl": "https://www.icc-cricket.com/rankings/65748/rashid-khan",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65748.png"
+          },
+          {
+            "rank": 5,
+            "name": "Mehidy Hasan Miraz",
+            "team": "Bangladesh",
+            "rating": 244,
+            "points": 244,
+            "iccPlayerId": "63875",
+            "profileUrl": "https://www.icc-cricket.com/rankings/63875/mehidy-hasan-miraz",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63875.png"
           },
           {
             "rank": 6,
@@ -6381,26 +6377,6 @@
           },
           {
             "rank": 15,
-            "name": "Marco Jansen",
-            "team": "South Africa",
-            "rating": 182,
-            "points": 182,
-            "iccPlayerId": "69409",
-            "profileUrl": "https://www.icc-cricket.com/rankings/69409/marco-jansen",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69409.png"
-          },
-          {
-            "rank": 16,
-            "name": "Gerhard Erasmus",
-            "team": "Namibia",
-            "rating": 181,
-            "points": 181,
-            "iccPlayerId": "57890",
-            "profileUrl": "https://www.icc-cricket.com/rankings/57890/gerhard-erasmus",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57890.png"
-          },
-          {
-            "rank": 17,
             "name": "Shaheen Afridi",
             "team": "Pakistan",
             "rating": 175,
@@ -6410,7 +6386,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66833.png"
           },
           {
-            "rank": 18,
+            "rank": 16,
             "name": "Wanindu Hasaranga",
             "team": "Sri Lanka",
             "rating": 174,
@@ -6420,18 +6396,28 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65027.png"
           },
           {
-            "rank": 19,
-            "name": "Dipendra Singh Airee",
-            "team": "Nepal",
-            "rating": 166,
-            "points": 166,
-            "iccPlayerId": "66061",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66061/dipendra-singh-airee",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66061.png"
+            "rank": 16,
+            "rankTied": true,
+            "name": "Marco Jansen",
+            "team": "South Africa",
+            "rating": 174,
+            "points": 174,
+            "iccPlayerId": "69409",
+            "profileUrl": "https://www.icc-cricket.com/rankings/69409/marco-jansen",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69409.png"
+          },
+          {
+            "rank": 18,
+            "name": "Gerhard Erasmus",
+            "team": "Namibia",
+            "rating": 170,
+            "points": 170,
+            "iccPlayerId": "57890",
+            "profileUrl": "https://www.icc-cricket.com/rankings/57890/gerhard-erasmus",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57890.png"
           },
           {
             "rank": 19,
-            "rankTied": true,
             "name": "Dunith Wellalage",
             "team": "Sri Lanka",
             "rating": 166,
@@ -6441,14 +6427,24 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69651.png"
           },
           {
-            "rank": 21,
+            "rank": 20,
             "name": "JJ Smit",
             "team": "Namibia",
-            "rating": 161,
-            "points": 161,
+            "rating": 163,
+            "points": 163,
             "iccPlayerId": "57715",
             "profileUrl": "https://www.icc-cricket.com/rankings/57715/jj-smit",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57715.png"
+          },
+          {
+            "rank": 21,
+            "name": "Dipendra Singh Airee",
+            "team": "Nepal",
+            "rating": 159,
+            "points": 159,
+            "iccPlayerId": "66061",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66061/dipendra-singh-airee",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66061.png"
           },
           {
             "rank": 22,
@@ -6482,6 +6478,16 @@
           },
           {
             "rank": 25,
+            "name": "Keshav Maharaj",
+            "team": "South Africa",
+            "rating": 149,
+            "points": 149,
+            "iccPlayerId": "48607",
+            "profileUrl": "https://www.icc-cricket.com/rankings/48607/keshav-maharaj",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/48607.png"
+          },
+          {
+            "rank": 26,
             "name": "Ravindra Jadeja",
             "team": "India",
             "rating": 148,
@@ -6491,7 +6497,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/3850.png"
           },
           {
-            "rank": 25,
+            "rank": 26,
+            "rankTied": true,
+            "name": "Harsh Thaker",
+            "team": "Canada",
+            "rating": 148,
+            "points": 148,
+            "iccPlayerId": "66021",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66021/harsh-thaker",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66021.png"
+          },
+          {
+            "rank": 26,
             "rankTied": true,
             "name": "Gus Atkinson",
             "team": "England",
@@ -6502,7 +6519,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69416.png"
           },
           {
-            "rank": 27,
+            "rank": 29,
             "name": "Maheesh Theekshana",
             "team": "Sri Lanka",
             "rating": 145,
@@ -6512,7 +6529,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69274.png"
           },
           {
-            "rank": 28,
+            "rank": 30,
             "name": "Mark Adair",
             "team": "Ireland",
             "rating": 144,
@@ -6522,7 +6539,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65690.png"
           },
           {
-            "rank": 28,
+            "rank": 30,
             "rankTied": true,
             "name": "Jamie Overton",
             "team": "England",
@@ -6533,7 +6550,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58482.png"
           },
           {
-            "rank": 30,
+            "rank": 32,
             "name": "Arafat Minhas",
             "team": "Pakistan",
             "rating": 143,
@@ -6543,7 +6560,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/97990.png"
           },
           {
-            "rank": 30,
+            "rank": 32,
             "rankTied": true,
             "name": "Corbin Bosch",
             "team": "South Africa",
@@ -6554,7 +6571,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63605.png"
           },
           {
-            "rank": 32,
+            "rank": 34,
             "name": "Adil Rashid",
             "team": "England",
             "rating": 139,
@@ -6562,27 +6579,6 @@
             "iccPlayerId": "4661",
             "profileUrl": "https://www.icc-cricket.com/rankings/4661/adil-rashid",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4661.png"
-          },
-          {
-            "rank": 32,
-            "rankTied": true,
-            "name": "Aiden Markram",
-            "team": "South Africa",
-            "rating": 139,
-            "points": 139,
-            "iccPlayerId": "64219",
-            "profileUrl": "https://www.icc-cricket.com/rankings/64219/aiden-markram",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64219.png"
-          },
-          {
-            "rank": 34,
-            "name": "Keshav Maharaj",
-            "team": "South Africa",
-            "rating": 138,
-            "points": 138,
-            "iccPlayerId": "48607",
-            "profileUrl": "https://www.icc-cricket.com/rankings/48607/keshav-maharaj",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/48607.png"
           },
           {
             "rank": 35,
@@ -6638,13 +6634,13 @@
           },
           {
             "rank": 40,
-            "name": "Harsh Thaker",
-            "team": "Canada",
+            "name": "Aiden Markram",
+            "team": "South Africa",
             "rating": 133,
             "points": 133,
-            "iccPlayerId": "66021",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66021/harsh-thaker",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66021.png"
+            "iccPlayerId": "64219",
+            "profileUrl": "https://www.icc-cricket.com/rankings/64219/aiden-markram",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64219.png"
           },
           {
             "rank": 41,
@@ -6701,6 +6697,17 @@
           },
           {
             "rank": 46,
+            "name": "Bernard Scholtz",
+            "team": "Namibia",
+            "rating": 130,
+            "points": 130,
+            "iccPlayerId": "59032",
+            "profileUrl": "https://www.icc-cricket.com/rankings/59032/bernard-scholtz",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/59032.png"
+          },
+          {
+            "rank": 46,
+            "rankTied": true,
             "name": "Ruben Trumpelmann",
             "team": "Namibia",
             "rating": 130,
@@ -6721,7 +6728,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65050.png"
           },
           {
-            "rank": 48,
+            "rank": 49,
             "name": "Andy McBrine",
             "team": "Ireland",
             "rating": 129,
@@ -6731,18 +6738,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63160.png"
           },
           {
-            "rank": 48,
-            "rankTied": true,
-            "name": "Bernard Scholtz",
-            "team": "Namibia",
-            "rating": 129,
-            "points": 129,
-            "iccPlayerId": "59032",
-            "profileUrl": "https://www.icc-cricket.com/rankings/59032/bernard-scholtz",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/59032.png"
-          },
-          {
-            "rank": 48,
+            "rank": 49,
             "rankTied": true,
             "name": "Abrar Ahmed",
             "team": "Pakistan",
@@ -6829,8 +6825,8 @@
             "rank": 58,
             "name": "Lungi Ngidi",
             "team": "South Africa",
-            "rating": 121,
-            "points": 121,
+            "rating": 119,
+            "points": 119,
             "iccPlayerId": "64225",
             "profileUrl": "https://www.icc-cricket.com/rankings/64225/lungi-ngidi",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64225.png"
@@ -6930,13 +6926,13 @@
           },
           {
             "rank": 68,
-            "name": "Mustafizur Rahman",
-            "team": "Bangladesh",
+            "name": "Aayan Afzal Khan",
+            "team": "United Arab Emirates",
             "rating": 110,
             "points": 110,
-            "iccPlayerId": "63881",
-            "profileUrl": "https://www.icc-cricket.com/rankings/63881/mustafizur-rahman",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63881.png"
+            "iccPlayerId": "82579",
+            "profileUrl": "https://www.icc-cricket.com/rankings/82579/aayan-khan",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/82579.png"
           },
           {
             "rank": 68,
@@ -6951,16 +6947,17 @@
           },
           {
             "rank": 70,
-            "name": "Nahid Rana",
+            "name": "Mustafizur Rahman",
             "team": "Bangladesh",
-            "rating": 109,
-            "points": 109,
-            "iccPlayerId": "89235",
-            "profileUrl": "https://www.icc-cricket.com/rankings/89235/nahid-rana",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/89235.png"
+            "rating": 108,
+            "points": 108,
+            "iccPlayerId": "63881",
+            "profileUrl": "https://www.icc-cricket.com/rankings/63881/mustafizur-rahman",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63881.png"
           },
           {
-            "rank": 71,
+            "rank": 70,
+            "rankTied": true,
             "name": "Travis Head",
             "team": "Australia",
             "rating": 108,
@@ -6970,40 +6967,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/62023.png"
           },
           {
-            "rank": 72,
-            "name": "Lalit Rajbanshi",
+            "rank": 70,
+            "rankTied": true,
+            "name": "Sandeep Lamichhane",
             "team": "Nepal",
-            "rating": 106,
-            "points": 106,
-            "iccPlayerId": "45117",
-            "profileUrl": "https://www.icc-cricket.com/rankings/45117/lalit-rajbanshi",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/45117.png"
+            "rating": 108,
+            "points": 108,
+            "iccPlayerId": "66066",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66066/sandeep-lamichhane",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66066.png"
           },
           {
-            "rank": 72,
-            "rankTied": true,
-            "name": "Aayan Afzal Khan",
-            "team": "United Arab Emirates",
-            "rating": 106,
-            "points": 106,
-            "iccPlayerId": "82579",
-            "profileUrl": "https://www.icc-cricket.com/rankings/82579/aayan-afzal-khan",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/82579.png"
-          },
-          {
-            "rank": 72,
-            "rankTied": true,
-            "name": "Rishad Hossain",
-            "team": "Bangladesh",
-            "rating": 106,
-            "points": 106,
-            "iccPlayerId": "70203",
-            "profileUrl": "https://www.icc-cricket.com/rankings/70203/rishad-hossain",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70203.png"
-          },
-          {
-            "rank": 72,
-            "rankTied": true,
+            "rank": 73,
             "name": "AM Ghazanfar",
             "team": "Afghanistan",
             "rating": 106,
@@ -7013,7 +6988,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/96648.png"
           },
           {
-            "rank": 76,
+            "rank": 74,
+            "name": "Lalit Rajbanshi",
+            "team": "Nepal",
+            "rating": 105,
+            "points": 105,
+            "iccPlayerId": "45117",
+            "profileUrl": "https://www.icc-cricket.com/rankings/45117/lalit-rajbanshi",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/45117.png"
+          },
+          {
+            "rank": 74,
+            "rankTied": true,
             "name": "Nathan Ellis",
             "team": "Australia",
             "rating": 105,
@@ -7023,18 +7009,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70324.png"
           },
           {
-            "rank": 77,
-            "name": "Sandeep Lamichhane",
-            "team": "Nepal",
-            "rating": 104,
-            "points": 104,
-            "iccPlayerId": "66066",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66066/sandeep-lamichhane",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66066.png"
-          },
-          {
-            "rank": 77,
-            "rankTied": true,
+            "rank": 76,
             "name": "Matthew Forde",
             "team": "West Indies",
             "rating": 104,
@@ -7044,18 +7019,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/74165.png"
           },
           {
-            "rank": 79,
-            "name": "Karan KC",
-            "team": "Nepal",
-            "rating": 103,
-            "points": 103,
-            "iccPlayerId": "65314",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65314/karan-kc",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65314.png"
+            "rank": 76,
+            "rankTied": true,
+            "name": "Nahid Rana",
+            "team": "Bangladesh",
+            "rating": 104,
+            "points": 104,
+            "iccPlayerId": "89235",
+            "profileUrl": "https://www.icc-cricket.com/rankings/89235/nahid-rana",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/89235.png"
           },
           {
-            "rank": 79,
-            "rankTied": true,
+            "rank": 78,
             "name": "Xavier Bartlett",
             "team": "Australia",
             "rating": 103,
@@ -7065,7 +7040,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66516.png"
           },
           {
-            "rank": 81,
+            "rank": 79,
+            "name": "Rishad Hossain",
+            "team": "Bangladesh",
+            "rating": 102,
+            "points": 102,
+            "iccPlayerId": "70203",
+            "profileUrl": "https://www.icc-cricket.com/rankings/70203/rishad-hossain",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70203.png"
+          },
+          {
+            "rank": 80,
             "name": "Daryl Mitchell",
             "team": "New Zealand",
             "rating": 101,
@@ -7075,7 +7060,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57444.png"
           },
           {
-            "rank": 81,
+            "rank": 80,
             "rankTied": true,
             "name": "Nosthush Kenjige",
             "team": "USA",
@@ -7086,7 +7071,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67389.png"
           },
           {
-            "rank": 83,
+            "rank": 82,
             "name": "Cameron Green",
             "team": "Australia",
             "rating": 100,
@@ -7096,7 +7081,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66870.png"
           },
           {
-            "rank": 84,
+            "rank": 83,
             "name": "Logan van Beek",
             "team": "Netherlands",
             "rating": 98,
@@ -7106,7 +7091,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10176.png"
           },
           {
-            "rank": 84,
+            "rank": 83,
             "rankTied": true,
             "name": "Harry Tector",
             "team": "Ireland",
@@ -7115,6 +7100,16 @@
             "iccPlayerId": "66085",
             "profileUrl": "https://www.icc-cricket.com/rankings/66085/harry-tector",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66085.png"
+          },
+          {
+            "rank": 85,
+            "name": "Karan KC",
+            "team": "Nepal",
+            "rating": 96,
+            "points": 96,
+            "iccPlayerId": "65314",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65314/karan-kc",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65314.png"
           },
           {
             "rank": 86,
@@ -7137,18 +7132,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65859.png"
           },
           {
-            "rank": 87,
-            "rankTied": true,
-            "name": "Gulshan Jha",
-            "team": "Nepal",
-            "rating": 94,
-            "points": 94,
-            "iccPlayerId": "87400",
-            "profileUrl": "https://www.icc-cricket.com/rankings/87400/gulshan-jha",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/87400.png"
-          },
-          {
-            "rank": 89,
+            "rank": 88,
             "name": "Safyaan Sharif",
             "team": "Scotland",
             "rating": 93,
@@ -7158,7 +7142,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/56957.png"
           },
           {
-            "rank": 89,
+            "rank": 88,
             "rankTied": true,
             "name": "Shakeel Ahmed",
             "team": "Oman",
@@ -7169,7 +7153,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/90742.png"
           },
           {
-            "rank": 91,
+            "rank": 90,
             "name": "Matt Henry",
             "team": "New Zealand",
             "rating": 92,
@@ -7180,17 +7164,6 @@
           },
           {
             "rank": 91,
-            "rankTied": true,
-            "name": "Shoriful Islam",
-            "team": "Bangladesh",
-            "rating": 92,
-            "points": 92,
-            "iccPlayerId": "66332",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66332/shoriful-islam",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66332.png"
-          },
-          {
-            "rank": 93,
             "name": "Saurabh Netravalkar",
             "team": "USA",
             "rating": 91,
@@ -7200,7 +7173,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63509.png"
           },
           {
-            "rank": 93,
+            "rank": 91,
             "rankTied": true,
             "name": "Gurnoor Brar",
             "team": "India",
@@ -7211,7 +7184,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/90572.png"
           },
           {
-            "rank": 95,
+            "rank": 93,
             "name": "Mohammad Nawaz",
             "team": "Pakistan",
             "rating": 90,
@@ -7221,18 +7194,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57935.png"
           },
           {
-            "rank": 95,
-            "rankTied": true,
-            "name": "Saad Bin Zafar",
-            "team": "Canada",
-            "rating": 90,
-            "points": 90,
-            "iccPlayerId": "40433",
-            "profileUrl": "https://www.icc-cricket.com/rankings/40433/saad-bin-zafar",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/40433.png"
-          },
-          {
-            "rank": 95,
+            "rank": 93,
             "rankTied": true,
             "name": "Prasidh Krishna",
             "team": "India",
@@ -7243,7 +7205,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65702.png"
           },
           {
-            "rank": 98,
+            "rank": 95,
+            "name": "Taskin Ahmed",
+            "team": "Bangladesh",
+            "rating": 89,
+            "points": 89,
+            "iccPlayerId": "58314",
+            "profileUrl": "https://www.icc-cricket.com/rankings/58314/taskin-ahmed",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58314.png"
+          },
+          {
+            "rank": 95,
+            "rankTied": true,
             "name": "Wessly Madhevere",
             "team": "Zimbabwe",
             "rating": 89,
@@ -7253,7 +7226,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65847.png"
           },
           {
-            "rank": 99,
+            "rank": 95,
+            "rankTied": true,
+            "name": "Gulshan Jha",
+            "team": "Nepal",
+            "rating": 89,
+            "points": 89,
+            "iccPlayerId": "87400",
+            "profileUrl": "https://www.icc-cricket.com/rankings/87400/gulshan-jha",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/87400.png"
+          },
+          {
+            "rank": 98,
             "name": "Mitchell Marsh",
             "team": "Australia",
             "rating": 88,
@@ -7263,7 +7247,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10094.png"
           },
           {
-            "rank": 99,
+            "rank": 98,
             "rankTied": true,
             "name": "Liam Dawson",
             "team": "England",
@@ -7272,34 +7256,46 @@
             "iccPlayerId": "4266",
             "profileUrl": "https://www.icc-cricket.com/rankings/4266/liam-dawson",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4266.png"
+          },
+          {
+            "rank": 100,
+            "name": "Shoriful Islam",
+            "team": "Bangladesh",
+            "rating": 87,
+            "points": 87,
+            "iccPlayerId": "66332",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66332/shoriful-islam",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66332.png"
           }
         ],
         "topBangladeshBatsman": {
-          "rank": 24,
+          "rank": 28,
+          "rankTied": true,
           "name": "Towhid Hridoy",
           "team": "Bangladesh",
-          "rating": 592,
-          "points": 592,
+          "rating": 571,
+          "points": 571,
           "iccPlayerId": "67719",
           "profileUrl": "https://www.icc-cricket.com/rankings/67719/towhid-hridoy",
           "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67719.png"
         },
         "topBangladeshBowler": {
-          "rank": 12,
+          "rank": 15,
+          "rankTied": true,
           "name": "Mehidy Hasan Miraz",
           "team": "Bangladesh",
-          "rating": 589,
-          "points": 589,
+          "rating": 567,
+          "points": 567,
           "iccPlayerId": "63875",
           "profileUrl": "https://www.icc-cricket.com/rankings/63875/mehidy-hasan-miraz",
           "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63875.png"
         },
         "topBangladeshAllRounder": {
-          "rank": 3,
+          "rank": 5,
           "name": "Mehidy Hasan Miraz",
           "team": "Bangladesh",
-          "rating": 253,
-          "points": 253,
+          "rating": 244,
+          "points": 244,
           "iccPlayerId": "63875",
           "profileUrl": "https://www.icc-cricket.com/rankings/63875/mehidy-hasan-miraz",
           "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63875.png"
@@ -7340,13 +7336,13 @@
           },
           {
             "rank": 4,
-            "name": "Harry Brook",
-            "team": "England",
-            "rating": 791,
-            "points": 791,
-            "iccPlayerId": "66374",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66374/harry-brook",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66374.png"
+            "name": "Mitchell Marsh",
+            "team": "Australia",
+            "rating": 804,
+            "points": 804,
+            "iccPlayerId": "10094",
+            "profileUrl": "https://www.icc-cricket.com/rankings/10094/mitchell-marsh",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10094.png"
           },
           {
             "rank": 5,
@@ -7360,6 +7356,16 @@
           },
           {
             "rank": 6,
+            "name": "Harry Brook",
+            "team": "England",
+            "rating": 783,
+            "points": 783,
+            "iccPlayerId": "66374",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66374/harry-brook",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66374.png"
+          },
+          {
+            "rank": 7,
             "name": "Shreyas Iyer",
             "team": "India",
             "rating": 777,
@@ -7367,16 +7373,6 @@
             "iccPlayerId": "63961",
             "profileUrl": "https://www.icc-cricket.com/rankings/63961/shreyas-iyer",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63961.png"
-          },
-          {
-            "rank": 7,
-            "name": "Mitchell Marsh",
-            "team": "Australia",
-            "rating": 760,
-            "points": 760,
-            "iccPlayerId": "10094",
-            "profileUrl": "https://www.icc-cricket.com/rankings/10094/mitchell-marsh",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10094.png"
           },
           {
             "rank": 8,
@@ -7392,8 +7388,8 @@
             "rank": 9,
             "name": "Jos Buttler",
             "team": "England",
-            "rating": 758,
-            "points": 758,
+            "rating": 750,
+            "points": 750,
             "iccPlayerId": "9782",
             "profileUrl": "https://www.icc-cricket.com/rankings/9782/jos-buttler",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/9782.png"
@@ -7402,8 +7398,8 @@
             "rank": 10,
             "name": "Phil Salt",
             "team": "England",
-            "rating": 755,
-            "points": 755,
+            "rating": 741,
+            "points": 741,
             "iccPlayerId": "65632",
             "profileUrl": "https://www.icc-cricket.com/rankings/65632/phil-salt",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65632.png"
@@ -7440,16 +7436,6 @@
           },
           {
             "rank": 14,
-            "name": "Travis Head",
-            "team": "Australia",
-            "rating": 652,
-            "points": 652,
-            "iccPlayerId": "62023",
-            "profileUrl": "https://www.icc-cricket.com/rankings/62023/travis-head",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/62023.png"
-          },
-          {
-            "rank": 15,
             "name": "Brian Bennett",
             "team": "Zimbabwe",
             "rating": 650,
@@ -7457,6 +7443,16 @@
             "iccPlayerId": "87227",
             "profileUrl": "https://www.icc-cricket.com/rankings/87227/brian-bennett",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/87227.png"
+          },
+          {
+            "rank": 15,
+            "name": "Travis Head",
+            "team": "Australia",
+            "rating": 646,
+            "points": 646,
+            "iccPlayerId": "62023",
+            "profileUrl": "https://www.icc-cricket.com/rankings/62023/travis-head",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/62023.png"
           },
           {
             "rank": 16,
@@ -7490,16 +7486,6 @@
           },
           {
             "rank": 19,
-            "name": "Jacob Bethell",
-            "team": "England",
-            "rating": 632,
-            "points": 632,
-            "iccPlayerId": "85736",
-            "profileUrl": "https://www.icc-cricket.com/rankings/85736/jacob-bethell",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/85736.png"
-          },
-          {
-            "rank": 20,
             "name": "Connor Esterhuizen",
             "team": "South Africa",
             "rating": 627,
@@ -7507,6 +7493,16 @@
             "iccPlayerId": "92850",
             "profileUrl": "https://www.icc-cricket.com/rankings/92850/connor-esterhuizen",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/92850.png"
+          },
+          {
+            "rank": 20,
+            "name": "Jacob Bethell",
+            "team": "England",
+            "rating": 626,
+            "points": 626,
+            "iccPlayerId": "85736",
+            "profileUrl": "https://www.icc-cricket.com/rankings/85736/jacob-bethell",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/85736.png"
           },
           {
             "rank": 21,
@@ -7590,16 +7586,6 @@
           },
           {
             "rank": 29,
-            "name": "Tim David",
-            "team": "Australia",
-            "rating": 605,
-            "points": 605,
-            "iccPlayerId": "67402",
-            "profileUrl": "https://www.icc-cricket.com/rankings/67402/tim-david",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67402.png"
-          },
-          {
-            "rank": 30,
             "name": "Aiden Markram",
             "team": "South Africa",
             "rating": 598,
@@ -7607,6 +7593,16 @@
             "iccPlayerId": "64219",
             "profileUrl": "https://www.icc-cricket.com/rankings/64219/aiden-markram",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64219.png"
+          },
+          {
+            "rank": 30,
+            "name": "Tim David",
+            "team": "Australia",
+            "rating": 597,
+            "points": 597,
+            "iccPlayerId": "67402",
+            "profileUrl": "https://www.icc-cricket.com/rankings/67402/tim-david",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67402.png"
           },
           {
             "rank": 31,
@@ -7650,16 +7646,6 @@
           },
           {
             "rank": 35,
-            "name": "Tom Banton",
-            "team": "England",
-            "rating": 560,
-            "points": 560,
-            "iccPlayerId": "66923",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66923/tom-banton",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66923.png"
-          },
-          {
-            "rank": 36,
             "name": "Rovman Powell",
             "team": "West Indies",
             "rating": 556,
@@ -7669,7 +7655,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65291.png"
           },
           {
-            "rank": 36,
+            "rank": 35,
             "rankTied": true,
             "name": "Suryakumar Yadav",
             "team": "India",
@@ -7680,7 +7666,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/11803.png"
           },
           {
-            "rank": 38,
+            "rank": 37,
             "name": "Lhuan-dre Pretorius",
             "team": "South Africa",
             "rating": 555,
@@ -7690,7 +7676,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/109249.png"
           },
           {
-            "rank": 39,
+            "rank": 38,
             "name": "Kamil Mishara",
             "team": "Sri Lanka",
             "rating": 553,
@@ -7700,7 +7686,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69647.png"
           },
           {
-            "rank": 40,
+            "rank": 39,
             "name": "Sikandar Raza",
             "team": "Zimbabwe",
             "rating": 552,
@@ -7710,7 +7696,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/25422.png"
           },
           {
-            "rank": 41,
+            "rank": 40,
             "name": "Muhammad Waseem",
             "team": "United Arab Emirates",
             "rating": 551,
@@ -7720,18 +7706,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/79405.png"
           },
           {
-            "rank": 42,
-            "name": "Josh Inglis",
-            "team": "Australia",
-            "rating": 550,
-            "points": 550,
-            "iccPlayerId": "65893",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65893/josh-inglis",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65893.png"
-          },
-          {
-            "rank": 42,
-            "rankTied": true,
+            "rank": 41,
             "name": "Saim Ayub",
             "team": "Pakistan",
             "rating": 550,
@@ -7741,17 +7716,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70241.png"
           },
           {
-            "rank": 44,
-            "name": "Cameron Green",
-            "team": "Australia",
-            "rating": 549,
-            "points": 549,
-            "iccPlayerId": "66870",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66870/cameron-green",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66870.png"
+            "rank": 42,
+            "name": "Tom Banton",
+            "team": "England",
+            "rating": 546,
+            "points": 546,
+            "iccPlayerId": "66923",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66923/tom-banton",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66923.png"
           },
           {
-            "rank": 45,
+            "rank": 43,
             "name": "Quinton de Kock",
             "team": "South Africa",
             "rating": 545,
@@ -7759,6 +7734,27 @@
             "iccPlayerId": "28035",
             "profileUrl": "https://www.icc-cricket.com/rankings/28035/quinton-de-kock",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/28035.png"
+          },
+          {
+            "rank": 43,
+            "rankTied": true,
+            "name": "Josh Inglis",
+            "team": "Australia",
+            "rating": 545,
+            "points": 545,
+            "iccPlayerId": "65893",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65893/josh-inglis",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65893.png"
+          },
+          {
+            "rank": 45,
+            "name": "Cameron Green",
+            "team": "Australia",
+            "rating": 543,
+            "points": 543,
+            "iccPlayerId": "66870",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66870/cameron-green",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66870.png"
           },
           {
             "rank": 46,
@@ -7957,7 +7953,7 @@
           {
             "rank": 63,
             "rankTied": true,
-            "name": "Yuvraj Samra",
+            "name": "Yuvraaj Samra",
             "team": "Canada",
             "rating": 500,
             "points": 500,
@@ -8049,16 +8045,6 @@
           },
           {
             "rank": 74,
-            "name": "Glenn Maxwell",
-            "team": "Australia",
-            "rating": 479,
-            "points": 479,
-            "iccPlayerId": "10085",
-            "profileUrl": "https://www.icc-cricket.com/rankings/10085/glenn-maxwell",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10085.png"
-          },
-          {
-            "rank": 75,
             "name": "Paul Stirling",
             "team": "Ireland",
             "rating": 477,
@@ -8068,7 +8054,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4476.png"
           },
           {
-            "rank": 76,
+            "rank": 75,
             "name": "Lorcan Tucker",
             "team": "Ireland",
             "rating": 475,
@@ -8078,7 +8064,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66087.png"
           },
           {
-            "rank": 76,
+            "rank": 75,
             "rankTied": true,
             "name": "Ijaz Ahmadzai",
             "team": "Afghanistan",
@@ -8089,7 +8075,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/87743.png"
           },
           {
-            "rank": 78,
+            "rank": 77,
+            "name": "Glenn Maxwell",
+            "team": "Australia",
+            "rating": 474,
+            "points": 474,
+            "iccPlayerId": "10085",
+            "profileUrl": "https://www.icc-cricket.com/rankings/10085/glenn-maxwell",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10085.png"
+          },
+          {
+            "rank": 77,
+            "rankTied": true,
             "name": "Sediqullah Atal",
             "team": "Afghanistan",
             "rating": 474,
@@ -8133,34 +8130,14 @@
             "rank": 82,
             "name": "Will Jacks",
             "team": "England",
-            "rating": 470,
-            "points": 470,
+            "rating": 465,
+            "points": 465,
             "iccPlayerId": "66927",
             "profileUrl": "https://www.icc-cricket.com/rankings/66927/will-jacks",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66927.png"
           },
           {
             "rank": 83,
-            "name": "Aneurin Donald",
-            "team": "England",
-            "rating": 468,
-            "points": 468,
-            "iccPlayerId": "64817",
-            "profileUrl": "https://www.icc-cricket.com/rankings/64817/aneurin-donald",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64817.png"
-          },
-          {
-            "rank": 84,
-            "name": "Matt Renshaw",
-            "team": "Australia",
-            "rating": 462,
-            "points": 462,
-            "iccPlayerId": "65050",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65050/matt-renshaw",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65050.png"
-          },
-          {
-            "rank": 85,
             "name": "Benjamin Manenti",
             "team": "Italy",
             "rating": 461,
@@ -8170,7 +8147,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70728.png"
           },
           {
-            "rank": 86,
+            "rank": 84,
+            "name": "Matt Renshaw",
+            "team": "Australia",
+            "rating": 457,
+            "points": 457,
+            "iccPlayerId": "65050",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65050/matt-renshaw",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65050.png"
+          },
+          {
+            "rank": 85,
             "name": "Mark Chapman",
             "team": "New Zealand",
             "rating": 456,
@@ -8180,7 +8167,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/60536.png"
           },
           {
-            "rank": 86,
+            "rank": 85,
             "rankTied": true,
             "name": "Ross Adair",
             "team": "Ireland",
@@ -8191,17 +8178,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/80575.png"
           },
           {
-            "rank": 88,
-            "name": "Ben Duckett",
-            "team": "England",
-            "rating": 455,
-            "points": 455,
-            "iccPlayerId": "63082",
-            "profileUrl": "https://www.icc-cricket.com/rankings/63082/ben-duckett",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63082.png"
-          },
-          {
-            "rank": 89,
+            "rank": 87,
             "name": "Rohit Paudel",
             "team": "Nepal",
             "rating": 452,
@@ -8211,7 +8188,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/68435.png"
           },
           {
-            "rank": 90,
+            "rank": 88,
             "name": "Jan Frylinck",
             "team": "Namibia",
             "rating": 451,
@@ -8221,7 +8198,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57688.png"
           },
           {
-            "rank": 90,
+            "rank": 88,
             "rankTied": true,
             "name": "Devon Conway",
             "team": "New Zealand",
@@ -8232,17 +8209,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/13177.png"
           },
           {
-            "rank": 92,
-            "name": "Marcus Stoinis",
-            "team": "Australia",
-            "rating": 446,
-            "points": 446,
-            "iccPlayerId": "4311",
-            "profileUrl": "https://www.icc-cricket.com/rankings/4311/marcus-stoinis",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4311.png"
+            "rank": 90,
+            "name": "Ben Duckett",
+            "team": "England",
+            "rating": 450,
+            "points": 450,
+            "iccPlayerId": "63082",
+            "profileUrl": "https://www.icc-cricket.com/rankings/63082/ben-duckett",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63082.png"
           },
           {
-            "rank": 93,
+            "rank": 91,
             "name": "Darwish Rasooli",
             "team": "Afghanistan",
             "rating": 442,
@@ -8252,7 +8229,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67547.png"
           },
           {
-            "rank": 94,
+            "rank": 92,
+            "name": "Marcus Stoinis",
+            "team": "Australia",
+            "rating": 441,
+            "points": 441,
+            "iccPlayerId": "4311",
+            "profileUrl": "https://www.icc-cricket.com/rankings/4311/marcus-stoinis",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4311.png"
+          },
+          {
+            "rank": 93,
             "name": "Mohammad Nabi",
             "team": "Afghanistan",
             "rating": 438,
@@ -8262,7 +8249,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/7797.png"
           },
           {
-            "rank": 94,
+            "rank": 93,
             "rankTied": true,
             "name": "Anshy Rath",
             "team": "Hong Kong, China",
@@ -8273,7 +8260,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65108.png"
           },
           {
-            "rank": 96,
+            "rank": 95,
             "name": "Bevon Jacobs",
             "team": "New Zealand",
             "rating": 436,
@@ -8283,7 +8270,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/115918.png"
           },
           {
-            "rank": 97,
+            "rank": 96,
             "name": "David Miller",
             "team": "South Africa",
             "rating": 435,
@@ -8293,7 +8280,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/5313.png"
           },
           {
-            "rank": 98,
+            "rank": 97,
             "name": "Charith Asalanka",
             "team": "Sri Lanka",
             "rating": 430,
@@ -8303,7 +8290,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65038.png"
           },
           {
-            "rank": 99,
+            "rank": 98,
             "name": "Shayan Jahangir",
             "team": "USA",
             "rating": 425,
@@ -8313,7 +8300,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64154.png"
           },
           {
-            "rank": 100,
+            "rank": 99,
             "name": "Roston Chase",
             "team": "West Indies",
             "rating": 422,
@@ -8321,22 +8308,22 @@
             "iccPlayerId": "58071",
             "profileUrl": "https://www.icc-cricket.com/rankings/58071/roston-chase",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58071.png"
+          },
+          {
+            "rank": 99,
+            "rankTied": true,
+            "name": "Romario Shepherd",
+            "team": "West Indies",
+            "rating": 422,
+            "points": 422,
+            "iccPlayerId": "66243",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66243/romario-shepherd",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66243.png"
           }
         ],
         "topBowlers": [
           {
             "rank": 1,
-            "name": "Adil Rashid",
-            "team": "England",
-            "rating": 731,
-            "points": 731,
-            "iccPlayerId": "4661",
-            "profileUrl": "https://www.icc-cricket.com/rankings/4661/adil-rashid",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4661.png"
-          },
-          {
-            "rank": 1,
-            "rankTied": true,
             "name": "Rashid Khan",
             "team": "Afghanistan",
             "rating": 731,
@@ -8344,6 +8331,16 @@
             "iccPlayerId": "65748",
             "profileUrl": "https://www.icc-cricket.com/rankings/65748/rashid-khan",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65748.png"
+          },
+          {
+            "rank": 2,
+            "name": "Adil Rashid",
+            "team": "England",
+            "rating": 721,
+            "points": 721,
+            "iccPlayerId": "4661",
+            "profileUrl": "https://www.icc-cricket.com/rankings/4661/adil-rashid",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4661.png"
           },
           {
             "rank": 3,
@@ -8359,8 +8356,8 @@
             "rank": 4,
             "name": "Adam Zampa",
             "team": "Australia",
-            "rating": 683,
-            "points": 683,
+            "rating": 687,
+            "points": 687,
             "iccPlayerId": "58913",
             "profileUrl": "https://www.icc-cricket.com/rankings/58913/adam-zampa",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58913.png"
@@ -8379,8 +8376,8 @@
             "rank": 6,
             "name": "Jamie Overton",
             "team": "England",
-            "rating": 675,
-            "points": 675,
+            "rating": 671,
+            "points": 671,
             "iccPlayerId": "58482",
             "profileUrl": "https://www.icc-cricket.com/rankings/58482/jamie-overton",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58482.png"
@@ -8389,8 +8386,8 @@
             "rank": 7,
             "name": "Liam Dawson",
             "team": "England",
-            "rating": 667,
-            "points": 667,
+            "rating": 664,
+            "points": 664,
             "iccPlayerId": "4266",
             "profileUrl": "https://www.icc-cricket.com/rankings/4266/liam-dawson",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4266.png"
@@ -8419,8 +8416,8 @@
             "rank": 10,
             "name": "Nathan Ellis",
             "team": "Australia",
-            "rating": 648,
-            "points": 648,
+            "rating": 642,
+            "points": 642,
             "iccPlayerId": "70324",
             "profileUrl": "https://www.icc-cricket.com/rankings/70324/nathan-ellis",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70324.png"
@@ -8538,16 +8535,6 @@
           },
           {
             "rank": 22,
-            "name": "Jofra Archer",
-            "team": "England",
-            "rating": 612,
-            "points": 612,
-            "iccPlayerId": "64254",
-            "profileUrl": "https://www.icc-cricket.com/rankings/64254/jofra-archer",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64254.png"
-          },
-          {
-            "rank": 23,
             "name": "Jacob Duffy",
             "team": "New Zealand",
             "rating": 610,
@@ -8557,7 +8544,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57672.png"
           },
           {
-            "rank": 24,
+            "rank": 23,
             "name": "Gudakesh Motie",
             "team": "West Indies",
             "rating": 609,
@@ -8567,7 +8554,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64262.png"
           },
           {
-            "rank": 25,
+            "rank": 24,
             "name": "Maheesh Theekshana",
             "team": "Sri Lanka",
             "rating": 608,
@@ -8577,7 +8564,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69274.png"
           },
           {
-            "rank": 26,
+            "rank": 25,
             "name": "Mustafizur Rahman",
             "team": "Bangladesh",
             "rating": 606,
@@ -8585,6 +8572,17 @@
             "iccPlayerId": "63881",
             "profileUrl": "https://www.icc-cricket.com/rankings/63881/mustafizur-rahman",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63881.png"
+          },
+          {
+            "rank": 25,
+            "rankTied": true,
+            "name": "Jofra Archer",
+            "team": "England",
+            "rating": 606,
+            "points": 606,
+            "iccPlayerId": "64254",
+            "profileUrl": "https://www.icc-cricket.com/rankings/64254/jofra-archer",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64254.png"
           },
           {
             "rank": 27,
@@ -8628,6 +8626,16 @@
           },
           {
             "rank": 31,
+            "name": "Sam Curran",
+            "team": "England",
+            "rating": 596,
+            "points": 596,
+            "iccPlayerId": "65584",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65584/sam-curran",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65584.png"
+          },
+          {
+            "rank": 32,
             "name": "Jasprit Bumrah",
             "team": "India",
             "rating": 593,
@@ -8637,7 +8645,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63755.png"
           },
           {
-            "rank": 31,
+            "rank": 32,
             "rankTied": true,
             "name": "Brad Currie",
             "team": "Scotland",
@@ -8648,7 +8656,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/93065.png"
           },
           {
-            "rank": 33,
+            "rank": 34,
             "name": "Harmeet Singh",
             "team": "USA",
             "rating": 592,
@@ -8658,7 +8666,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/36489.png"
           },
           {
-            "rank": 34,
+            "rank": 35,
             "name": "Varun Chakaravarthy",
             "team": "India",
             "rating": 588,
@@ -8668,7 +8676,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67469.png"
           },
           {
-            "rank": 35,
+            "rank": 36,
             "name": "Blessing Muzarabani",
             "team": "Zimbabwe",
             "rating": 581,
@@ -8678,7 +8686,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67784.png"
           },
           {
-            "rank": 35,
+            "rank": 36,
             "rankTied": true,
             "name": "Aryan Dutt",
             "team": "Netherlands",
@@ -8689,7 +8697,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/81030.png"
           },
           {
-            "rank": 35,
+            "rank": 36,
             "rankTied": true,
             "name": "Kwena Maphaka",
             "team": "South Africa",
@@ -8700,7 +8708,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/90908.png"
           },
           {
-            "rank": 38,
+            "rank": 39,
             "name": "Jason Holder",
             "team": "West Indies",
             "rating": 580,
@@ -8710,7 +8718,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10232.png"
           },
           {
-            "rank": 39,
+            "rank": 40,
             "name": "Fazalhaq Farooqi",
             "team": "Afghanistan",
             "rating": 577,
@@ -8720,7 +8728,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67927.png"
           },
           {
-            "rank": 40,
+            "rank": 41,
             "name": "Shaheen Afridi",
             "team": "Pakistan",
             "rating": 572,
@@ -8728,16 +8736,6 @@
             "iccPlayerId": "66833",
             "profileUrl": "https://www.icc-cricket.com/rankings/66833/shaheen-afridi",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66833.png"
-          },
-          {
-            "rank": 41,
-            "name": "Sam Curran",
-            "team": "England",
-            "rating": 571,
-            "points": 571,
-            "iccPlayerId": "65584",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65584/sam-curran",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65584.png"
           },
           {
             "rank": 42,
@@ -8771,16 +8769,6 @@
           },
           {
             "rank": 45,
-            "name": "Josh Hazlewood",
-            "team": "Australia",
-            "rating": 561,
-            "points": 561,
-            "iccPlayerId": "4255",
-            "profileUrl": "https://www.icc-cricket.com/rankings/4255/josh-hazlewood",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4255.png"
-          },
-          {
-            "rank": 46,
             "name": "Nuwan Thushara",
             "team": "Sri Lanka",
             "rating": 557,
@@ -8788,6 +8776,16 @@
             "iccPlayerId": "66158",
             "profileUrl": "https://www.icc-cricket.com/rankings/66158/nuwan-thushara",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66158.png"
+          },
+          {
+            "rank": 46,
+            "name": "Josh Hazlewood",
+            "team": "Australia",
+            "rating": 556,
+            "points": 556,
+            "iccPlayerId": "4255",
+            "profileUrl": "https://www.icc-cricket.com/rankings/4255/josh-hazlewood",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4255.png"
           },
           {
             "rank": 47,
@@ -8823,8 +8821,8 @@
             "rank": 50,
             "name": "Xavier Bartlett",
             "team": "Australia",
-            "rating": 544,
-            "points": 544,
+            "rating": 539,
+            "points": 539,
             "iccPlayerId": "66516",
             "profileUrl": "https://www.icc-cricket.com/rankings/66516/xavier-bartlett",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66516.png"
@@ -8932,16 +8930,6 @@
           },
           {
             "rank": 61,
-            "name": "Will Jacks",
-            "team": "England",
-            "rating": 519,
-            "points": 519,
-            "iccPlayerId": "66927",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66927/will-jacks",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66927.png"
-          },
-          {
-            "rank": 62,
             "name": "Matheesha Pathirana",
             "team": "Sri Lanka",
             "rating": 514,
@@ -8949,6 +8937,17 @@
             "iccPlayerId": "73830",
             "profileUrl": "https://www.icc-cricket.com/rankings/73830/matheesha-pathirana",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/73830.png"
+          },
+          {
+            "rank": 61,
+            "rankTied": true,
+            "name": "Will Jacks",
+            "team": "England",
+            "rating": 514,
+            "points": 514,
+            "iccPlayerId": "66927",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66927/will-jacks",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66927.png"
           },
           {
             "rank": 63,
@@ -9008,11 +9007,21 @@
             "rating": 496,
             "points": 496,
             "iccPlayerId": "65089",
-            "profileUrl": "https://www.icc-cricket.com/rankings/65089/ottniel-baartman",
+            "profileUrl": "https://www.icc-cricket.com/rankings/65089/ottneil-baartman",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65089.png"
           },
           {
             "rank": 69,
+            "name": "Spencer Johnson",
+            "team": "Australia",
+            "rating": 495,
+            "points": 495,
+            "iccPlayerId": "67778",
+            "profileUrl": "https://www.icc-cricket.com/rankings/67778/spencer-johnson",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67778.png"
+          },
+          {
+            "rank": 70,
             "name": "Mayank Yadav",
             "team": "India",
             "rating": 492,
@@ -9022,7 +9031,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/90501.png"
           },
           {
-            "rank": 70,
+            "rank": 71,
             "name": "Shoriful Islam",
             "team": "Bangladesh",
             "rating": 491,
@@ -9032,7 +9041,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66332.png"
           },
           {
-            "rank": 71,
+            "rank": 72,
             "name": "Ravi Bishnoi",
             "team": "India",
             "rating": 490,
@@ -9042,7 +9051,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/71288.png"
           },
           {
-            "rank": 72,
+            "rank": 73,
             "name": "Kagiso Rabada",
             "team": "South Africa",
             "rating": 487,
@@ -9052,7 +9061,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63611.png"
           },
           {
-            "rank": 73,
+            "rank": 74,
             "name": "Shadab Khan",
             "team": "Pakistan",
             "rating": 486,
@@ -9062,7 +9071,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65739.png"
           },
           {
-            "rank": 73,
+            "rank": 74,
             "rankTied": true,
             "name": "George Linde",
             "team": "South Africa",
@@ -9073,7 +9082,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57533.png"
           },
           {
-            "rank": 75,
+            "rank": 76,
             "name": "Bjorn Fortuin",
             "team": "South Africa",
             "rating": 484,
@@ -9083,7 +9092,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64282.png"
           },
           {
-            "rank": 76,
+            "rank": 77,
             "name": "Prince Yadav",
             "team": "India",
             "rating": 476,
@@ -9093,17 +9102,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/100570.png"
           },
           {
-            "rank": 77,
+            "rank": 78,
             "name": "Sean Abbott",
             "team": "Australia",
-            "rating": 475,
-            "points": 475,
+            "rating": 470,
+            "points": 470,
             "iccPlayerId": "57028",
             "profileUrl": "https://www.icc-cricket.com/rankings/57028/sean-abbott",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/57028.png"
           },
           {
-            "rank": 78,
+            "rank": 79,
             "name": "Lalit Rajbanshi",
             "team": "Nepal",
             "rating": 468,
@@ -9113,7 +9122,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/45117.png"
           },
           {
-            "rank": 79,
+            "rank": 80,
             "name": "Kuldeep Yadav",
             "team": "India",
             "rating": 467,
@@ -9123,7 +9132,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63187.png"
           },
           {
-            "rank": 80,
+            "rank": 81,
             "name": "Mark Adair",
             "team": "Ireland",
             "rating": 466,
@@ -9133,7 +9142,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65690.png"
           },
           {
-            "rank": 81,
+            "rank": 82,
             "name": "Zakary Foulkes",
             "team": "New Zealand",
             "rating": 464,
@@ -9143,7 +9152,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/90571.png"
           },
           {
-            "rank": 82,
+            "rank": 83,
             "name": "Nosthush Kenjige",
             "team": "USA",
             "rating": 461,
@@ -9151,16 +9160,6 @@
             "iccPlayerId": "67389",
             "profileUrl": "https://www.icc-cricket.com/rankings/67389/nosthush-kenjige",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67389.png"
-          },
-          {
-            "rank": 83,
-            "name": "Spencer Johnson",
-            "team": "Australia",
-            "rating": 456,
-            "points": 456,
-            "iccPlayerId": "67778",
-            "profileUrl": "https://www.icc-cricket.com/rankings/67778/spencer-johnson",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67778.png"
           },
           {
             "rank": 84,
@@ -9194,16 +9193,6 @@
           },
           {
             "rank": 87,
-            "name": "Ben Dwarshuis",
-            "team": "Australia",
-            "rating": 444,
-            "points": 444,
-            "iccPlayerId": "64473",
-            "profileUrl": "https://www.icc-cricket.com/rankings/64473/ben-dwarshuis",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64473.png"
-          },
-          {
-            "rank": 88,
             "name": "Josh Little",
             "team": "Ireland",
             "rating": 442,
@@ -9213,7 +9202,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66081.png"
           },
           {
-            "rank": 88,
+            "rank": 87,
             "rankTied": true,
             "name": "Kyle Jamieson",
             "team": "New Zealand",
@@ -9224,7 +9213,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63865.png"
           },
           {
-            "rank": 90,
+            "rank": 89,
             "name": "Anrich Nortje",
             "team": "South Africa",
             "rating": 440,
@@ -9234,7 +9223,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/63641.png"
           },
           {
-            "rank": 91,
+            "rank": 90,
             "name": "Bernard Scholtz",
             "team": "Namibia",
             "rating": 439,
@@ -9242,6 +9231,17 @@
             "iccPlayerId": "59032",
             "profileUrl": "https://www.icc-cricket.com/rankings/59032/bernard-scholtz",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/59032.png"
+          },
+          {
+            "rank": 90,
+            "rankTied": true,
+            "name": "Ben Dwarshuis",
+            "team": "Australia",
+            "rating": 439,
+            "points": 439,
+            "iccPlayerId": "64473",
+            "profileUrl": "https://www.icc-cricket.com/rankings/64473/ben-dwarshuis",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64473.png"
           },
           {
             "rank": 92,
@@ -9388,23 +9388,23 @@
           },
           {
             "rank": 6,
-            "name": "Will Jacks",
-            "team": "England",
-            "rating": 243,
-            "points": 243,
-            "iccPlayerId": "66927",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66927/will-jacks",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66927.png"
-          },
-          {
-            "rank": 7,
             "name": "Sam Curran",
             "team": "England",
-            "rating": 224,
-            "points": 224,
+            "rating": 249,
+            "points": 249,
             "iccPlayerId": "65584",
             "profileUrl": "https://www.icc-cricket.com/rankings/65584/sam-curran",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65584.png"
+          },
+          {
+            "rank": 7,
+            "name": "Will Jacks",
+            "team": "England",
+            "rating": 239,
+            "points": 239,
+            "iccPlayerId": "66927",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66927/will-jacks",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66927.png"
           },
           {
             "rank": 8,
@@ -9541,8 +9541,8 @@
             "rank": 21,
             "name": "Marcus Stoinis",
             "team": "Australia",
-            "rating": 152,
-            "points": 152,
+            "rating": 149,
+            "points": 149,
             "iccPlayerId": "4311",
             "profileUrl": "https://www.icc-cricket.com/rankings/4311/marcus-stoinis",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4311.png"
@@ -9643,8 +9643,8 @@
             "rank": 31,
             "name": "Glenn Maxwell",
             "team": "Australia",
-            "rating": 123,
-            "points": 123,
+            "rating": 121,
+            "points": 121,
             "iccPlayerId": "10085",
             "profileUrl": "https://www.icc-cricket.com/rankings/10085/glenn-maxwell",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10085.png"
@@ -9703,17 +9703,6 @@
           {
             "rank": 36,
             "rankTied": true,
-            "name": "Cameron Green",
-            "team": "Australia",
-            "rating": 116,
-            "points": 116,
-            "iccPlayerId": "66870",
-            "profileUrl": "https://www.icc-cricket.com/rankings/66870/cameron-green",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66870.png"
-          },
-          {
-            "rank": 36,
-            "rankTied": true,
             "name": "Marco Jansen",
             "team": "South Africa",
             "rating": 116,
@@ -9721,6 +9710,16 @@
             "iccPlayerId": "69409",
             "profileUrl": "https://www.icc-cricket.com/rankings/69409/marco-jansen",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/69409.png"
+          },
+          {
+            "rank": 38,
+            "name": "Cameron Green",
+            "team": "Australia",
+            "rating": 114,
+            "points": 114,
+            "iccPlayerId": "66870",
+            "profileUrl": "https://www.icc-cricket.com/rankings/66870/cameron-green",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66870.png"
           },
           {
             "rank": 39,
@@ -9804,6 +9803,26 @@
           },
           {
             "rank": 47,
+            "name": "Liam Dawson",
+            "team": "England",
+            "rating": 96,
+            "points": 96,
+            "iccPlayerId": "4266",
+            "profileUrl": "https://www.icc-cricket.com/rankings/4266/liam-dawson",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4266.png"
+          },
+          {
+            "rank": 48,
+            "name": "Mitchell Marsh",
+            "team": "Australia",
+            "rating": 90,
+            "points": 90,
+            "iccPlayerId": "10094",
+            "profileUrl": "https://www.icc-cricket.com/rankings/10094/mitchell-marsh",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10094.png"
+          },
+          {
+            "rank": 49,
             "name": "George Dockrell",
             "team": "Ireland",
             "rating": 89,
@@ -9813,7 +9832,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/9694.png"
           },
           {
-            "rank": 47,
+            "rank": 49,
             "rankTied": true,
             "name": "Harmeet Singh",
             "team": "USA",
@@ -9824,17 +9843,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/36489.png"
           },
           {
-            "rank": 49,
-            "name": "Mitchell Marsh",
-            "team": "Australia",
-            "rating": 85,
-            "points": 85,
-            "iccPlayerId": "10094",
-            "profileUrl": "https://www.icc-cricket.com/rankings/10094/mitchell-marsh",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10094.png"
-          },
-          {
-            "rank": 50,
+            "rank": 51,
             "name": "Rohit Paudel",
             "team": "Nepal",
             "rating": 83,
@@ -9844,7 +9853,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/68435.png"
           },
           {
-            "rank": 50,
+            "rank": 51,
             "rankTied": true,
             "name": "Curtis Campher",
             "team": "Ireland",
@@ -9855,7 +9864,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67442.png"
           },
           {
-            "rank": 52,
+            "rank": 53,
             "name": "James Neesham",
             "team": "New Zealand",
             "rating": 81,
@@ -9865,7 +9874,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/10172.png"
           },
           {
-            "rank": 53,
+            "rank": 54,
             "name": "Nikhil Chaudhary",
             "team": "Australia",
             "rating": 77,
@@ -9875,7 +9884,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66951.png"
           },
           {
-            "rank": 54,
+            "rank": 55,
             "name": "Kamindu Mendis",
             "team": "Sri Lanka",
             "rating": 76,
@@ -9885,7 +9894,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65034.png"
           },
           {
-            "rank": 54,
+            "rank": 55,
             "rankTied": true,
             "name": "Charith Asalanka",
             "team": "Sri Lanka",
@@ -9896,7 +9905,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65038.png"
           },
           {
-            "rank": 56,
+            "rank": 57,
             "name": "Shamar Springer",
             "team": "West Indies",
             "rating": 75,
@@ -9906,7 +9915,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/65287.png"
           },
           {
-            "rank": 57,
+            "rank": 58,
             "name": "Ryan Burl",
             "team": "Zimbabwe",
             "rating": 74,
@@ -9916,18 +9925,17 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58070.png"
           },
           {
-            "rank": 57,
-            "rankTied": true,
+            "rank": 59,
             "name": "Jacob Bethell",
             "team": "England",
-            "rating": 74,
-            "points": 74,
+            "rating": 73,
+            "points": 73,
             "iccPlayerId": "85736",
             "profileUrl": "https://www.icc-cricket.com/rankings/85736/jacob-bethell",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/85736.png"
           },
           {
-            "rank": 59,
+            "rank": 60,
             "name": "Rishad Hossain",
             "team": "Bangladesh",
             "rating": 72,
@@ -9937,7 +9945,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/70203.png"
           },
           {
-            "rank": 60,
+            "rank": 61,
             "name": "Faheem Ashraf",
             "team": "Pakistan",
             "rating": 70,
@@ -9947,7 +9955,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64321.png"
           },
           {
-            "rank": 60,
+            "rank": 61,
             "rankTied": true,
             "name": "Saad Bin Zafar",
             "team": "Canada",
@@ -9958,7 +9966,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/40433.png"
           },
           {
-            "rank": 60,
+            "rank": 61,
             "rankTied": true,
             "name": "Milind Kumar",
             "team": "USA",
@@ -9969,18 +9977,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/14885.png"
           },
           {
-            "rank": 63,
-            "name": "Liam Dawson",
-            "team": "England",
-            "rating": 69,
-            "points": 69,
-            "iccPlayerId": "4266",
-            "profileUrl": "https://www.icc-cricket.com/rankings/4266/liam-dawson",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/4266.png"
-          },
-          {
-            "rank": 63,
-            "rankTied": true,
+            "rank": 64,
             "name": "Ruben Trumpelmann",
             "team": "Namibia",
             "rating": 69,
@@ -9990,7 +9987,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/67897.png"
           },
           {
-            "rank": 63,
+            "rank": 64,
             "rankTied": true,
             "name": "Salman Agha",
             "team": "Pakistan",
@@ -10075,16 +10072,6 @@
           },
           {
             "rank": 73,
-            "name": "Jamie Overton",
-            "team": "England",
-            "rating": 64,
-            "points": 64,
-            "iccPlayerId": "58482",
-            "profileUrl": "https://www.icc-cricket.com/rankings/58482/jamie-overton",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58482.png"
-          },
-          {
-            "rank": 74,
             "name": "Assad Vala",
             "team": "Papua New Guinea",
             "rating": 63,
@@ -10094,7 +10081,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58613.png"
           },
           {
-            "rank": 74,
+            "rank": 73,
             "rankTied": true,
             "name": "Gudakesh Motie",
             "team": "West Indies",
@@ -10105,7 +10092,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/64262.png"
           },
           {
-            "rank": 74,
+            "rank": 73,
             "rankTied": true,
             "name": "Michael Levitt",
             "team": "Netherlands",
@@ -10116,7 +10103,7 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/107562.png"
           },
           {
-            "rank": 77,
+            "rank": 76,
             "name": "Shaheen Afridi",
             "team": "Pakistan",
             "rating": 62,
@@ -10126,18 +10113,18 @@
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/66833.png"
           },
           {
-            "rank": 77,
+            "rank": 76,
             "rankTied": true,
-            "name": "Aaron Hardie",
-            "team": "Australia",
+            "name": "Jamie Overton",
+            "team": "England",
             "rating": 62,
             "points": 62,
-            "iccPlayerId": "68072",
-            "profileUrl": "https://www.icc-cricket.com/rankings/68072/aaron-hardie",
-            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/68072.png"
+            "iccPlayerId": "58482",
+            "profileUrl": "https://www.icc-cricket.com/rankings/58482/jamie-overton",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/58482.png"
           },
           {
-            "rank": 79,
+            "rank": 78,
             "name": "Jan Nicol Loftie-Eaton",
             "team": "Namibia",
             "rating": 61,
@@ -10145,6 +10132,17 @@
             "iccPlayerId": "35623",
             "profileUrl": "https://www.icc-cricket.com/rankings/35623/jan-nicol-loftie-eaton",
             "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/35623.png"
+          },
+          {
+            "rank": 78,
+            "rankTied": true,
+            "name": "Aaron Hardie",
+            "team": "Australia",
+            "rating": 61,
+            "points": 61,
+            "iccPlayerId": "68072",
+            "profileUrl": "https://www.icc-cricket.com/rankings/68072/aaron-hardie",
+            "imageUrl": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/68072.png"
           },
           {
             "rank": 80,
@@ -10408,16 +10406,16 @@
         "allrounder": "2026-12-01"
       },
       "odi": {
-        "team": "2026-12-07",
-        "bat": "2026-12-01",
-        "bowl": "2026-12-01",
-        "allrounder": "2026-12-01"
+        "team": "2026-12-10",
+        "bat": "2026-12-08",
+        "bowl": "2026-12-08",
+        "allrounder": "2026-12-08"
       },
       "t20": {
-        "team": "2026-12-08",
-        "bat": "2026-12-01",
-        "bowl": "2026-12-01",
-        "allrounder": "2026-12-01"
+        "team": "2026-12-10",
+        "bat": "2026-12-08",
+        "bowl": "2026-12-08",
+        "allrounder": "2026-12-08"
       }
     }
   },
@@ -10584,9 +10582,9 @@
           "rank": 4,
           "name": "New Zealand",
           "abbreviation": "NZ-W",
-          "rating": 248,
-          "points": 8444,
-          "matches": 34
+          "rating": 249,
+          "points": 8702,
+          "matches": 35
         },
         {
           "rank": 5,
@@ -10633,8 +10631,8 @@
           "name": "Bangladesh",
           "abbreviation": "BAN-W",
           "rating": 192,
-          "points": 9043,
-          "matches": 47
+          "points": 9225,
+          "matches": 48
         },
         {
           "rank": 11,
@@ -11237,8 +11235,8 @@
         "name": "Bangladesh",
         "abbreviation": "BAN-W",
         "rating": 192,
-        "points": 9043,
-        "matches": 47
+        "points": 9225,
+        "matches": 48
       }
     },
     "players": {
@@ -17447,7 +17445,7 @@
         "allrounder": "2026-11-02"
       },
       "t20": {
-        "team": "2026-12-09",
+        "team": "2026-12-10",
         "bat": "2026-11-30",
         "bowl": "2026-11-30",
         "allrounder": "2026-11-30"
