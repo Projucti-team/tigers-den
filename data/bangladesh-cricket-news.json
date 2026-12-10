@@ -1,6 +1,66 @@
 {
-  "fetchedAt": "2026-12-09T06:08:20.359Z",
+  "fetchedAt": "2026-12-10T09:58:04.016Z",
   "items": [
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1566259.html",
+      "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
+      "summary": "South Africa have a 9-0 record against Bangladesh, and there's little evidence that the visitors can finally get on the board",
+      "url": "https://www.cricinfo.com/story/bangladesh-desperate-to-break-duck-vs-south-africa-as-gruelling-tour-moves-to-t20-leg-1566259",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426100/426176.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-10T09:01:59.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1566348.html",
+      "title": "Sharp, Melie Kerr and Illing make it a canter for New Zealand in opening T20I",
+      "summary": "Bangladesh were in the contest at the halfway stage of their chase, but a rush of wickets after that - with Bree Illing completing a four-for - completely derailed them",
+      "url": "https://www.cricinfo.com/story/nz-vs-ban-1st-womens-t20i-izzy-sharp-melie-kerr-and-bree-illing-make-it-a-canter-for-new-zealand-1566348",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426300/426320.6.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-10T06:58:56.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-slump-64-run-defeat-t20i-opener-against-nz-4357456",
+      "title": "Bangladesh slump to 64-run defeat in T20I opener against NZ",
+      "summary": "Chasing a revised target of 172 in 19 overs, Bangladesh were 107-7 when rain interrupted play at Saxton Oval. New Zealand were declared winners by the DLS method, taking a 1-0 lead in the three-match series.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-slump-64-run-defeat-t20i-opener-against-nz-4357456",
+      "source": "dailystar",
+      "publishedAt": "2026-12-10T06:42:00.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/tigers-out-stop-the-rot-4357376",
+      "title": "Tigers out to stop the rot",
+      "summary": "Bangladesh have faced South Africa nine times in T20Is and are yet to win.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/tigers-out-stop-the-rot-4357376",
+      "source": "dailystar",
+      "publishedAt": "2026-12-10T03:23:37.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/win-can-change-the-whole-momentum-4356926",
+      "title": "‘A win can change the whole momentum’",
+      "summary": "The Tigers' tour of South Africa has been a disappointment, with a 2-0 Test series defeat followed by a 3-0 ODI whitewash. They begin the three-match T20I series in Kimberley on Thursday, hoping a change of format can bring a change in fortunes.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/win-can-change-the-whole-momentum-4356926",
+      "source": "dailystar",
+      "publishedAt": "2026-12-09T15:09:38.000Z"
+    },
+    {
+      "id": "cricbuzz-141214",
+      "title": "One win can change Bangladesh's momentum, believes Ripon",
+      "summary": "Bangladesh are winless so far in the ongoing tour of South Africa having lost all five games",
+      "url": "https://www.cricbuzz.com/cricket-news/141214/one-win-can-change-bangladeshs-momentum-believes-ripon",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1142191/ripon-recently-made-his-debut-in-the-odi-series.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-09T13:27:00.000Z"
+    },
+    {
+      "id": "cricbuzz-141212",
+      "title": "Rattled Bangladesh seek salvation in T20I series",
+      "summary": "The visitors are aiming to finish the tour on a high having already lost all five games so far",
+      "url": "https://www.cricbuzz.com/cricket-news/141212/rattled-bangladesh-seek-salvation-in-t20i-series",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1142146/bangladesh-have-lost-all-matches-so-far-in-the-tour.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-09T10:59:10.000Z"
+    },
     {
       "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/format-slipping-away-warning-signs-mounting-4356356",
       "title": "A format slipping away, warning signs mounting",
@@ -8,23 +68,6 @@
       "url": "https://www.thedailystar.net/sports/cricket/news/format-slipping-away-warning-signs-mounting-4356356",
       "source": "dailystar",
       "publishedAt": "2026-12-09T05:21:53.000Z"
-    },
-    {
-      "id": "cricbuzz-141207",
-      "title": "Tristan Stubbs is back in business on a wing and a wave",
-      "summary": "Dropped from the Test squad, the South African batter got his spark back through surfing, captaincy and a Movember 'tache, and topped the run charts in the ODI sweep of Bangladesh",
-      "url": "https://www.cricbuzz.com/cricket-news/141207/tristan-stubbs-is-back-in-business-on-a-wing-and-a-wave",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1141731/news-detail-img.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-08T17:08:13.983Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/when-sajid-khan-became-the-tigers-worst-mirpur-nightmare-4355961",
-      "title": "When Sajid Khan became the Tigers' worst Mirpur nightmare",
-      "summary": "On this day in 2021, a rain-soaked Test match that looked destined for a quiet draw turned into a Pakistan ambush, powered by an off-spinner who brought fast-bowler attitude to every delivery.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/when-sajid-khan-became-the-tigers-worst-mirpur-nightmare-4355961",
-      "source": "dailystar",
-      "publishedAt": "2026-12-08T15:59:24.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565979.html",
@@ -36,24 +79,6 @@
       "publishedAt": "2026-12-08T14:46:22.000Z"
     },
     {
-      "id": "cricbuzz-141205",
-      "title": "Ariful keen to carry natural game into Bangladesh T20I set-up",
-      "summary": "The uncapped batter earned his maiden call-up following an impressive showing in the Nepal Premier League",
-      "url": "https://www.cricbuzz.com/cricket-news/141205/ariful-keen-to-carry-natural-game-into-bangladesh-t20i-set-up",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1139140/file-photo-ariful-islam.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-08T14:26:33.000Z"
-    },
-    {
-      "id": "cricbuzz-141201",
-      "title": "Dhaka and Sylhet to host England Tests in February",
-      "summary": "The visitors will face a BCB XI from February 8 before Tests in Mirpur and Sylhet, their first in the country in over nine years",
-      "url": "https://www.cricbuzz.com/cricket-news/141201/dhaka-and-sylhet-to-host-england-tests-in-february",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1141685/news-detail-img.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-08T13:06:12.000Z"
-    },
-    {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566054.html",
       "title": "England to make Test debut in Sylhet as Bangladesh confirm tour dates",
       "summary": "Dhaka will host the first Test from February 14-18, with a quick turnaround before the second Test in Sylhet from February 22",
@@ -61,30 +86,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/421500/421513.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-08T11:51:01.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/double-ton-544-runs-hridoy-icc-player-the-month-race-4355731",
-      "title": "Double ton, 544 runs: Hridoy in ICC Player of the Month race",
-      "summary": "Hridoy enjoyed a dream run across three Tests, delivering match-defining performances against the West Indies and South Africa to establish himself as one of Bangladesh's most dependable batting prospects.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/double-ton-544-runs-hridoy-icc-player-the-month-race-4355731",
-      "source": "dailystar",
-      "publishedAt": "2026-12-08T11:28:58.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/england-play-first-ever-test-sylhet-february-2027-4355711",
-      "title": "England to play first-ever Test in Sylhet in February 2027",
-      "summary": "The Bangladesh Cricket Board (BCB) has confirmed the dates and venues for England's two-match Test series in Bangladesh in February 2027, with Sylhet set to host a Test for the first time in the visitors' history.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/england-play-first-ever-test-sylhet-february-2027-4355711",
-      "source": "dailystar",
-      "publishedAt": "2026-12-08T10:45:14.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-slip-10th-odi-rankings-after-sa-whitewash-4355651",
-      "title": "‎Bangladesh slip to 10th in ODI rankings after SA whitewash",
-      "summary": "Following a 3-0 whitewash at the hands of South Africa in the ODI series, Bangladesh have slipped to 10th place in the ICC ODI rankings. ‎ ‎",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-slip-10th-odi-rankings-after-sa-whitewash-4355651",
-      "source": "dailystar",
-      "publishedAt": "2026-12-08T09:14:59.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566031.html",
@@ -193,15 +194,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/425900/425970.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-03T14:28:42.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565533.html",
-      "title": "Kayley Knight, Emma McLeod in NZ squad for Bangladesh ODIs",
-      "summary": "Craig McMillan will step in as interim head coach for the white-ball series against Bangladesh",
-      "url": "https://www.cricinfo.com/story/nz-vs-ban-kayley-knight-emma-mcleod-in-nz-odi-squad-1565533",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/414200/414241.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-03T04:50:59.000Z"
     }
   ]
 }
