@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T09:43:44.158Z",
+  "fetchedAt": "2026-12-11T10:56:25.992Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -286,9 +286,9 @@
           "rank": 5,
           "name": "South Africa",
           "abbreviation": "SA",
-          "rating": 243,
-          "points": 12881,
-          "matches": 53
+          "rating": 244,
+          "points": 13153,
+          "matches": 54
         },
         {
           "rank": 6,
@@ -311,8 +311,8 @@
           "name": "Bangladesh",
           "abbreviation": "BAN",
           "rating": 222,
-          "points": 12220,
-          "matches": 55
+          "points": 12413,
+          "matches": 56
         },
         {
           "rank": 9,
@@ -732,19 +732,19 @@
         },
         {
           "rank": 61,
-          "name": "Cambodia",
-          "abbreviation": "KHM",
-          "rating": 36,
-          "points": 1093,
-          "matches": 30
+          "name": "Indonesia",
+          "abbreviation": "INA",
+          "rating": 35,
+          "points": 3117,
+          "matches": 89
         },
         {
           "rank": 62,
-          "name": "Indonesia",
-          "abbreviation": "INA",
-          "rating": 34,
-          "points": 3031,
-          "matches": 88
+          "name": "Cambodia",
+          "abbreviation": "KHM",
+          "rating": 35,
+          "points": 1077,
+          "matches": 31
         },
         {
           "rank": 63,
@@ -1106,8 +1106,8 @@
         "name": "Bangladesh",
         "abbreviation": "BAN",
         "rating": 222,
-        "points": 12220,
-        "matches": 55
+        "points": 12413,
+        "matches": 56
       }
     },
     "players": {
@@ -10412,7 +10412,7 @@
         "allrounder": "2026-12-08"
       },
       "t20": {
-        "team": "2026-12-10",
+        "team": "2026-12-11",
         "bat": "2026-12-08",
         "bowl": "2026-12-08",
         "allrounder": "2026-12-08"
@@ -10606,17 +10606,17 @@
           "rank": 7,
           "name": "West Indies",
           "abbreviation": "WI-W",
-          "rating": 239,
-          "points": 8831,
-          "matches": 37
+          "rating": 237,
+          "points": 8990,
+          "matches": 38
         },
         {
           "rank": 8,
           "name": "Pakistan",
           "abbreviation": "PAK-W",
-          "rating": 209,
-          "points": 10234,
-          "matches": 49
+          "rating": 210,
+          "points": 10523,
+          "matches": 50
         },
         {
           "rank": 9,
@@ -17445,7 +17445,7 @@
         "allrounder": "2026-11-02"
       },
       "t20": {
-        "team": "2026-12-10",
+        "team": "2026-12-11",
         "bat": "2026-11-30",
         "bowl": "2026-11-30",
         "allrounder": "2026-11-30"
