@@ -1,6 +1,84 @@
 {
-  "fetchedAt": "2026-12-10T09:58:04.016Z",
+  "fetchedAt": "2026-12-11T11:09:36.825Z",
   "items": [
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1566570.html",
+      "title": "Jordan Hermann: Chasing 'personal milestones' cost Bangladesh at the death",
+      "summary": "Tanzid Hasan took nine deliveries to go from 90 to 100 in the death overs as Bangladesh finished on 208 for 4 in the first T20I, which South Africa chased down with seven wickets to spare",
+      "url": "https://www.cricinfo.com/story/sa-vs-ban-jordan-hermann-chasing-personal-milestones-cost-bangladesh-in-the-death-overs-after-tanzid-hasan-century-1566570",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/422400/422486.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-11T11:07:32.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/hundreds-losing-causes-are-worse-getting-out-99-hermann-tanzids-approach-4358301",
+      "title": "‘Hundreds in losing causes are worse than getting out on 99’: Hermann criticises Tanzid's approach",
+      "summary": "South Africa batter Jordan Hermann questioned Bangladesh opener Tanzid Hasan Tamim’s approach towards the end of the innings, suggesting that the left-hander's pursuit of a personal milestone may have cost the visitors valuable runs in their first T20I in Kimberley on Thursday.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/hundreds-losing-causes-are-worse-getting-out-99-hermann-tanzids-approach-4358301",
+      "source": "dailystar",
+      "publishedAt": "2026-12-11T06:45:17.000Z"
+    },
+    {
+      "id": "cricbuzz-141229",
+      "title": "Tanzid denies chasing maiden T20I hundred at team's expense",
+      "summary": "While Hermann felt Bangladesh had fallen short by 10-15 runs, Tanzid disagreed with the assessment after his maiden T20I hundred went in vain",
+      "url": "https://www.cricbuzz.com/cricket-news/141229/tanzid-denies-chasing-maiden-t20i-hundred-at-teams-expense",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1143146/tanzid-hasan-tamim-insisted-that-he-wasnt-chasing-a-personal-milestone.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-11T05:49:14.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/good-total-not-enough-litton-rues-another-bangladesh-defeat-4358226",
+      "title": "'Good total, but not enough': Litton rues another Bangladesh defeat",
+      "summary": "While Litton acknowledged the shortcomings, Tanzid offered a somewhat different assessment of Bangladesh's total. Despite the eventual defeat, the centurion believed 208 was enough for his side, given the nature of their bowling attack.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/good-total-not-enough-litton-rues-another-bangladesh-defeat-4358226",
+      "source": "dailystar",
+      "publishedAt": "2026-12-11T02:34:37.000Z"
+    },
+    {
+      "id": "cricbuzz-141226",
+      "title": "Hermann, Brevis put South Africa 1-0 up",
+      "summary": "A target of 209 was chased down in dominant fashion, leaving Bangladesh winless on the tour",
+      "url": "https://www.cricbuzz.com/cricket-news/141226/hermann-brevis-put-south-africa-1-0-up",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1143085/dewalds-brevis-struck-an-unbeaten-59-off-28.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-11T01:49:49.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1566502.html",
+      "title": "Hermann, Brevis gun down Bangladesh after Tanzid hundred",
+      "summary": "South Africa maintain dominance by cruising to seven-wicket win in Kimberley",
+      "url": "https://www.cricinfo.com/story/sa-vs-ban-hermann-brevis-gun-down-bangladesh-after-tanzid-hundred-1566502",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/421800/421861.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-10T20:04:38.000Z"
+    },
+    {
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1566484.html",
+      "title": "South Africa opt to field, hand van Vuuren his debut",
+      "summary": "Bangladesh have rested Taskin Ahmed, Najmul Hossain Shanto and Mahedi Hasan",
+      "url": "https://www.cricinfo.com/story/sa-vs-ban-south-africa-opt-to-field-hand-tiaan-van-vuuren-his-debut-1566484",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/423200/423252.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-10T17:29:14.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/tanzids-maiden-ton-vain-south-africa-down-bangladesh-4357846",
+      "title": "Tanzid’s maiden ton in vain as South Africa down Bangladesh",
+      "summary": "Bangladesh were asked to bat first after captain Litton Das lost the toss in the first T20I against South Africa in Kimberley on Thursday.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/tanzids-maiden-ton-vain-south-africa-down-bangladesh-4357846",
+      "source": "dailystar",
+      "publishedAt": "2026-12-10T15:36:22.000Z"
+    },
+    {
+      "id": "cricbuzz-141222",
+      "title": "Izzy Sharp, Melie Kerr fire New Zealand to 1-0 lead",
+      "summary": "Bangladesh fell short by 64 runs in a match interrupted by rain",
+      "url": "https://www.cricbuzz.com/cricket-news/141222/izzy-sharp-melie-kerr-fire-new-zealand-to-1-0-lead",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1142663/izzy-sharp-hit-a-quickfire-62-off-37.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-10T13:00:59.000Z"
+    },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566259.html",
       "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
@@ -18,56 +96,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426300/426320.6.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-10T06:58:56.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-slump-64-run-defeat-t20i-opener-against-nz-4357456",
-      "title": "Bangladesh slump to 64-run defeat in T20I opener against NZ",
-      "summary": "Chasing a revised target of 172 in 19 overs, Bangladesh were 107-7 when rain interrupted play at Saxton Oval. New Zealand were declared winners by the DLS method, taking a 1-0 lead in the three-match series.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-slump-64-run-defeat-t20i-opener-against-nz-4357456",
-      "source": "dailystar",
-      "publishedAt": "2026-12-10T06:42:00.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/tigers-out-stop-the-rot-4357376",
-      "title": "Tigers out to stop the rot",
-      "summary": "Bangladesh have faced South Africa nine times in T20Is and are yet to win.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/tigers-out-stop-the-rot-4357376",
-      "source": "dailystar",
-      "publishedAt": "2026-12-10T03:23:37.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/win-can-change-the-whole-momentum-4356926",
-      "title": "‘A win can change the whole momentum’",
-      "summary": "The Tigers' tour of South Africa has been a disappointment, with a 2-0 Test series defeat followed by a 3-0 ODI whitewash. They begin the three-match T20I series in Kimberley on Thursday, hoping a change of format can bring a change in fortunes.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/win-can-change-the-whole-momentum-4356926",
-      "source": "dailystar",
-      "publishedAt": "2026-12-09T15:09:38.000Z"
-    },
-    {
-      "id": "cricbuzz-141214",
-      "title": "One win can change Bangladesh's momentum, believes Ripon",
-      "summary": "Bangladesh are winless so far in the ongoing tour of South Africa having lost all five games",
-      "url": "https://www.cricbuzz.com/cricket-news/141214/one-win-can-change-bangladeshs-momentum-believes-ripon",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1142191/ripon-recently-made-his-debut-in-the-odi-series.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-09T13:27:00.000Z"
-    },
-    {
-      "id": "cricbuzz-141212",
-      "title": "Rattled Bangladesh seek salvation in T20I series",
-      "summary": "The visitors are aiming to finish the tour on a high having already lost all five games so far",
-      "url": "https://www.cricbuzz.com/cricket-news/141212/rattled-bangladesh-seek-salvation-in-t20i-series",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1142146/bangladesh-have-lost-all-matches-so-far-in-the-tour.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-09T10:59:10.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/format-slipping-away-warning-signs-mounting-4356356",
-      "title": "A format slipping away, warning signs mounting",
-      "summary": "Bangladesh ended their 2026 ODI campaign on a dismal note, suffering a 3-0 whitewash against South Africa in Cape Town and slipping to 10th in the ICC ODI rankings.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/format-slipping-away-warning-signs-mounting-4356356",
-      "source": "dailystar",
-      "publishedAt": "2026-12-09T05:21:53.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565979.html",
@@ -185,15 +213,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/402800/402861.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-04T10:34:29.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565549.html",
-      "title": "Super South Africa look to continue hot streak",
-      "summary": "Bangladesh must win in Gqeberha to keep the series alive",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-2nd-odi-super-south-africa-look-to-continue-hot-streak-1565549",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/425900/425970.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-03T14:28:42.000Z"
     }
   ]
 }
