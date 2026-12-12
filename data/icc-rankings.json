@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T10:56:25.992Z",
+  "fetchedAt": "2026-12-12T11:11:20.541Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -212,9 +212,9 @@
           "rank": 16,
           "name": "Namibia",
           "abbreviation": "NAM",
-          "rating": 36,
-          "points": 1131,
-          "matches": 31
+          "rating": 34,
+          "points": 1095,
+          "matches": 32
         },
         {
           "rank": 17,
@@ -234,19 +234,19 @@
         },
         {
           "rank": 19,
+          "name": "Canada",
+          "abbreviation": "CAN",
+          "rating": 16,
+          "points": 461,
+          "matches": 28
+        },
+        {
+          "rank": 20,
           "name": "United Arab Emirates",
           "abbreviation": "UAE",
           "rating": 16,
           "points": 586,
           "matches": 37
-        },
-        {
-          "rank": 20,
-          "name": "Canada",
-          "abbreviation": "CAN",
-          "rating": 14,
-          "points": 375,
-          "matches": 27
         }
       ],
       "t20": [
@@ -718,9 +718,9 @@
           "rank": 59,
           "name": "Thailand",
           "abbreviation": "THA",
-          "rating": 41,
-          "points": 1796,
-          "matches": 44
+          "rating": 39,
+          "points": 1766,
+          "matches": 45
         },
         {
           "rank": 60,
@@ -734,20 +734,12 @@
           "rank": 61,
           "name": "Indonesia",
           "abbreviation": "INA",
-          "rating": 35,
-          "points": 3117,
-          "matches": 89
+          "rating": 36,
+          "points": 3202,
+          "matches": 90
         },
         {
           "rank": 62,
-          "name": "Cambodia",
-          "abbreviation": "KHM",
-          "rating": 35,
-          "points": 1077,
-          "matches": 31
-        },
-        {
-          "rank": 63,
           "name": "Cyprus",
           "abbreviation": "CYP",
           "rating": 34,
@@ -755,7 +747,7 @@
           "matches": 26
         },
         {
-          "rank": 64,
+          "rank": 63,
           "name": "Czechia",
           "abbreviation": "CZE",
           "rating": 34,
@@ -763,12 +755,20 @@
           "matches": 21
         },
         {
-          "rank": 65,
+          "rank": 64,
           "name": "Malta",
           "abbreviation": "MLT",
           "rating": 34,
           "points": 1326,
           "matches": 39
+        },
+        {
+          "rank": 65,
+          "name": "Cambodia",
+          "abbreviation": "KHM",
+          "rating": 33,
+          "points": 1062,
+          "matches": 32
         },
         {
           "rank": 66,
@@ -836,6 +836,14 @@
         },
         {
           "rank": 74,
+          "name": "Bhutan",
+          "abbreviation": "BHU",
+          "rating": 22,
+          "points": 791,
+          "matches": 36
+        },
+        {
+          "rank": 75,
           "name": "Cameroon",
           "abbreviation": "CMR",
           "rating": 21,
@@ -843,20 +851,12 @@
           "matches": 10
         },
         {
-          "rank": 75,
+          "rank": 76,
           "name": "FLK",
           "abbreviation": "FLK",
           "rating": 20,
           "points": 223,
           "matches": 11
-        },
-        {
-          "rank": 76,
-          "name": "Bhutan",
-          "abbreviation": "BHU",
-          "rating": 20,
-          "points": 700,
-          "matches": 35
         },
         {
           "rank": 77,
@@ -10406,7 +10406,7 @@
         "allrounder": "2026-12-01"
       },
       "odi": {
-        "team": "2026-12-10",
+        "team": "2026-12-12",
         "bat": "2026-12-08",
         "bowl": "2026-12-08",
         "allrounder": "2026-12-08"
@@ -10583,8 +10583,8 @@
           "name": "New Zealand",
           "abbreviation": "NZ-W",
           "rating": 249,
-          "points": 8702,
-          "matches": 35
+          "points": 8961,
+          "matches": 36
         },
         {
           "rank": 5,
@@ -10631,8 +10631,8 @@
           "name": "Bangladesh",
           "abbreviation": "BAN-W",
           "rating": 192,
-          "points": 9225,
-          "matches": 48
+          "points": 9407,
+          "matches": 49
         },
         {
           "rank": 11,
@@ -11235,8 +11235,8 @@
         "name": "Bangladesh",
         "abbreviation": "BAN-W",
         "rating": 192,
-        "points": 9225,
-        "matches": 48
+        "points": 9407,
+        "matches": 49
       }
     },
     "players": {
@@ -17445,7 +17445,7 @@
         "allrounder": "2026-11-02"
       },
       "t20": {
-        "team": "2026-12-11",
+        "team": "2026-12-12",
         "bat": "2026-11-30",
         "bowl": "2026-11-30",
         "allrounder": "2026-11-30"
