@@ -1,6 +1,31 @@
 {
-  "fetchedAt": "2026-12-11T11:09:36.825Z",
+  "fetchedAt": "2026-12-12T11:30:42.049Z",
   "items": [
+    {
+      "id": "cricbuzz-141242",
+      "title": "Clinical New Zealand seal series with resounding 65-run win",
+      "summary": "Maddy Green struck an unbeaten 65 to take the hosts to 169, before the bowlers applied the choke on Bangladesh",
+      "url": "https://www.cricbuzz.com/cricket-news/141242/clinical-new-zealand-seal-series-with-resounding-65-run-win",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1144141/maddy-green-struck-an-unbeaten-54-to-take-new-zealand-to-169.jpg",
+      "source": "cricbuzz",
+      "publishedAt": "2026-12-12T10:45:39.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/two-heavy-defeats-new-zealand-one-familiar-reminder-the-tigresses-struggles-4358971",
+      "title": "Two heavy defeats in New Zealand, one familiar reminder of the Tigresses' struggles",
+      "summary": "Two defeats by 64 and 65 runs in successive matches have not only handed the hosts an unassailable 2-0 series lead but also exposed how far Bangladesh remain from being a genuinely competitive international side.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/two-heavy-defeats-new-zealand-one-familiar-reminder-the-tigresses-struggles-4358971",
+      "source": "dailystar",
+      "publishedAt": "2026-12-12T10:38:11.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/tigresses-falter-again-new-zealand-seal-t20i-series-4358831",
+      "title": "Tigresses falter again as New Zealand seal T20I series",
+      "summary": "Bangladesh women’s cricket team’s batting woes continued as they failed to put up a fight and lost the second T20I against hosts New Zealand by 65 runs in Nelson today, conceding the three-match series 2-0 with a game to spare.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/tigresses-falter-again-new-zealand-seal-t20i-series-4358831",
+      "source": "dailystar",
+      "publishedAt": "2026-12-12T04:56:47.000Z"
+    },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566570.html",
       "title": "Jordan Hermann: Chasing 'personal milestones' cost Bangladesh at the death",
@@ -19,30 +44,12 @@
       "publishedAt": "2026-12-11T06:45:17.000Z"
     },
     {
-      "id": "cricbuzz-141229",
-      "title": "Tanzid denies chasing maiden T20I hundred at team's expense",
-      "summary": "While Hermann felt Bangladesh had fallen short by 10-15 runs, Tanzid disagreed with the assessment after his maiden T20I hundred went in vain",
-      "url": "https://www.cricbuzz.com/cricket-news/141229/tanzid-denies-chasing-maiden-t20i-hundred-at-teams-expense",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1143146/tanzid-hasan-tamim-insisted-that-he-wasnt-chasing-a-personal-milestone.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-11T05:49:14.000Z"
-    },
-    {
       "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/good-total-not-enough-litton-rues-another-bangladesh-defeat-4358226",
       "title": "'Good total, but not enough': Litton rues another Bangladesh defeat",
       "summary": "While Litton acknowledged the shortcomings, Tanzid offered a somewhat different assessment of Bangladesh's total. Despite the eventual defeat, the centurion believed 208 was enough for his side, given the nature of their bowling attack.",
       "url": "https://www.thedailystar.net/sports/cricket/news/good-total-not-enough-litton-rues-another-bangladesh-defeat-4358226",
       "source": "dailystar",
       "publishedAt": "2026-12-11T02:34:37.000Z"
-    },
-    {
-      "id": "cricbuzz-141226",
-      "title": "Hermann, Brevis put South Africa 1-0 up",
-      "summary": "A target of 209 was chased down in dominant fashion, leaving Bangladesh winless on the tour",
-      "url": "https://www.cricbuzz.com/cricket-news/141226/hermann-brevis-put-south-africa-1-0-up",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1143085/dewalds-brevis-struck-an-unbeaten-59-off-28.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-11T01:49:49.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566502.html",
@@ -69,15 +76,6 @@
       "url": "https://www.thedailystar.net/sports/cricket/news/tanzids-maiden-ton-vain-south-africa-down-bangladesh-4357846",
       "source": "dailystar",
       "publishedAt": "2026-12-10T15:36:22.000Z"
-    },
-    {
-      "id": "cricbuzz-141222",
-      "title": "Izzy Sharp, Melie Kerr fire New Zealand to 1-0 lead",
-      "summary": "Bangladesh fell short by 64 runs in a match interrupted by rain",
-      "url": "https://www.cricbuzz.com/cricket-news/141222/izzy-sharp-melie-kerr-fire-new-zealand-to-1-0-lead",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1142663/izzy-sharp-hit-a-quickfire-62-off-37.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-10T13:00:59.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566259.html",
@@ -177,42 +175,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426100/426103.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-05T06:01:36.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565674.html",
-      "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
-      "summary": "Najmul Hossain Shanto's century in the chase went in vain as South Africa took a 2-0 lead",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-lhuan-dre-pretorius-tristan-stubbs-blow-bangladesh-away-in-windy-gqeberha-1565674",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426000/426093.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-04T20:04:10.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565682.html",
-      "title": "Shoriful Islam set to be ruled out of the South Africa ODI series",
-      "summary": "\"Looks like he has a side strain,\" Bangladesh physio says after the fast bowler could deliver only 4.2 overs on Friday",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-shoriful-islam-likely-to-be-ruled-out-of-the-south-africa-odi-series-1565682",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/418300/418303.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-04T18:03:35.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565634.html",
-      "title": "Bangladesh bowl, South Africa make three changes in windy Gqeberha",
-      "summary": "South Africa have rotated in Mokoena, Nortje and Hermann while Bangladesh brought in Khaled",
-      "url": "https://www.cricinfo.com/story/sa-vs-ban-bangladesh-bowl-south-africa-make-three-changes-in-windy-gqeberha-1565634",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/423200/423254.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-04T12:25:34.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565627.html",
-      "title": "SA recall Pretorius, Bedingham for England Tests; Bavuma, Ngidi also back",
-      "summary": "South Africa will be led by regular captain Temba Bavuma, who was forced out of their most recent fixture against Bangladesh with a calf strain",
-      "url": "https://www.cricinfo.com/story/south-africa-recall-lhuan-dre-pretorius-david-bedingham-for-england-tests-matthew-breetzke-to-play-bangladesh-t20is-1565627",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/402800/402861.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-04T10:34:29.000Z"
     }
   ]
 }
