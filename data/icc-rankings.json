@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T11:11:20.541Z",
+  "fetchedAt": "2026-12-13T09:09:06.264Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -735,8 +735,8 @@
           "name": "Indonesia",
           "abbreviation": "INA",
           "rating": 36,
-          "points": 3202,
-          "matches": 90
+          "points": 3285,
+          "matches": 91
         },
         {
           "rank": 62,
@@ -764,14 +764,6 @@
         },
         {
           "rank": 65,
-          "name": "Cambodia",
-          "abbreviation": "KHM",
-          "rating": 33,
-          "points": 1062,
-          "matches": 32
-        },
-        {
-          "rank": 66,
           "name": "Vanuatu",
           "abbreviation": "VAN",
           "rating": 33,
@@ -779,7 +771,7 @@
           "matches": 15
         },
         {
-          "rank": 67,
+          "rank": 66,
           "name": "Eswatini",
           "abbreviation": "ESW",
           "rating": 32,
@@ -787,12 +779,20 @@
           "matches": 22
         },
         {
-          "rank": 68,
+          "rank": 67,
           "name": "Zambia",
           "abbreviation": "ZAM",
           "rating": 32,
           "points": 677,
           "matches": 21
+        },
+        {
+          "rank": 68,
+          "name": "Cambodia",
+          "abbreviation": "KHM",
+          "rating": 32,
+          "points": 1048,
+          "matches": 33
         },
         {
           "rank": 69,
@@ -924,6 +924,14 @@
         },
         {
           "rank": 85,
+          "name": "GAM",
+          "abbreviation": "GAM",
+          "rating": 12,
+          "points": 107,
+          "matches": 9
+        },
+        {
+          "rank": 86,
           "name": "Suriname",
           "abbreviation": "SUR",
           "rating": 8,
@@ -931,20 +939,12 @@
           "matches": 10
         },
         {
-          "rank": 86,
+          "rank": 87,
           "name": "Bulgaria",
           "abbreviation": "BUL",
           "rating": 8,
           "points": 202,
           "matches": 25
-        },
-        {
-          "rank": 87,
-          "name": "GAM",
-          "abbreviation": "GAM",
-          "rating": 7,
-          "points": 57,
-          "matches": 8
         },
         {
           "rank": 88,
@@ -1064,7 +1064,7 @@
           "abbreviation": "MLI",
           "rating": 0,
           "points": 0,
-          "matches": 10
+          "matches": 11
         },
         {
           "rank": 97,
@@ -10412,7 +10412,7 @@
         "allrounder": "2026-12-08"
       },
       "t20": {
-        "team": "2026-12-11",
+        "team": "2026-12-13",
         "bat": "2026-12-08",
         "bowl": "2026-12-08",
         "allrounder": "2026-12-08"
@@ -10607,16 +10607,16 @@
           "name": "West Indies",
           "abbreviation": "WI-W",
           "rating": 237,
-          "points": 8990,
-          "matches": 38
+          "points": 9250,
+          "matches": 39
         },
         {
           "rank": 8,
           "name": "Pakistan",
           "abbreviation": "PAK-W",
           "rating": 210,
-          "points": 10523,
-          "matches": 50
+          "points": 10710,
+          "matches": 51
         },
         {
           "rank": 9,
@@ -17445,7 +17445,7 @@
         "allrounder": "2026-11-02"
       },
       "t20": {
-        "team": "2026-12-12",
+        "team": "2026-12-13",
         "bat": "2026-11-30",
         "bowl": "2026-11-30",
         "allrounder": "2026-11-30"

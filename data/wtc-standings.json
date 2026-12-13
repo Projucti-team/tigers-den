@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T11:11:22.308Z",
+  "fetchedAt": "2026-12-13T09:09:09.675Z",
   "source": "espn-cricinfo-core",
   "cycleLabel": "2025–2027",
   "standings": [
@@ -20,17 +20,30 @@
       "rank": 2,
       "team": "Australia",
       "abbreviation": "AUS",
-      "played": 13,
+      "played": 14,
       "won": 9,
       "lost": 4,
-      "drawn": 0,
+      "drawn": 1,
       "tied": 0,
       "noResult": 0,
-      "points": 108,
-      "pct": 69.23
+      "points": 112,
+      "pct": 66.67
     },
     {
       "rank": 3,
+      "team": "New Zealand",
+      "abbreviation": "NZ",
+      "played": 9,
+      "won": 4,
+      "lost": 1,
+      "drawn": 4,
+      "tied": 0,
+      "noResult": 0,
+      "points": 64,
+      "pct": 59.26
+    },
+    {
+      "rank": 4,
       "team": "India",
       "abbreviation": "IND",
       "played": 13,
@@ -41,19 +54,6 @@
       "noResult": 0,
       "points": 76,
       "pct": 48.72
-    },
-    {
-      "rank": 4,
-      "team": "England",
-      "abbreviation": "ENG",
-      "played": 16,
-      "won": 7,
-      "lost": 8,
-      "drawn": 1,
-      "tied": 0,
-      "noResult": 0,
-      "points": 74,
-      "pct": 38.54
     },
     {
       "rank": 5,
@@ -70,16 +70,16 @@
     },
     {
       "rank": 6,
-      "team": "Sri Lanka",
-      "abbreviation": "SL",
-      "played": 8,
-      "won": 1,
-      "lost": 3,
-      "drawn": 4,
+      "team": "West Indies",
+      "abbreviation": "WI",
+      "played": 14,
+      "won": 3,
+      "lost": 8,
+      "drawn": 3,
       "tied": 0,
       "noResult": 0,
-      "points": 13,
-      "pct": 13.54
+      "points": 46,
+      "pct": 27.38
     },
     {
       "rank": 7,
