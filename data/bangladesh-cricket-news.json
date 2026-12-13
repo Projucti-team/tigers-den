@@ -1,30 +1,54 @@
 {
-  "fetchedAt": "2026-12-12T11:30:42.049Z",
+  "fetchedAt": "2026-12-13T09:17:44.378Z",
   "items": [
     {
-      "id": "cricbuzz-141242",
-      "title": "Clinical New Zealand seal series with resounding 65-run win",
-      "summary": "Maddy Green struck an unbeaten 65 to take the hosts to 169, before the bowlers applied the choke on Bangladesh",
-      "url": "https://www.cricbuzz.com/cricket-news/141242/clinical-new-zealand-seal-series-with-resounding-65-run-win",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1144141/maddy-green-struck-an-unbeaten-54-to-take-new-zealand-to-169.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-12T10:45:39.000Z"
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/part-the-game-or-problem-bangladesh-refuse-fix-4359586",
+      "title": "‘Part of the game’ or a problem Bangladesh refuse to fix?",
+      "summary": "Bangladesh captain Litton Das had already acknowledged that dropped catches cost his side in the opening T20I against South Africa, when they failed to defend 208. Yet, when the same problem resurfaced in the second T20I in Benoni on Saturday, spinner Nasum Ahmed had a different message for those asking questions: journalists should show the struggling players some support.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/part-the-game-or-problem-bangladesh-refuse-fix-4359586",
+      "source": "dailystar",
+      "publishedAt": "2026-12-13T06:51:13.000Z"
     },
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/two-heavy-defeats-new-zealand-one-familiar-reminder-the-tigresses-struggles-4358971",
-      "title": "Two heavy defeats in New Zealand, one familiar reminder of the Tigresses' struggles",
-      "summary": "Two defeats by 64 and 65 runs in successive matches have not only handed the hosts an unassailable 2-0 series lead but also exposed how far Bangladesh remain from being a genuinely competitive international side.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/two-heavy-defeats-new-zealand-one-familiar-reminder-the-tigresses-struggles-4358971",
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/fizz-now-the-pacer-most-t20i-wickets-4359486",
+      "title": "Fizz now the pacer with most T20I wickets",
+      "summary": "Bangladesh’s second T20I against South Africa at Willowmoore Park in Benoni yesterday was washed out due to rain. Although the Tigers had a steep chase awaiting them before rain intervened, pacer Mustafizur Rahman achieved a milestone to be proud of.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/fizz-now-the-pacer-most-t20i-wickets-4359486",
       "source": "dailystar",
-      "publishedAt": "2026-12-12T10:38:11.000Z"
+      "publishedAt": "2026-12-13T03:42:39.000Z"
     },
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/tigresses-falter-again-new-zealand-seal-t20i-series-4358831",
-      "title": "Tigresses falter again as New Zealand seal T20I series",
-      "summary": "Bangladesh women’s cricket team’s batting woes continued as they failed to put up a fight and lost the second T20I against hosts New Zealand by 65 runs in Nelson today, conceding the three-match series 2-0 with a game to spare.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/tigresses-falter-again-new-zealand-seal-t20i-series-4358831",
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1566735.html",
+      "title": "Taskin returns as Bangladesh bowl first against SA",
+      "summary": "SA are unchanged after winning the first T20I in Kimberley",
+      "url": "https://www.cricinfo.com/story/2nd-t20i-sa-vs-ban-taskin-returns-as-bangladesh-bowl-first-against-sa-1566735",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/418000/418075.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-12T15:58:08.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-opt-bowl-make-one-change-4359116",
+      "title": "Rain reigns in Benoni after Ferreira blitz",
+      "summary": "The hosts will look to seal the three-match series with another victory after taking a 1-0 lead in Kimberley, where Tanzid Hasan Tamim's maiden T20I century went in vain.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-opt-bowl-make-one-change-4359116",
       "source": "dailystar",
-      "publishedAt": "2026-12-12T04:56:47.000Z"
+      "publishedAt": "2026-12-12T15:41:34.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/cwab-protests-bcb-directors-claims-about-players-hiding-injuries-4359096",
+      "title": "CWAB protests BCB director's claims about players hiding injuries",
+      "summary": "The Cricketers Welfare Association of Bangladesh (CWAB) has strongly protested comments made by Bangladesh Cricket Board (BCB) medical department chairman Dr Mahbub Sarkar, who suggested during a television interview that cricketers hide their injuries and continue playing due to financial constraints.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/cwab-protests-bcb-directors-claims-about-players-hiding-injuries-4359096",
+      "source": "dailystar",
+      "publishedAt": "2026-12-12T14:48:37.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-u-19-fall-short-womens-asia-cup-opener-4359091",
+      "title": "Bangladesh U-19 fall short in Women’s Asia Cup opener",
+      "summary": "Bangladesh began their Under-19 Women's T20 Asia Cup campaign with a three-wicket defeat against Sri Lanka in their Group B encounter in Dubai today.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-u-19-fall-short-womens-asia-cup-opener-4359091",
+      "source": "dailystar",
+      "publishedAt": "2026-12-12T14:44:48.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566570.html",
@@ -34,22 +58,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/422400/422486.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-11T11:07:32.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/hundreds-losing-causes-are-worse-getting-out-99-hermann-tanzids-approach-4358301",
-      "title": "‘Hundreds in losing causes are worse than getting out on 99’: Hermann criticises Tanzid's approach",
-      "summary": "South Africa batter Jordan Hermann questioned Bangladesh opener Tanzid Hasan Tamim’s approach towards the end of the innings, suggesting that the left-hander's pursuit of a personal milestone may have cost the visitors valuable runs in their first T20I in Kimberley on Thursday.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/hundreds-losing-causes-are-worse-getting-out-99-hermann-tanzids-approach-4358301",
-      "source": "dailystar",
-      "publishedAt": "2026-12-11T06:45:17.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/good-total-not-enough-litton-rues-another-bangladesh-defeat-4358226",
-      "title": "'Good total, but not enough': Litton rues another Bangladesh defeat",
-      "summary": "While Litton acknowledged the shortcomings, Tanzid offered a somewhat different assessment of Bangladesh's total. Despite the eventual defeat, the centurion believed 208 was enough for his side, given the nature of their bowling attack.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/good-total-not-enough-litton-rues-another-bangladesh-defeat-4358226",
-      "source": "dailystar",
-      "publishedAt": "2026-12-11T02:34:37.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566502.html",
@@ -68,14 +76,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/423200/423252.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-10T17:29:14.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/tanzids-maiden-ton-vain-south-africa-down-bangladesh-4357846",
-      "title": "Tanzid’s maiden ton in vain as South Africa down Bangladesh",
-      "summary": "Bangladesh were asked to bat first after captain Litton Das lost the toss in the first T20I against South Africa in Kimberley on Thursday.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/tanzids-maiden-ton-vain-south-africa-down-bangladesh-4357846",
-      "source": "dailystar",
-      "publishedAt": "2026-12-10T15:36:22.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566259.html",
@@ -141,15 +141,6 @@
       "publishedAt": "2026-12-07T11:31:25.000Z"
     },
     {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565649.html",
-      "title": "Trott to take over as Bangladesh coach after South Africa tour",
-      "summary": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
-      "url": "https://www.cricinfo.com/story/trott-to-over-from-simmons-as-bangladesh-coach-after-south-africa-tour-1565649",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/397200/397245.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-07T10:05:43.000Z"
-    },
-    {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1565882.html",
       "title": "Deflated Bangladesh desperate to get on the board",
       "summary": "South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep",
@@ -166,15 +157,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/378800/378852.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-06T14:42:21.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1565713.html",
-      "title": "'A coach won't take our catches': Shanto rues fielding lapses",
-      "summary": "The visitors have been woeful on this tour, extending their winless streak to 12 international matches",
-      "url": "https://www.cricinfo.com/story/sa-vs-bangladesh-2nd-odi-a-coach-wont-take-our-catches-shanto-rues-fielding-lapses-1565713",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426100/426103.5.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-05T06:01:36.000Z"
     }
   ]
 }
