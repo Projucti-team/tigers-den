@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T09:09:06.264Z",
+  "fetchedAt": "2026-12-14T09:31:55.795Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -92,9 +92,9 @@
           "rank": 1,
           "name": "India",
           "abbreviation": "IND",
-          "rating": 116,
-          "points": 4653,
-          "matches": 40
+          "rating": 115,
+          "points": 4697,
+          "matches": 41
         },
         {
           "rank": 2,
@@ -130,6 +130,14 @@
         },
         {
           "rank": 6,
+          "name": "Sri Lanka",
+          "abbreviation": "SL",
+          "rating": 96,
+          "points": 4310,
+          "matches": 45
+        },
+        {
+          "rank": 7,
           "name": "England",
           "abbreviation": "ENG",
           "rating": 95,
@@ -137,20 +145,12 @@
           "matches": 41
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Afghanistan",
           "abbreviation": "AFG",
           "rating": 94,
           "points": 2926,
           "matches": 31
-        },
-        {
-          "rank": 8,
-          "name": "Sri Lanka",
-          "abbreviation": "SL",
-          "rating": 94,
-          "points": 4144,
-          "matches": 44
         },
         {
           "rank": 9,
@@ -220,9 +220,9 @@
           "rank": 17,
           "name": "Nepal",
           "abbreviation": "NEP",
-          "rating": 32,
-          "points": 1245,
-          "matches": 39
+          "rating": 33,
+          "points": 1311,
+          "matches": 40
         },
         {
           "rank": 18,
@@ -234,19 +234,19 @@
         },
         {
           "rank": 19,
-          "name": "Canada",
-          "abbreviation": "CAN",
-          "rating": 16,
-          "points": 461,
-          "matches": 28
-        },
-        {
-          "rank": 20,
           "name": "United Arab Emirates",
           "abbreviation": "UAE",
           "rating": 16,
           "points": 586,
           "matches": 37
+        },
+        {
+          "rank": 20,
+          "name": "Canada",
+          "abbreviation": "CAN",
+          "rating": 15,
+          "points": 443,
+          "matches": 29
         }
       ],
       "t20": [
@@ -716,14 +716,6 @@
         },
         {
           "rank": 59,
-          "name": "Thailand",
-          "abbreviation": "THA",
-          "rating": 39,
-          "points": 1766,
-          "matches": 45
-        },
-        {
-          "rank": 60,
           "name": "Bahamas",
           "abbreviation": "BAH",
           "rating": 38,
@@ -731,12 +723,20 @@
           "matches": 20
         },
         {
+          "rank": 60,
+          "name": "Thailand",
+          "abbreviation": "THA",
+          "rating": 37,
+          "points": 1722,
+          "matches": 46
+        },
+        {
           "rank": 61,
           "name": "Indonesia",
           "abbreviation": "INA",
-          "rating": 36,
-          "points": 3285,
-          "matches": 91
+          "rating": 37,
+          "points": 3367,
+          "matches": 92
         },
         {
           "rank": 62,
@@ -790,9 +790,9 @@
           "rank": 68,
           "name": "Cambodia",
           "abbreviation": "KHM",
-          "rating": 32,
-          "points": 1048,
-          "matches": 33
+          "rating": 30,
+          "points": 1034,
+          "matches": 34
         },
         {
           "rank": 69,
@@ -924,11 +924,11 @@
         },
         {
           "rank": 85,
-          "name": "GAM",
-          "abbreviation": "GAM",
-          "rating": 12,
-          "points": 107,
-          "matches": 9
+          "name": "Maldives",
+          "abbreviation": "MDV",
+          "rating": 10,
+          "points": 214,
+          "matches": 21
         },
         {
           "rank": 86,
@@ -964,14 +964,22 @@
         },
         {
           "rank": 90,
-          "name": "Maldives",
-          "abbreviation": "MDV",
+          "name": "GAM",
+          "abbreviation": "GAM",
           "rating": 6,
-          "points": 125,
-          "matches": 20
+          "points": 57,
+          "matches": 10
         },
         {
           "rank": 91,
+          "name": "Mali",
+          "abbreviation": "MLI",
+          "rating": 5,
+          "points": 62,
+          "matches": 12
+        },
+        {
+          "rank": 92,
           "name": "Serbia",
           "abbreviation": "SER",
           "rating": 4,
@@ -979,7 +987,7 @@
           "matches": 27
         },
         {
-          "rank": 92,
+          "rank": 93,
           "name": "Lesotho",
           "abbreviation": "LES",
           "rating": 4,
@@ -987,7 +995,7 @@
           "matches": 21
         },
         {
-          "rank": 93,
+          "rank": 94,
           "name": "Turkiye",
           "abbreviation": "TUR",
           "rating": 4,
@@ -995,7 +1003,7 @@
           "matches": 17
         },
         {
-          "rank": 94,
+          "rank": 95,
           "name": "Costa Rica",
           "abbreviation": "CRC",
           "rating": 3,
@@ -1003,7 +1011,7 @@
           "matches": 20
         },
         {
-          "rank": 95,
+          "rank": 96,
           "name": "FIJ",
           "abbreviation": "FIJ",
           "rating": 2,
@@ -1011,7 +1019,7 @@
           "matches": 9
         },
         {
-          "rank": 96,
+          "rank": 97,
           "name": "Myanmar",
           "abbreviation": "MYA",
           "rating": 2,
@@ -1019,7 +1027,7 @@
           "matches": 29
         },
         {
-          "rank": 97,
+          "rank": 98,
           "name": "Timor-Leste",
           "abbreviation": "TLS",
           "rating": 0,
@@ -1027,7 +1035,7 @@
           "matches": 8
         },
         {
-          "rank": 97,
+          "rank": 98,
           "name": "CIV",
           "abbreviation": "CIV",
           "rating": 0,
@@ -1035,7 +1043,7 @@
           "matches": 9
         },
         {
-          "rank": 97,
+          "rank": 98,
           "name": "Mongolia",
           "abbreviation": "MNG",
           "rating": 0,
@@ -1043,7 +1051,7 @@
           "matches": 12
         },
         {
-          "rank": 97,
+          "rank": 98,
           "name": "St.Helena",
           "abbreviation": "STH",
           "rating": 0,
@@ -1051,7 +1059,7 @@
           "matches": 7
         },
         {
-          "rank": 97,
+          "rank": 98,
           "name": "Slovenia",
           "abbreviation": "SVN",
           "rating": 0,
@@ -1059,15 +1067,7 @@
           "matches": 17
         },
         {
-          "rank": 97,
-          "name": "Mali",
-          "abbreviation": "MLI",
-          "rating": 0,
-          "points": 0,
-          "matches": 11
-        },
-        {
-          "rank": 97,
+          "rank": 98,
           "name": "GRE",
           "abbreviation": "GRE",
           "rating": 0,
@@ -1075,7 +1075,7 @@
           "matches": 6
         },
         {
-          "rank": 97,
+          "rank": 98,
           "name": "China",
           "abbreviation": "CHN",
           "rating": 0,
@@ -10406,13 +10406,13 @@
         "allrounder": "2026-12-01"
       },
       "odi": {
-        "team": "2026-12-12",
+        "team": "2026-12-14",
         "bat": "2026-12-08",
         "bowl": "2026-12-08",
         "allrounder": "2026-12-08"
       },
       "t20": {
-        "team": "2026-12-13",
+        "team": "2026-12-14",
         "bat": "2026-12-08",
         "bowl": "2026-12-08",
         "allrounder": "2026-12-08"
