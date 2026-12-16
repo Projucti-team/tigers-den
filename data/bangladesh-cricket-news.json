@@ -1,30 +1,47 @@
 {
-  "fetchedAt": "2026-12-15T15:42:50.384Z",
+  "fetchedAt": "2026-12-16T09:38:14.961Z",
   "items": [
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/544-runs-three-tests-hridoy-named-icc-player-the-month-november-4361641",
-      "title": "544 runs in three Tests: Hridoy named ICC Player of the Month for November",
-      "summary": "The standout performance came in Sylhet, where Hridoy struck an unbeaten 242 against the West Indies, setting a new national record for the highest individual Test score by a Bangladesh batter.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/544-runs-three-tests-hridoy-named-icc-player-the-month-november-4361641",
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/bangladesh-reach-womens-u-19-asia-cup-semis-4362436",
+      "title": "Bangladesh reach Women's U-19 Asia Cup semis",
+      "summary": "‎‎Bangladesh reached the semifinal of the ongoing ACC U-19 Women's T20 Asia Cup after they beat UAE by 28 runs in their last Group B match in Dubai on Wednesday. ‎ ‎",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bangladesh-reach-womens-u-19-asia-cup-semis-4362436",
       "source": "dailystar",
-      "publishedAt": "2026-12-15T12:08:53.000Z"
+      "publishedAt": "2026-12-16T09:14:05.000Z"
     },
     {
-      "id": "cricbuzz-141287",
-      "title": "Izzy Sharp fires again as New Zealand complete series sweep",
-      "summary": "Set to chase 177, Bangladesh fell well short in the third T20I, in Wellington",
-      "url": "https://www.cricbuzz.com/cricket-news/141287/izzy-sharp-fires-again-as-new-zealand-complete-series-sweep",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1148256/izzy-sharp-scored-a-quickfire-half-century.jpg",
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1567137.html",
+      "title": "Rana, Taskin, Hridoy, Mahmud make late entries into IPL auction shortlist",
+      "summary": "Originally, no Bangladesh player had made the shortlist after 12 players were part of the longlist",
+      "url": "https://www.cricinfo.com/story/nahid-rana-taskin-ahmed-hasan-mahmud-make-late-entry-into-ipl-auction-shortlist-1567137",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/418000/418080.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-16T05:23:57.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/can-trott-bring-the-tigers-line-4362256",
+      "title": "Can Trott bring the Tigers into line?",
+      "summary": "Jonathan Trott has been brought in to restore discipline to Bangladesh cricket, but getting the Tigers to fall in line may be easier said than done. Appointed head coach on Tuesday in place of Phil Simmons, the former England batter is expected to take a firmer grip on team decisions.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/can-trott-bring-the-tigers-line-4362256",
+      "source": "dailystar",
+      "publishedAt": "2026-12-16T04:21:01.000Z"
+    },
+    {
+      "id": "cricbuzz-141299",
+      "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
+      "summary": "Four Bangladesh players are among the new names to have been added to the list ahead of the auction",
+      "url": "https://www.cricbuzz.com/cricket-news/141299/ipl-2027-auction-18-new-names-added-to-register-4-players-removed",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1148377/taskin-ahmed-and-hasan-mahmud-are-among-four-bangladesh-players-to-have-been-included.jpg",
       "source": "cricbuzz",
-      "publishedAt": "2026-12-15T09:56:27.000Z"
+      "publishedAt": "2026-12-16T02:23:11.000Z"
     },
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/ideal-choice-early-exit-simmons-leaves-behind-mixed-bag-results-4361466",
-      "title": "From ‘ideal choice’ to early exit: Simmons leaves behind a mixed bag of results",
-      "summary": "The Bangladesh Cricket Board (BCB) had found its \"ideal choice\" in the experienced Trinidadian, whose coaching credentials included a T20 World Cup triumph with the West Indies in 2016.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/ideal-choice-early-exit-simmons-leaves-behind-mixed-bag-results-4361466",
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/nahid-taskin-hasan-shamim-get-late-ipl-auction-entry-4361911",
+      "title": "Nahid, Taskin, Hasan, Shamim get late IPL auction entry",
+      "summary": "Four Bangladesh cricketers -- pacers Nahid Rana, Taskin Ahmed and Hasan Mahmud, and batter Shamim Hossain -- have been added to the shortlist for the Indian Premier League (IPL) 2027 auction, giving them a late opportunity to attract bids at Wednesday's accelerated round.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/nahid-taskin-hasan-shamim-get-late-ipl-auction-entry-4361911",
       "source": "dailystar",
-      "publishedAt": "2026-12-15T07:52:37.000Z"
+      "publishedAt": "2026-12-15T18:12:03.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1567060.html",
@@ -34,23 +51,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/426600/426627.6.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-15T06:57:28.000Z"
-    },
-    {
-      "id": "cricbuzz-141285",
-      "title": "Trott takes charge as Bangladesh head coach after Simmons exit",
-      "summary": "Trott, who guided Afghanistan to the 2024 T20 World Cup semi-finals, has signed a deal until the 2028 edition",
-      "url": "https://www.cricbuzz.com/cricket-news/141285/trott-takes-charge-as-bangladesh-head-coach-after-simmons-exit",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1148208/former-england-batter-jonathan-trott-has-been-appointed-as-the-head-coach-of-the-bangladesh-mens-team.jpg",
-      "source": "cricbuzz",
-      "publishedAt": "2026-12-15T06:38:14.000Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/phil-simmons-leaves-bangladesh-coach-4361421",
-      "title": "Trott takes over as Phil Simmons leaves Bangladesh job",
-      "summary": "The Bangladesh Cricket Board (BCB) and head coach Phil Simmons have mutually agreed to part ways, ending the West Indian's two-year stint with the national team.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/phil-simmons-leaves-bangladesh-coach-4361421",
-      "source": "dailystar",
-      "publishedAt": "2026-12-15T06:10:05.000Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1566947.html",
