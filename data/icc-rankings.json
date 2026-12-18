@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T01:48:29.240Z",
+  "fetchedAt": "2026-12-18T00:39:08.307Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -932,6 +932,14 @@
         },
         {
           "rank": 86,
+          "name": "GAM",
+          "abbreviation": "GAM",
+          "rating": 10,
+          "points": 126,
+          "matches": 13
+        },
+        {
+          "rank": 87,
           "name": "Suriname",
           "abbreviation": "SUR",
           "rating": 8,
@@ -939,7 +947,7 @@
           "matches": 10
         },
         {
-          "rank": 87,
+          "rank": 88,
           "name": "Bulgaria",
           "abbreviation": "BUL",
           "rating": 8,
@@ -947,7 +955,7 @@
           "matches": 25
         },
         {
-          "rank": 88,
+          "rank": 89,
           "name": "Croatia",
           "abbreviation": "CRO",
           "rating": 7,
@@ -955,7 +963,7 @@
           "matches": 24
         },
         {
-          "rank": 89,
+          "rank": 90,
           "name": "Seychelles",
           "abbreviation": "SEY",
           "rating": 7,
@@ -963,23 +971,7 @@
           "matches": 7
         },
         {
-          "rank": 90,
-          "name": "GAM",
-          "abbreviation": "GAM",
-          "rating": 6,
-          "points": 71,
-          "matches": 12
-        },
-        {
           "rank": 91,
-          "name": "Mali",
-          "abbreviation": "MLI",
-          "rating": 5,
-          "points": 69,
-          "matches": 14
-        },
-        {
-          "rank": 92,
           "name": "Serbia",
           "abbreviation": "SER",
           "rating": 4,
@@ -987,7 +979,7 @@
           "matches": 27
         },
         {
-          "rank": 93,
+          "rank": 92,
           "name": "Lesotho",
           "abbreviation": "LES",
           "rating": 4,
@@ -995,7 +987,7 @@
           "matches": 21
         },
         {
-          "rank": 94,
+          "rank": 93,
           "name": "Turkiye",
           "abbreviation": "TUR",
           "rating": 4,
@@ -1003,7 +995,7 @@
           "matches": 17
         },
         {
-          "rank": 95,
+          "rank": 94,
           "name": "Costa Rica",
           "abbreviation": "CRC",
           "rating": 3,
@@ -1011,7 +1003,7 @@
           "matches": 20
         },
         {
-          "rank": 96,
+          "rank": 95,
           "name": "FIJ",
           "abbreviation": "FIJ",
           "rating": 2,
@@ -1019,12 +1011,20 @@
           "matches": 9
         },
         {
-          "rank": 97,
+          "rank": 96,
           "name": "Myanmar",
           "abbreviation": "MYA",
           "rating": 2,
           "points": 50,
           "matches": 29
+        },
+        {
+          "rank": 97,
+          "name": "Mali",
+          "abbreviation": "MLI",
+          "rating": 2,
+          "points": 25,
+          "matches": 15
         },
         {
           "rank": 98,
@@ -10419,7 +10419,7 @@
         "allrounder": "2026-12-15"
       },
       "t20": {
-        "team": "2026-12-16",
+        "team": "2026-12-17",
         "bat": "2026-12-15",
         "bowl": "2026-12-15",
         "allrounder": "2026-12-15"
