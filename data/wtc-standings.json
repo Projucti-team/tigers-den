@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T23:54:52.919Z",
+  "fetchedAt": "2026-12-21T00:26:20.661Z",
   "source": "espn-cricinfo-core",
   "cycleLabel": "2025–2027",
   "standings": [
@@ -7,14 +7,14 @@
       "rank": 1,
       "team": "South Africa",
       "abbreviation": "SA",
-      "played": 9,
+      "played": 10,
       "won": 7,
-      "lost": 2,
+      "lost": 3,
       "drawn": 0,
       "tied": 0,
       "noResult": 0,
       "points": 84,
-      "pct": 77.78
+      "pct": 70
     },
     {
       "rank": 2,
@@ -59,14 +59,14 @@
       "rank": 5,
       "team": "England",
       "abbreviation": "ENG",
-      "played": 16,
-      "won": 7,
+      "played": 17,
+      "won": 8,
       "lost": 8,
       "drawn": 1,
       "tied": 0,
       "noResult": 0,
-      "points": 74,
-      "pct": 38.54
+      "points": 86,
+      "pct": 42.16
     },
     {
       "rank": 6,

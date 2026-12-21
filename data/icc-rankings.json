@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T23:54:51.274Z",
+  "fetchedAt": "2026-12-21T00:26:18.895Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -220,25 +220,25 @@
           "rank": 17,
           "name": "Namibia",
           "abbreviation": "NAM",
-          "rating": 33,
-          "points": 1078,
-          "matches": 33
+          "rating": 31,
+          "points": 1044,
+          "matches": 34
         },
         {
           "rank": 18,
+          "name": "United Arab Emirates",
+          "abbreviation": "UAE",
+          "rating": 18,
+          "points": 669,
+          "matches": 38
+        },
+        {
+          "rank": 19,
           "name": "Oman",
           "abbreviation": "OMA",
           "rating": 17,
           "points": 550,
           "matches": 32
-        },
-        {
-          "rank": 19,
-          "name": "United Arab Emirates",
-          "abbreviation": "UAE",
-          "rating": 16,
-          "points": 586,
-          "matches": 37
         },
         {
           "rank": 20,
@@ -582,9 +582,9 @@
           "rank": 42,
           "name": "Singapore",
           "abbreviation": "SIN",
-          "rating": 70,
-          "points": 2800,
-          "matches": 40
+          "rating": 68,
+          "points": 2790,
+          "matches": 41
         },
         {
           "rank": 43,
@@ -700,6 +700,14 @@
         },
         {
           "rank": 57,
+          "name": "Philippines",
+          "abbreviation": "PHI",
+          "rating": 43,
+          "points": 1410,
+          "matches": 33
+        },
+        {
+          "rank": 58,
           "name": "Isle of Man",
           "abbreviation": "IOM",
           "rating": 43,
@@ -707,20 +715,12 @@
           "matches": 12
         },
         {
-          "rank": 58,
+          "rank": 59,
           "name": "Thailand",
           "abbreviation": "THA",
-          "rating": 40,
-          "points": 1956,
-          "matches": 49
-        },
-        {
-          "rank": 59,
-          "name": "Philippines",
-          "abbreviation": "PHI",
           "rating": 39,
-          "points": 1200,
-          "matches": 31
+          "points": 1945,
+          "matches": 50
         },
         {
           "rank": 60,
@@ -10413,13 +10413,13 @@
         "allrounder": "2026-12-15"
       },
       "odi": {
-        "team": "2026-12-19",
+        "team": "2026-12-20",
         "bat": "2026-12-15",
         "bowl": "2026-12-15",
         "allrounder": "2026-12-15"
       },
       "t20": {
-        "team": "2026-12-19",
+        "team": "2026-12-20",
         "bat": "2026-12-15",
         "bowl": "2026-12-15",
         "allrounder": "2026-12-15"
@@ -10435,9 +10435,9 @@
           "rank": 1,
           "name": "Australia",
           "abbreviation": "AUS-W",
-          "rating": 164,
-          "points": 5259,
-          "matches": 32
+          "rating": 165,
+          "points": 5433,
+          "matches": 33
         },
         {
           "rank": 2,
@@ -10476,8 +10476,8 @@
           "name": "Sri Lanka",
           "abbreviation": "SL-W",
           "rating": 88,
-          "points": 2212,
-          "matches": 25
+          "points": 2290,
+          "matches": 26
         },
         {
           "rank": 7,
@@ -17444,7 +17444,7 @@
         "allrounder": null
       },
       "odi": {
-        "team": "2026-12-19",
+        "team": "2026-12-20",
         "bat": "2026-11-02",
         "bowl": "2026-11-02",
         "allrounder": "2026-11-02"
