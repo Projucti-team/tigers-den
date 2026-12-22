@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:26:18.895Z",
+  "fetchedAt": "2026-12-22T02:42:46.760Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -700,14 +700,6 @@
         },
         {
           "rank": 57,
-          "name": "Philippines",
-          "abbreviation": "PHI",
-          "rating": 43,
-          "points": 1410,
-          "matches": 33
-        },
-        {
-          "rank": 58,
           "name": "Isle of Man",
           "abbreviation": "IOM",
           "rating": 43,
@@ -715,12 +707,20 @@
           "matches": 12
         },
         {
+          "rank": 58,
+          "name": "Philippines",
+          "abbreviation": "PHI",
+          "rating": 41,
+          "points": 1399,
+          "matches": 34
+        },
+        {
           "rank": 59,
           "name": "Thailand",
           "abbreviation": "THA",
-          "rating": 39,
-          "points": 1945,
-          "matches": 50
+          "rating": 40,
+          "points": 2038,
+          "matches": 51
         },
         {
           "rank": 60,
@@ -10419,7 +10419,7 @@
         "allrounder": "2026-12-15"
       },
       "t20": {
-        "team": "2026-12-20",
+        "team": "2026-12-21",
         "bat": "2026-12-15",
         "bowl": "2026-12-15",
         "allrounder": "2026-12-15"
@@ -10467,9 +10467,9 @@
           "rank": 5,
           "name": "New Zealand",
           "abbreviation": "NZ-W",
-          "rating": 97,
-          "points": 2434,
-          "matches": 25
+          "rating": 98,
+          "points": 2555,
+          "matches": 26
         },
         {
           "rank": 6,
@@ -10483,25 +10483,25 @@
           "rank": 7,
           "name": "Pakistan",
           "abbreviation": "PAK-W",
-          "rating": 73,
-          "points": 2044,
-          "matches": 28
+          "rating": 75,
+          "points": 2166,
+          "matches": 29
         },
         {
           "rank": 8,
           "name": "West Indies",
           "abbreviation": "WI-W",
-          "rating": 72,
-          "points": 2233,
-          "matches": 31
+          "rating": 71,
+          "points": 2256,
+          "matches": 32
         },
         {
           "rank": 9,
           "name": "Bangladesh",
           "abbreviation": "BAN-W",
-          "rating": 71,
-          "points": 1771,
-          "matches": 25
+          "rating": 70,
+          "points": 1818,
+          "matches": 26
         },
         {
           "rank": 10,
@@ -11233,9 +11233,9 @@
         "rank": 9,
         "name": "Bangladesh",
         "abbreviation": "BAN-W",
-        "rating": 71,
-        "points": 1771,
-        "matches": 25
+        "rating": 70,
+        "points": 1818,
+        "matches": 26
       },
       "t20": {
         "rank": 10,
@@ -17444,7 +17444,7 @@
         "allrounder": null
       },
       "odi": {
-        "team": "2026-12-20",
+        "team": "2026-12-21",
         "bat": "2026-11-02",
         "bowl": "2026-11-02",
         "allrounder": "2026-11-02"
