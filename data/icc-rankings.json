@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T01:14:21.735Z",
+  "fetchedAt": "2026-12-27T00:53:25.441Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -10578,9 +10578,9 @@
           "rank": 3,
           "name": "India",
           "abbreviation": "IND-W",
-          "rating": 265,
-          "points": 13779,
-          "matches": 52
+          "rating": 266,
+          "points": 14075,
+          "matches": 53
         },
         {
           "rank": 4,
@@ -10595,8 +10595,8 @@
           "name": "South Africa",
           "abbreviation": "SA-W",
           "rating": 246,
-          "points": 10588,
-          "matches": 43
+          "points": 10803,
+          "matches": 44
         },
         {
           "rank": 6,
@@ -17450,7 +17450,7 @@
         "allrounder": "2026-12-21"
       },
       "t20": {
-        "team": "2026-12-15",
+        "team": "2026-12-26",
         "bat": "2026-12-21",
         "bowl": "2026-12-21",
         "allrounder": "2026-12-21"
