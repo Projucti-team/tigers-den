@@ -1,38 +1,63 @@
 {
-  "fetchedAt": "2026-12-29T04:00:39.403Z",
+  "fetchedAt": "2026-12-30T02:13:40.168Z",
   "items": [
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/mahmudullahs-frustration-boils-over-acme-suffer-another-heartbreak-4372446",
-      "title": "Mahmudullah’s frustration boils over as ACME suffer another heartbreak",
-      "summary": "With the game firmly in ACME’s grasp, Mahmudullah came under the spotlight for the wrong reasons, appearing to engage in a heated exchange with pacer Mukidul Islam, who seemed to be on the receiving end of the skipper’s anger.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/mahmudullahs-frustration-boils-over-acme-suffer-another-heartbreak-4372446",
-      "source": "dailystar",
-      "publishedAt": "2026-12-29T03:50:39.000Z"
+      "id": "espn-https://www.cricinfo.com/ci/content/story/1568801.html",
+      "title": "Mashrafe Mortaza placed on six-day remand in anti-terrorism case",
+      "summary": "He was named in another case involving anti-government processions in Bangladesh",
+      "url": "https://www.cricinfo.com/story/mashrafe-mortaza-placed-on-six-day-remand-in-anti-terrorism-case-1568801",
+      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/305500/305551.5.jpg",
+      "source": "espncricinfo",
+      "publishedAt": "2026-12-29T17:44:09.000Z"
     },
     {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/mushfiqurs-drs-fury-walk-drama-seven-rings-win-over-fortune-4372076",
-      "title": "Mushfiqur’s DRS fury, walk-off drama in Seven Rings’ win over Fortune",
-      "summary": "The strangeness of the D3 T20 Trophy got a shade stranger on Monday evening when Seven Rings captain Mushfiqur Rahim vehemently protested a DRS call that overturned an lbw decision against Fortune batter Tawhid Hridoy at the Sher-e-Bangla National Cricket Stadium in Mirpur.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/mushfiqurs-drs-fury-walk-drama-seven-rings-win-over-fortune-4372076",
+      "id": "dailystar-https://www.thedailystar.net/sports/year-ender-2026/news/frames-year-short-brilliance-4372936",
+      "title": "Frames of a year short on brilliance",
+      "summary": "2026 was packed with sporting events, but through the lens of The Daily Star Senior Photojournalist Firoz Ahmed, celebratory moments were few and far between, reflecting a largely disappointing year for Bangladesh sports, with achievements and individual moments of brilliance sparsely scattered.",
+      "url": "https://www.thedailystar.net/sports/year-ender-2026/news/frames-year-short-brilliance-4372936",
       "source": "dailystar",
-      "publishedAt": "2026-12-28T17:13:30.000Z"
+      "publishedAt": "2026-12-29T17:30:00.000Z"
     },
     {
-      "id": "cricbuzz-141457",
-      "title": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka",
-      "summary": "A team from the Detective Branch of the Dhaka Metropolitan Police picked up Mortaza and his father",
-      "url": "https://www.cricbuzz.com/cricket-news/141457/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka",
-      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1201034/mortaza-is-a-former-member-of-parliament.jpg",
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/acme-remain-winless-after-fourth-straight-loss-hridoy-steals-the-show-4372996",
+      "title": "ACME remain winless after fourth straight loss as Hridoy steals the show",
+      "summary": "ACME were left to contemplate another defeat on Tuesday as Tawhid Hridoy's unbeaten 70 off 43 deliveries helped Fortune to a six-wicket victory, trumping Khalid Hasan's 81 in a D3 Trophy T20 game at the Sher-e-Bangla National Cricket Stadium in Mirpur.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/acme-remain-winless-after-fourth-straight-loss-hridoy-steals-the-show-4372996",
+      "source": "dailystar",
+      "publishedAt": "2026-12-29T16:44:43.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/0-38-one-run-and-four-losses-four-no-relief-yet-rishad-and-hobart-hurricanes-4372941",
+      "title": "0-38, one run and four losses from four: No relief yet for Rishad and Hobart Hurricanes",
+      "summary": "Bangladesh leg-spinner Rishad Hossain endured a forgettable outing in the Big Bash League on Tuesday as Hobart Hurricanes slipped to a heavy 62-run defeat against Melbourne Stars at the Bellerive Oval in Hobart, leaving the Hobart winless at the bottom of the table with four losses from four matches.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/0-38-one-run-and-four-losses-four-no-relief-yet-rishad-and-hobart-hurricanes-4372941",
+      "source": "dailystar",
+      "publishedAt": "2026-12-29T14:54:05.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/entirely-separate-matters-aminul-hopes-political-tensions-wont-affect-cricketing-ties-india-4372886",
+      "title": "'Entirely separate matters': Aminul hopes political tensions won’t affect cricketing ties with India",
+      "summary": "State Minister for Youth and Sports Aminul Haque expressed hope on Tuesday that the ongoing political tensions in Bangladesh and strained relations with India would not affect bilateral cricketing ties between the two countries.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/entirely-separate-matters-aminul-hopes-political-tensions-wont-affect-cricketing-ties-india-4372886",
+      "source": "dailystar",
+      "publishedAt": "2026-12-29T13:43:49.000Z"
+    },
+    {
+      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/mahmudullah-mushfiqur-sanctioned-breaching-bcb-code-conduct-4372831",
+      "title": "Mahmudullah, Mushfiqur sanctioned for breaching BCB code of conduct",
+      "summary": "“Both Mahmudullah Riyad and Mushfiqur Rahim have been sanctioned. Mahmudullah has been charged with a Level 2 breach of conduct and sanctioned 50 per cent of his match fee alongside three demerit points. Mushfiqur has been sanctioned with a Level 2 breach as well. Under Section 2.20 of BCB’s code of conduct, relating to the spirit of the game, he was also handed a 50 per cent match fee penalty and three demerit points,” the official said.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/mahmudullah-mushfiqur-sanctioned-breaching-bcb-code-conduct-4372831",
+      "source": "dailystar",
+      "publishedAt": "2026-12-29T12:38:19.000Z"
+    },
+    {
+      "id": "cricbuzz-141463",
+      "title": "Bangladesh's sports minister backs India’s visit for U19 Women’s World Cup",
+      "summary": "Aminul Haque was optimistic about India's visit for the 2027 tournament, insisting that political developments should not affect sporting ties",
+      "url": "https://www.cricbuzz.com/cricket-news/141463/bangladeshs-sports-minister-backs-indias-visit-for-u19-womens-world-cup",
+      "imageUrl": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1102573/india-are-two-time-and-defending-champions-of-the-u19-womens-wc.jpg",
       "source": "cricbuzz",
-      "publishedAt": "2026-12-28T15:34:25.738Z"
-    },
-    {
-      "id": "dailystar-https://www.thedailystar.net/sports/cricket/news/not-just-players-fitness-the-system-needs-upgrade-4371101",
-      "title": "‘Not just players’ fitness, the system needs an upgrade’",
-      "summary": "Bangladesh Game Development pace-bowling coach Tarek Aziz recently worked with injured stars in the HP and national teams. Currently serving as ACME's pace-bowling coach in the ongoing D3 T20 Trophy, Tarek, who also completed his ICC Level 3 coaching certificate this year, shed light on his work, fitness models and the need to understand players to curb injuries in an exclusive interview with The Daily Star's Abdullah Al Mehdi.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/not-just-players-fitness-the-system-needs-upgrade-4371101",
-      "source": "dailystar",
-      "publishedAt": "2026-12-28T02:00:00.000Z"
+      "publishedAt": "2026-12-29T12:17:30.653Z"
     },
     {
       "id": "espn-https://www.cricinfo.com/ci/content/story/1568112.html",
@@ -42,15 +67,6 @@
       "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/427100/427132.5.jpg",
       "source": "espncricinfo",
       "publishedAt": "2026-12-23T05:42:41.000Z"
-    },
-    {
-      "id": "espn-https://www.cricinfo.com/ci/content/story/1567875.html",
-      "title": "Green and Melie Kerr hammer Bangladesh to give New Zealand ODI series",
-      "summary": "Bangladesh were never in the contest in the second ODI, putting up just 194 for 9 and then seeing the total being overhauled with 73 balls left in the 46-overs-a-side game",
-      "url": "https://www.cricinfo.com/story/nz-vs-ban-2nd-odi-maddy-green-and-melie-kerr-hammer-bangladesh-to-give-new-zealand-odi-series-1567875",
-      "imageUrl": "https://p.imgci.com/db/PICTURES/CMS/427000/427016.6.jpg",
-      "source": "espncricinfo",
-      "publishedAt": "2026-12-21T07:05:40.000Z"
     }
   ]
 }
