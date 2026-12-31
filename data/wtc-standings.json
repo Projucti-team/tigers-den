@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T01:54:39.864Z",
+  "fetchedAt": "2026-12-31T01:45:27.634Z",
   "source": "espn-cricinfo-core",
   "cycleLabel": "2025–2027",
   "standings": [
@@ -20,27 +20,27 @@
       "rank": 2,
       "team": "New Zealand",
       "abbreviation": "NZ",
-      "played": 10,
+      "played": 11,
       "won": 5,
       "lost": 1,
-      "drawn": 4,
+      "drawn": 5,
       "tied": 0,
       "noResult": 0,
-      "points": 76,
-      "pct": 63.33
+      "points": 80,
+      "pct": 60.61
     },
     {
       "rank": 3,
       "team": "Australia",
       "abbreviation": "AUS",
-      "played": 15,
+      "played": 16,
       "won": 9,
       "lost": 5,
-      "drawn": 1,
+      "drawn": 2,
       "tied": 0,
       "noResult": 0,
-      "points": 112,
-      "pct": 62.22
+      "points": 116,
+      "pct": 60.42
     },
     {
       "rank": 4,
