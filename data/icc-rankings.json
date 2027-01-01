@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T01:45:25.960Z",
+  "fetchedAt": "2027-01-01T01:56:35.594Z",
   "source": "icc-sportz.io",
   "sourceUrl": "https://www.icc-cricket.com/rankings",
   "men": {
@@ -10722,8 +10722,8 @@
           "name": "Indonesia",
           "abbreviation": "INA-W",
           "rating": 92,
-          "points": 4881,
-          "matches": 53
+          "points": 4983,
+          "matches": 54
         },
         {
           "rank": 22,
@@ -11167,14 +11167,6 @@
         },
         {
           "rank": 77,
-          "name": "Philippines",
-          "abbreviation": "PHI-W",
-          "rating": 0,
-          "points": 5,
-          "matches": 26
-        },
-        {
-          "rank": 77,
           "name": "Eswatini",
           "abbreviation": "ESW-W",
           "rating": 0,
@@ -11188,6 +11180,14 @@
           "rating": 0,
           "points": 0,
           "matches": 8
+        },
+        {
+          "rank": 77,
+          "name": "Philippines",
+          "abbreviation": "PHI-W",
+          "rating": 0,
+          "points": 0,
+          "matches": 27
         },
         {
           "rank": 77,
@@ -17447,7 +17447,7 @@
         "allrounder": "2026-12-28"
       },
       "t20": {
-        "team": "2026-12-30",
+        "team": "2026-12-31",
         "bat": "2026-12-28",
         "bowl": "2026-12-28",
         "allrounder": "2026-12-28"
